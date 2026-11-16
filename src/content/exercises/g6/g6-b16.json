@@ -1,0 +1,610 @@
+[
+  {
+    "id": "g6-b16-mcq-001",
+    "lessonId": "g6-b16",
+    "skillIds": [
+      "pure-substance-mixture"
+    ],
+    "difficulty": 1,
+    "prompt": "Chất nào sau đây là chất tinh khiết?",
+    "answer": {
+      "kind": "mcq-single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Nước biển"
+        },
+        {
+          "id": "b",
+          "label": "Nước cất"
+        },
+        {
+          "id": "c",
+          "label": "Không khí"
+        },
+        {
+          "id": "d",
+          "label": "Nước chanh"
+        }
+      ],
+      "correctId": "b"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "text": "Chất tinh khiết chỉ gồm một chất."
+      },
+      {
+        "level": 2,
+        "text": "Nước biển có muối, nước chanh có đường, acid trong chanh…"
+      }
+    ],
+    "steps": [
+      {
+        "kind": "identify",
+        "title": "Đề hỏi gì?",
+        "body": "Tìm chất chỉ gồm một chất."
+      },
+      {
+        "kind": "knowledge",
+        "title": "Ghi nhớ",
+        "body": "Nước cất chỉ gồm nước. Nước biển, không khí, nước chanh gồm nhiều chất."
+      },
+      {
+        "kind": "answer",
+        "title": "Kết luận",
+        "body": "**Nước cất** là chất tinh khiết."
+      }
+    ],
+    "finalSolution": "Nước cất là chất tinh khiết; nước biển, không khí, nước chanh là hỗn hợp.",
+    "commonMistakes": [
+      {
+        "id": "clear-not-pure",
+        "message": "Trong suốt chưa chắc là tinh khiết: nước muối cũng trong suốt nhưng là hỗn hợp."
+      }
+    ]
+  },
+  {
+    "id": "g6-b16-sort-001",
+    "lessonId": "g6-b16",
+    "skillIds": [
+      "pure-substance-mixture"
+    ],
+    "difficulty": 2,
+    "prompt": "Xếp các chất sau vào nhóm chất tinh khiết hoặc hỗn hợp.",
+    "answer": {
+      "kind": "sort",
+      "buckets": [
+        {
+          "id": "tk",
+          "label": "Chất tinh khiết"
+        },
+        {
+          "id": "hh",
+          "label": "Hỗn hợp"
+        }
+      ],
+      "items": [
+        {
+          "id": "i1",
+          "label": "Nước cất",
+          "bucketId": "tk"
+        },
+        {
+          "id": "i2",
+          "label": "Khí oxygen tinh khiết trong bình",
+          "bucketId": "tk"
+        },
+        {
+          "id": "i3",
+          "label": "Đồng nguyên chất",
+          "bucketId": "tk"
+        },
+        {
+          "id": "i4",
+          "label": "Không khí",
+          "bucketId": "hh"
+        },
+        {
+          "id": "i5",
+          "label": "Nước biển",
+          "bucketId": "hh"
+        },
+        {
+          "id": "i6",
+          "label": "Nước chè",
+          "bucketId": "hh"
+        }
+      ]
+    },
+    "hints": [
+      {
+        "level": 1,
+        "text": "Hỏi: mẫu này gồm một chất hay nhiều chất?"
+      },
+      {
+        "level": 2,
+        "text": "Không khí gồm nitrogen, oxygen và nhiều khí khác."
+      }
+    ],
+    "steps": [
+      {
+        "kind": "identify",
+        "title": "Đề hỏi gì?",
+        "body": "Phân loại 6 mẫu."
+      },
+      {
+        "kind": "knowledge",
+        "title": "Dấu hiệu",
+        "body": "Một chất → tinh khiết; nhiều chất trộn lẫn → hỗn hợp."
+      },
+      {
+        "kind": "answer",
+        "title": "Kết quả",
+        "body": "Tinh khiết: nước cất, oxygen tinh khiết, đồng nguyên chất. Hỗn hợp: không khí, nước biển, nước chè."
+      }
+    ],
+    "finalSolution": "Chất tinh khiết: nước cất, khí oxygen tinh khiết, đồng nguyên chất. Hỗn hợp: không khí, nước biển, nước chè.",
+    "commonMistakes": []
+  },
+  {
+    "id": "g6-b16-mcq-002",
+    "lessonId": "g6-b16",
+    "skillIds": [
+      "pure-substance-mixture"
+    ],
+    "difficulty": 3,
+    "prompt": "Đun nước cất và nước muối ở cùng điều kiện: nước cất sôi ở 100 °C, còn nước muối bắt đầu sôi ở nhiệt độ cao hơn 100 °C. Kết luận nào đúng?",
+    "answer": {
+      "kind": "mcq-single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Nước muối là chất tinh khiết vì cũng sôi được"
+        },
+        {
+          "id": "b",
+          "label": "Hai mẫu có tính chất giống hệt nhau"
+        },
+        {
+          "id": "c",
+          "label": "Muối làm nước sôi ở nhiệt độ thấp hơn"
+        },
+        {
+          "id": "d",
+          "label": "Có thể dựa vào nhiệt độ sôi để phân biệt nước cất (chất tinh khiết) với nước muối (hỗn hợp)"
+        }
+      ],
+      "correctId": "d"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "text": "Chất tinh khiết có nhiệt độ sôi xác định."
+      },
+      {
+        "level": 2,
+        "text": "Tính chất của hỗn hợp thay đổi theo thành phần."
+      }
+    ],
+    "steps": [
+      {
+        "kind": "identify",
+        "title": "Dữ kiện",
+        "body": "Nước cất sôi ở 100 °C; nước muối sôi trên 100 °C."
+      },
+      {
+        "kind": "knowledge",
+        "title": "Ghi nhớ",
+        "body": "Chất tinh khiết có tính chất xác định; hỗn hợp có tính chất thay đổi theo thành phần."
+      },
+      {
+        "kind": "answer",
+        "title": "Kết luận",
+        "body": "Dựa vào nhiệt độ sôi có thể phân biệt nước cất và nước muối."
+      }
+    ],
+    "finalSolution": "Nước cất là chất tinh khiết nên sôi ở nhiệt độ xác định 100 °C; nước muối là hỗn hợp nên sôi ở nhiệt độ khác. Vì vậy có thể dùng nhiệt độ sôi để phân biệt.",
+    "commonMistakes": []
+  },
+  {
+    "id": "g6-b16-mcq-003",
+    "lessonId": "g6-b16",
+    "skillIds": [
+      "solution-suspension-emulsion"
+    ],
+    "difficulty": 1,
+    "prompt": "Hòa tan đường vào nước được nước đường. Chất tan và dung môi lần lượt là gì?",
+    "answer": {
+      "kind": "mcq-single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Đường là chất tan, nước là dung môi"
+        },
+        {
+          "id": "b",
+          "label": "Nước là chất tan, đường là dung môi"
+        },
+        {
+          "id": "c",
+          "label": "Cả đường và nước đều là dung môi"
+        },
+        {
+          "id": "d",
+          "label": "Cả đường và nước đều là chất tan"
+        }
+      ],
+      "correctId": "a"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "text": "Dung môi là chất dùng để hòa tan chất khác."
+      },
+      {
+        "level": 2,
+        "text": "Chất bị hòa tan vào nước là chất tan."
+      }
+    ],
+    "steps": [
+      {
+        "kind": "identify",
+        "title": "Đề hỏi gì?",
+        "body": "Phân biệt chất tan và dung môi trong nước đường."
+      },
+      {
+        "kind": "knowledge",
+        "title": "Ghi nhớ",
+        "body": "Dung dịch = dung môi + chất tan. Nước thường là dung môi."
+      },
+      {
+        "kind": "answer",
+        "title": "Kết luận",
+        "body": "Đường là chất tan, nước là dung môi."
+      }
+    ],
+    "finalSolution": "Trong nước đường, đường là chất tan, nước là dung môi.",
+    "commonMistakes": [
+      {
+        "id": "swap",
+        "message": "Đừng đảo ngược: dung môi là chất \"hòa tan\", chất tan là chất \"bị hòa tan\"."
+      }
+    ]
+  },
+  {
+    "id": "g6-b16-sort-002",
+    "lessonId": "g6-b16",
+    "skillIds": [
+      "solution-suspension-emulsion"
+    ],
+    "difficulty": 2,
+    "prompt": "Xếp các hỗn hợp sau vào nhóm dung dịch, huyền phù hoặc nhũ tương.",
+    "answer": {
+      "kind": "sort",
+      "buckets": [
+        {
+          "id": "dd",
+          "label": "Dung dịch"
+        },
+        {
+          "id": "hp",
+          "label": "Huyền phù"
+        },
+        {
+          "id": "nt",
+          "label": "Nhũ tương"
+        }
+      ],
+      "items": [
+        {
+          "id": "i1",
+          "label": "Nước muối",
+          "bucketId": "dd"
+        },
+        {
+          "id": "i2",
+          "label": "Nước đường",
+          "bucketId": "dd"
+        },
+        {
+          "id": "i3",
+          "label": "Nước phù sa",
+          "bucketId": "hp"
+        },
+        {
+          "id": "i4",
+          "label": "Bột mì khuấy với nước",
+          "bucketId": "hp"
+        },
+        {
+          "id": "i5",
+          "label": "Dầu ăn lắc mạnh với nước",
+          "bucketId": "nt"
+        },
+        {
+          "id": "i6",
+          "label": "Dầu giấm trộn salad lắc đều",
+          "bucketId": "nt"
+        }
+      ]
+    },
+    "hints": [
+      {
+        "level": 1,
+        "text": "Chất rắn không tan lơ lửng → huyền phù."
+      },
+      {
+        "level": 2,
+        "text": "Hai chất lỏng không tan vào nhau → nhũ tương."
+      }
+    ],
+    "steps": [
+      {
+        "kind": "identify",
+        "title": "Đề hỏi gì?",
+        "body": "Phân loại 6 hỗn hợp."
+      },
+      {
+        "kind": "knowledge",
+        "title": "Dấu hiệu",
+        "body": "Dung dịch: đồng nhất, trong suốt. Huyền phù: chất rắn lơ lửng. Nhũ tương: chất lỏng lơ lửng trong chất lỏng khác."
+      },
+      {
+        "kind": "answer",
+        "title": "Kết quả",
+        "body": "Dung dịch: nước muối, nước đường. Huyền phù: nước phù sa, bột mì khuấy nước. Nhũ tương: dầu ăn lắc với nước, dầu giấm."
+      }
+    ],
+    "finalSolution": "Dung dịch: nước muối, nước đường; Huyền phù: nước phù sa, bột mì khuấy với nước; Nhũ tương: dầu ăn lắc với nước, dầu giấm lắc đều.",
+    "commonMistakes": []
+  },
+  {
+    "id": "g6-b16-mcq-004",
+    "lessonId": "g6-b16",
+    "skillIds": [
+      "solution-suspension-emulsion"
+    ],
+    "difficulty": 3,
+    "prompt": "Để yên ba cốc: (1) nước muối, (2) nước phù sa, (3) dầu ăn vừa lắc mạnh với nước. Sau một thời gian, ta thấy gì?",
+    "answer": {
+      "kind": "mcq-single",
+      "options": [
+        {
+          "id": "a",
+          "label": "(1) tách lớp, (2) vẫn trong suốt, (3) lắng cặn ở đáy"
+        },
+        {
+          "id": "b",
+          "label": "(1) vẫn trong suốt, đồng nhất; (2) đất cát lắng xuống đáy; (3) dầu tách thành lớp nổi lên trên"
+        },
+        {
+          "id": "c",
+          "label": "Cả ba cốc đều không thay đổi"
+        },
+        {
+          "id": "d",
+          "label": "Cả ba cốc đều lắng cặn ở đáy"
+        }
+      ],
+      "correctId": "b"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "text": "Dung dịch bền, không lắng, không tách lớp."
+      },
+      {
+        "level": 2,
+        "text": "Dầu nhẹ hơn nước và không tan trong nước."
+      }
+    ],
+    "steps": [
+      {
+        "kind": "identify",
+        "title": "Nhận dạng",
+        "body": "(1) dung dịch, (2) huyền phù, (3) nhũ tương."
+      },
+      {
+        "kind": "knowledge",
+        "title": "Đặc điểm",
+        "body": "Dung dịch không đổi; huyền phù lắng cặn; nhũ tương tách lớp."
+      },
+      {
+        "kind": "answer",
+        "title": "Kết luận",
+        "body": "(1) trong suốt, (2) lắng cặn, (3) dầu nổi thành lớp trên."
+      }
+    ],
+    "finalSolution": "Nước muối (dung dịch) vẫn trong suốt; nước phù sa (huyền phù) lắng cặn; dầu và nước (nhũ tương) tách thành hai lớp, dầu ở trên.",
+    "commonMistakes": []
+  },
+  {
+    "id": "g6-b16-mcq-005",
+    "lessonId": "g6-b16",
+    "skillIds": [
+      "dissolving"
+    ],
+    "difficulty": 1,
+    "prompt": "Chất nào sau đây KHÔNG tan trong nước?",
+    "answer": {
+      "kind": "mcq-single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Muối ăn"
+        },
+        {
+          "id": "b",
+          "label": "Đường"
+        },
+        {
+          "id": "c",
+          "label": "Cát"
+        },
+        {
+          "id": "d",
+          "label": "Bột ngọt (mì chính)"
+        }
+      ],
+      "correctId": "c"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "text": "Thử nhớ khi khuấy chất đó vào nước: có còn nhìn thấy hạt không?"
+      },
+      {
+        "level": 2,
+        "text": "Cát khuấy vào nước sẽ lắng xuống đáy."
+      }
+    ],
+    "steps": [
+      {
+        "kind": "identify",
+        "title": "Đề hỏi gì?",
+        "body": "Chất không tan trong nước."
+      },
+      {
+        "kind": "knowledge",
+        "title": "Ghi nhớ",
+        "body": "Muối ăn, đường, bột ngọt tan trong nước; cát không tan."
+      },
+      {
+        "kind": "answer",
+        "title": "Kết luận",
+        "body": "**Cát** không tan trong nước."
+      }
+    ],
+    "finalSolution": "Cát không tan trong nước; muối ăn, đường, bột ngọt đều tan trong nước.",
+    "commonMistakes": []
+  },
+  {
+    "id": "g6-b16-tf-001",
+    "lessonId": "g6-b16",
+    "skillIds": [
+      "dissolving"
+    ],
+    "difficulty": 2,
+    "prompt": "Các nhận định sau về sự hòa tan chất rắn trong nước là đúng hay sai?",
+    "answer": {
+      "kind": "true-false",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Khuấy đều giúp đường tan nhanh hơn.",
+          "correct": true
+        },
+        {
+          "id": "s2",
+          "text": "Thường thì nước nóng hòa tan được nhiều đường hơn nước lạnh.",
+          "correct": true
+        },
+        {
+          "id": "s3",
+          "text": "Một cốc nước có thể hòa tan được lượng muối ăn nhiều bao nhiêu cũng được.",
+          "correct": false
+        },
+        {
+          "id": "s4",
+          "text": "Nghiền nhỏ muối giúp muối tan nhanh hơn.",
+          "correct": true
+        }
+      ]
+    },
+    "hints": [
+      {
+        "level": 1,
+        "text": "Cho mãi muối vào cốc nước sẽ có lúc muối không tan thêm."
+      },
+      {
+        "level": 2,
+        "text": "Khuấy, nghiền nhỏ, đun nóng đều giúp chất rắn tan nhanh hơn."
+      }
+    ],
+    "steps": [
+      {
+        "kind": "identify",
+        "title": "Xét từng nhận định",
+        "body": "Có 4 nhận định."
+      },
+      {
+        "kind": "knowledge",
+        "title": "Ghi nhớ",
+        "body": "Lượng nước nhất định chỉ hòa tan được lượng chất rắn nhất định; nhiệt độ cao thường hòa tan được nhiều hơn; khuấy, nghiền nhỏ giúp tan nhanh."
+      },
+      {
+        "kind": "answer",
+        "title": "Kết quả",
+        "body": "Đúng – Đúng – Sai – Đúng."
+      }
+    ],
+    "finalSolution": "Nhận định 3 sai vì một lượng nước chỉ hòa tan được một lượng muối nhất định. Các nhận định còn lại đúng.",
+    "commonMistakes": [
+      {
+        "id": "fast-vs-more",
+        "message": "Khuấy giúp tan **nhanh hơn**, nhưng không làm nước hòa tan được **nhiều hơn**."
+      }
+    ]
+  },
+  {
+    "id": "g6-b16-mcq-006",
+    "lessonId": "g6-b16",
+    "skillIds": [
+      "dissolving"
+    ],
+    "difficulty": 3,
+    "prompt": "Bạn Mai pha nước chanh đường bằng nước đá lạnh, thấy đường tan chậm và còn đọng ở đáy cốc. Cách nào giúp đường tan hết nhanh mà nước chanh vẫn mát?",
+    "answer": {
+      "kind": "mcq-single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Cho thêm đá vào cốc"
+        },
+        {
+          "id": "b",
+          "label": "Để yên, không khuấy"
+        },
+        {
+          "id": "c",
+          "label": "Dùng đường cục to hơn"
+        },
+        {
+          "id": "d",
+          "label": "Hòa tan đường trong một ít nước ấm, khuấy đều rồi mới thêm nước lạnh và đá"
+        }
+      ],
+      "correctId": "d"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "text": "Nhiệt độ ảnh hưởng đến sự hòa tan của đường."
+      },
+      {
+        "level": 2,
+        "text": "Có thể hòa tan trước, làm lạnh sau."
+      }
+    ],
+    "steps": [
+      {
+        "kind": "identify",
+        "title": "Vấn đề",
+        "body": "Đường tan chậm trong nước lạnh."
+      },
+      {
+        "kind": "knowledge",
+        "title": "Ghi nhớ",
+        "body": "Nước ấm và khuấy đều giúp đường tan nhanh và nhiều hơn."
+      },
+      {
+        "kind": "answer",
+        "title": "Kết luận",
+        "body": "Hòa tan đường bằng ít nước ấm, khuấy đều, sau đó mới thêm nước lạnh và đá."
+      }
+    ],
+    "finalSolution": "Hòa tan đường trong một ít nước ấm, khuấy đều cho tan hết, rồi thêm nước lạnh và đá.",
+    "commonMistakes": []
+  }
+]

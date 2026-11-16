@@ -102,7 +102,7 @@ const RAW: z.input<typeof PhetSimSchema>[] = [
     id: 'concentration',
     subject: 'chem',
     grade: 8,
-    lessonIds: ['g8-b04'],
+    lessonIds: ['g8-b04', 'g6-b16'],
     lessonLabel: 'Dung dịch và nồng độ',
     titleVi: 'Nồng độ',
     summary: 'Hòa tan chất rắn vào nước, thêm nước hoặc cho bay hơi để xem nồng độ dung dịch thay đổi.',

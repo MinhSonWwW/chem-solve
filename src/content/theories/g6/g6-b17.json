@@ -1,0 +1,75 @@
+{
+  "lessonId": "g6-b17",
+  "nodeId": "g6-b17-theory",
+  "title": "Tách chất khỏi hỗn hợp",
+  "subtitle": "Cơ sở tách chất, các cách lọc, cô cạn, chiết và ứng dụng trong đời sống",
+  "estimatedMinutes": 2,
+  "cards": [
+    {
+      "id": "c1",
+      "badge": "Cơ sở tách chất",
+      "badgeColor": "purple",
+      "title": "Vì sao tách được các chất?",
+      "content": "Tách chất giúp thu được chất tinh khiết hơn hoặc loại bỏ chất không mong muốn. Việc tách dựa vào sự khác nhau về tính chất vật lí của các chất trong hỗn hợp:",
+      "bulletPoints": [
+        "Khả năng tan trong nước (muối tan, cát không tan).",
+        "Kích thước hạt (rây bột, sàng gạo).",
+        "Khối lượng riêng, nặng nhẹ khác nhau (dầu nổi trên nước, sảy trấu, đãi cát lấy vàng).",
+        "Nhiệt độ sôi, khả năng bay hơi; khả năng bị nam châm hút (sắt)."
+      ],
+      "callout": "💡 Muốn tách, trước hết hãy tìm điểm khác nhau giữa các chất!"
+    },
+    {
+      "id": "c2",
+      "badge": "Lọc – Cô cạn – Chiết",
+      "badgeColor": "emerald",
+      "title": "Ba cách tách thường dùng",
+      "content": "Chọn cách tách phù hợp với từng loại hỗn hợp:",
+      "bulletPoints": [
+        "Lọc: tách chất rắn không tan ra khỏi chất lỏng (cát lẫn trong nước). Dụng cụ: phễu, giấy lọc, cốc, đũa thủy tinh, giá đỡ.",
+        "Cô cạn: đun cho dung môi bay hơi hết để thu chất rắn tan trong dung dịch (lấy muối từ nước muối). Dụng cụ: bát sứ, đèn cồn, giá đỡ.",
+        "Chiết: tách hai chất lỏng không tan vào nhau (dầu ăn và nước). Dụng cụ: phễu chiết; chất lỏng nặng hơn nằm dưới, được cho chảy ra trước."
+      ],
+      "callout": "📌 Muối lẫn cát: hòa tan vào nước → lọc bỏ cát → cô cạn nước lọc để thu muối."
+    },
+    {
+      "id": "c3",
+      "badge": "Đời sống",
+      "badgeColor": "amber",
+      "title": "Tách chất quanh em",
+      "content": "Nhiều việc hằng ngày chính là tách chất:",
+      "bulletPoints": [
+        "Làm muối: dẫn nước biển vào ruộng muối, phơi nắng cho nước bay hơi, muối kết tinh lại.",
+        "Lọc nước giếng qua bể cát, sỏi; pha cà phê bằng phin; lọc bã khi làm sữa đậu nành.",
+        "Vớt lớp mỡ nổi trên nồi nước dùng; dùng nam châm hút vụn sắt."
+      ],
+      "callout": "⚠️ Nước lọc qua cát, sỏi trong hơn nhưng vẫn cần đun sôi trước khi uống."
+    }
+  ],
+  "quickCheck": {
+    "prompt": "Muốn lấy muối ăn từ nước muối, nên dùng cách nào?",
+    "options": [
+      {
+        "id": "opt-1",
+        "text": "Cô cạn",
+        "correct": true
+      },
+      {
+        "id": "opt-2",
+        "text": "Lọc",
+        "correct": false
+      },
+      {
+        "id": "opt-3",
+        "text": "Chiết",
+        "correct": false
+      },
+      {
+        "id": "opt-4",
+        "text": "Dùng nam châm",
+        "correct": false
+      }
+    ],
+    "explanation": "Chính xác! Muối tan trong nước nên không lọc được; đun cho nước bay hơi hết (cô cạn) sẽ thu được muối."
+  }
+}

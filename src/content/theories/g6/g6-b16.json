@@ -1,0 +1,75 @@
+{
+  "lessonId": "g6-b16",
+  "nodeId": "g6-b16-theory",
+  "title": "Hỗn hợp các chất",
+  "subtitle": "Chất tinh khiết, hỗn hợp, dung dịch, huyền phù, nhũ tương và sự hòa tan",
+  "estimatedMinutes": 2,
+  "cards": [
+    {
+      "id": "c1",
+      "badge": "Chất tinh khiết & hỗn hợp",
+      "badgeColor": "purple",
+      "title": "Một chất hay nhiều chất?",
+      "content": "Chất tinh khiết (chất nguyên chất) chỉ gồm một chất. Hỗn hợp gồm hai hay nhiều chất trộn lẫn với nhau.",
+      "bulletPoints": [
+        "Chất tinh khiết có tính chất xác định: nước cất sôi ở 100 °C và nhiệt độ giữ nguyên trong lúc sôi (ở áp suất thường).",
+        "Hỗn hợp có tính chất thay đổi theo thành phần: nước muối bắt đầu sôi ở trên 100 °C.",
+        "Hỗn hợp đồng nhất: thành phần giống nhau ở mọi vị trí, không nhìn thấy riêng từng chất (nước muối, nước đường).",
+        "Hỗn hợp không đồng nhất: thành phần không đồng đều, có thể thấy các chất riêng (nước lẫn cát, nước phù sa)."
+      ],
+      "callout": "💡 Nước cất là chất tinh khiết; nước biển, nước khoáng, không khí là hỗn hợp."
+    },
+    {
+      "id": "c2",
+      "badge": "Dung dịch – Huyền phù – Nhũ tương",
+      "badgeColor": "emerald",
+      "title": "Ba kiểu hỗn hợp với chất lỏng",
+      "content": "Khi trộn một chất vào chất lỏng, có thể tạo thành:",
+      "bulletPoints": [
+        "Dung dịch: hỗn hợp đồng nhất của dung môi và chất tan. Trong nước đường, nước là dung môi, đường là chất tan.",
+        "Huyền phù: các hạt chất rắn lơ lửng trong chất lỏng (nước phù sa, bột mì khuấy với nước); để lâu chất rắn lắng xuống.",
+        "Nhũ tương: chất lỏng phân tán trong một chất lỏng khác không tan vào nhau (dầu ăn lắc mạnh với nước); để yên sẽ tách lớp."
+      ],
+      "callout": "📌 Dung dịch trong suốt, đồng nhất; huyền phù lắng cặn; nhũ tương tách lớp."
+    },
+    {
+      "id": "c3",
+      "badge": "Sự hòa tan",
+      "badgeColor": "amber",
+      "title": "Chất tan và chất không tan trong nước",
+      "content": "Đường, muối ăn tan trong nước; cát, đá vôi, dầu ăn không tan trong nước.",
+      "bulletPoints": [
+        "Lượng chất rắn hòa tan được phụ thuộc vào loại chất, nhiệt độ và lượng nước. Với nhiều chất rắn, nước càng nóng hòa tan được càng nhiều.",
+        "Một lượng nước nhất định chỉ hòa tan được một lượng chất rắn nhất định.",
+        "Khuấy đều, nghiền nhỏ chất rắn giúp chất rắn tan nhanh hơn."
+      ],
+      "callout": "🧪 Pha nước đường: dùng nước ấm, khuấy đều thì đường tan nhanh hơn."
+    }
+  ],
+  "quickCheck": {
+    "prompt": "Nước cất là chất tinh khiết hay hỗn hợp?",
+    "options": [
+      {
+        "id": "opt-1",
+        "text": "Chất tinh khiết",
+        "correct": true
+      },
+      {
+        "id": "opt-2",
+        "text": "Hỗn hợp đồng nhất",
+        "correct": false
+      },
+      {
+        "id": "opt-3",
+        "text": "Hỗn hợp không đồng nhất",
+        "correct": false
+      },
+      {
+        "id": "opt-4",
+        "text": "Huyền phù",
+        "correct": false
+      }
+    ],
+    "explanation": "Đúng rồi! Nước cất chỉ gồm một chất là nước nên là chất tinh khiết, có nhiệt độ sôi xác định 100 °C."
+  }
+}

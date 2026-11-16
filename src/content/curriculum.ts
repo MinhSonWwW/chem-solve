@@ -158,6 +158,43 @@ export const CURRICULUM: Record<Grade, GradeCurriculum> = {
           },
         ],
       },
+      {
+        id: 'g6-c04',
+        chapterNumber: 4,
+        title: 'Hỗn hợp. Tách chất ra khỏi hỗn hợp',
+        description: 'Chất tinh khiết, hỗn hợp, dung dịch và các cách tách chất',
+        lessons: [
+          {
+            id: 'g6-b16',
+            lessonNumber: 16,
+            title: 'Hỗn hợp các chất',
+            subtitle: 'Chất tinh khiết, hỗn hợp, dung dịch, huyền phù, nhũ tương',
+            ready: true,
+            nodes: [
+              { id: 'g6-b16-theory', nodeIndex: 1, title: 'Lý thuyết: Hỗn hợp các chất', description: '2 phút ghi nhớ', type: 'theory' },
+              { id: 'g6-b16-n01', nodeIndex: 2, title: 'Chất tinh khiết & hỗn hợp', description: '3 câu hỏi', type: 'lesson' },
+              { id: 'g6-b16-n02', nodeIndex: 3, title: 'Dung dịch, huyền phù, nhũ tương', description: '3 câu hỏi', type: 'lesson' },
+              { id: 'g6-b16-n03', nodeIndex: 4, title: 'Sự hòa tan của chất', description: '3 câu hỏi', type: 'lesson' },
+              { id: 'g6-b16-boss', nodeIndex: 5, title: 'Thử thách Bậc thầy hỗn hợp', description: 'Thử thách lớn', type: 'checkpoint' },
+            ],
+          },
+          {
+            id: 'g6-b17',
+            lessonNumber: 17,
+            title: 'Tách chất khỏi hỗn hợp',
+            subtitle: 'Lọc, cô cạn, chiết và tách chất trong đời sống',
+            ready: true,
+            nodes: [
+              { id: 'g6-b17-theory', nodeIndex: 1, title: 'Lý thuyết: Tách chất khỏi hỗn hợp', description: '2 phút ghi nhớ', type: 'theory' },
+              { id: 'g6-b17-n01', nodeIndex: 2, title: 'Cơ sở tách chất', description: '3 câu hỏi', type: 'lesson' },
+              { id: 'g6-b17-n02', nodeIndex: 3, title: 'Lọc, cô cạn, chiết', description: '3 câu hỏi', type: 'lesson' },
+              { id: 'g6-b17-n03', nodeIndex: 4, title: 'Tách chất trong đời sống', description: '3 câu hỏi', type: 'lesson' },
+              { id: 'g6-b17-boss', nodeIndex: 5, title: 'Thử thách Kĩ thuật viên tách chất', description: 'Thử thách lớn', type: 'checkpoint' },
+              { id: 'g6-b17-chest', nodeIndex: 6, title: 'Rương kho báu Hỗn hợp', description: 'Phần thưởng hoàn thành', type: 'chest' },
+            ],
+          },
+        ],
+      },
     ],
   },
   7: {

@@ -1,0 +1,551 @@
+[
+  {
+    "id": "g6-b17-mcq-001",
+    "lessonId": "g6-b17",
+    "skillIds": [
+      "separation-basis"
+    ],
+    "difficulty": 1,
+    "prompt": "Việc tách chất ra khỏi hỗn hợp dựa vào điều gì?",
+    "answer": {
+      "kind": "mcq-single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Màu của dụng cụ thí nghiệm"
+        },
+        {
+          "id": "b",
+          "label": "Sự khác nhau về tính chất vật lí của các chất (tính tan, kích thước hạt, khối lượng riêng, nhiệt độ sôi…)"
+        },
+        {
+          "id": "c",
+          "label": "Các chất trong hỗn hợp có tính chất giống hệt nhau"
+        },
+        {
+          "id": "d",
+          "label": "Chỉ dựa vào khối lượng của cả hỗn hợp"
+        }
+      ],
+      "correctId": "b"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "text": "Nếu hai chất giống hệt nhau thì không có cách nào để tách."
+      },
+      {
+        "level": 2,
+        "text": "Muối tan, cát không tan — đó là một điểm khác nhau."
+      }
+    ],
+    "steps": [
+      {
+        "kind": "identify",
+        "title": "Đề hỏi gì?",
+        "body": "Cơ sở của việc tách chất."
+      },
+      {
+        "kind": "knowledge",
+        "title": "Ghi nhớ",
+        "body": "Tách chất dựa vào sự khác nhau về tính chất vật lí giữa các chất."
+      },
+      {
+        "kind": "answer",
+        "title": "Kết luận",
+        "body": "Dựa vào **sự khác nhau về tính chất vật lí** của các chất."
+      }
+    ],
+    "finalSolution": "Tách chất dựa vào sự khác nhau về tính chất vật lí của các chất như tính tan, kích thước hạt, khối lượng riêng, nhiệt độ sôi, khả năng bị nam châm hút.",
+    "commonMistakes": []
+  },
+  {
+    "id": "g6-b17-match-001",
+    "lessonId": "g6-b17",
+    "skillIds": [
+      "separation-basis"
+    ],
+    "difficulty": 2,
+    "prompt": "Ghép mỗi hỗn hợp với tính chất được dùng để tách các chất trong đó.",
+    "answer": {
+      "kind": "match",
+      "pairs": [
+        {
+          "left": "Bột sắt lẫn bột sulfur (lưu huỳnh)",
+          "right": "Sắt bị nam châm hút"
+        },
+        {
+          "left": "Cát lẫn muối ăn",
+          "right": "Muối tan trong nước, cát không tan"
+        },
+        {
+          "left": "Dầu ăn lẫn nước",
+          "right": "Dầu nhẹ hơn và không tan trong nước"
+        },
+        {
+          "left": "Gạo lẫn trấu",
+          "right": "Trấu nhẹ hơn hạt gạo"
+        }
+      ]
+    },
+    "hints": [
+      {
+        "level": 1,
+        "text": "Tìm điểm khác nhau rõ nhất giữa hai chất trong mỗi hỗn hợp."
+      },
+      {
+        "level": 2,
+        "text": "Sảy gạo dùng gió thổi bay trấu nhẹ."
+      }
+    ],
+    "steps": [
+      {
+        "kind": "identify",
+        "title": "Đề hỏi gì?",
+        "body": "Tìm tính chất khác nhau giúp tách từng hỗn hợp."
+      },
+      {
+        "kind": "knowledge",
+        "title": "Phân tích",
+        "body": "Sắt bị nam châm hút; muối tan còn cát không; dầu nhẹ, không tan; trấu nhẹ hơn gạo."
+      },
+      {
+        "kind": "answer",
+        "title": "Kết quả",
+        "body": "Ghép theo đúng các cặp trên."
+      }
+    ],
+    "finalSolution": "Bột sắt – sulfur: nam châm; Cát – muối: tính tan; Dầu – nước: dầu nhẹ, không tan; Gạo – trấu: trấu nhẹ hơn.",
+    "commonMistakes": []
+  },
+  {
+    "id": "g6-b17-mcq-002",
+    "lessonId": "g6-b17",
+    "skillIds": [
+      "separation-basis"
+    ],
+    "difficulty": 3,
+    "prompt": "Vì sao không thể tách muối ăn ra khỏi nước muối bằng cách lọc qua giấy lọc?",
+    "answer": {
+      "kind": "mcq-single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Vì muối tan trong nước nên đi qua giấy lọc cùng với nước"
+        },
+        {
+          "id": "b",
+          "label": "Vì muối quá nặng làm rách giấy lọc"
+        },
+        {
+          "id": "c",
+          "label": "Vì muối bị nam châm hút"
+        },
+        {
+          "id": "d",
+          "label": "Vì nước muối là chất tinh khiết"
+        }
+      ],
+      "correctId": "a"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "text": "Giấy lọc chỉ giữ lại các hạt chất rắn không tan."
+      },
+      {
+        "level": 2,
+        "text": "Muối đã tan thành dung dịch."
+      }
+    ],
+    "steps": [
+      {
+        "kind": "identify",
+        "title": "Phân tích",
+        "body": "Nước muối là dung dịch, muối đã tan."
+      },
+      {
+        "kind": "knowledge",
+        "title": "Ghi nhớ",
+        "body": "Lọc chỉ tách được chất rắn không tan; chất tan đi qua giấy lọc cùng dung môi."
+      },
+      {
+        "kind": "answer",
+        "title": "Kết luận",
+        "body": "Muối tan nên đi qua giấy lọc; phải dùng cách cô cạn."
+      }
+    ],
+    "finalSolution": "Muối tan trong nước nên đi qua giấy lọc cùng nước. Muốn lấy muối phải cô cạn.",
+    "commonMistakes": [
+      {
+        "id": "filter-dissolved",
+        "message": "Lọc không tách được chất đã tan trong nước."
+      }
+    ]
+  },
+  {
+    "id": "g6-b17-match-002",
+    "lessonId": "g6-b17",
+    "skillIds": [
+      "separation-methods"
+    ],
+    "difficulty": 1,
+    "prompt": "Ghép mỗi cách tách chất với mục đích của nó.",
+    "answer": {
+      "kind": "match",
+      "pairs": [
+        {
+          "left": "Lọc",
+          "right": "Tách chất rắn không tan ra khỏi chất lỏng"
+        },
+        {
+          "left": "Cô cạn",
+          "right": "Làm bay hơi dung môi để thu chất rắn đã tan"
+        },
+        {
+          "left": "Chiết",
+          "right": "Tách hai chất lỏng không tan vào nhau"
+        }
+      ]
+    },
+    "hints": [
+      {
+        "level": 1,
+        "text": "Lọc giữ lại chất rắn trên giấy lọc."
+      },
+      {
+        "level": 2,
+        "text": "Chiết dùng phễu chiết cho dầu và nước."
+      }
+    ],
+    "steps": [
+      {
+        "kind": "identify",
+        "title": "Đề hỏi gì?",
+        "body": "Mục đích của ba cách tách."
+      },
+      {
+        "kind": "knowledge",
+        "title": "Ghi nhớ",
+        "body": "Lọc: rắn không tan – lỏng. Cô cạn: thu chất rắn tan. Chiết: hai chất lỏng không tan vào nhau."
+      },
+      {
+        "kind": "answer",
+        "title": "Kết quả",
+        "body": "Lọc – rắn không tan; Cô cạn – thu chất tan; Chiết – hai chất lỏng."
+      }
+    ],
+    "finalSolution": "Lọc tách chất rắn không tan khỏi chất lỏng; cô cạn thu chất rắn đã tan; chiết tách hai chất lỏng không tan vào nhau.",
+    "commonMistakes": []
+  },
+  {
+    "id": "g6-b17-multi-001",
+    "lessonId": "g6-b17",
+    "skillIds": [
+      "separation-methods"
+    ],
+    "difficulty": 2,
+    "prompt": "Cần những dụng cụ nào để lọc cát lẫn trong nước?",
+    "answer": {
+      "kind": "mcq-multi",
+      "options": [
+        {
+          "id": "a",
+          "label": "Phễu"
+        },
+        {
+          "id": "b",
+          "label": "Giấy lọc"
+        },
+        {
+          "id": "c",
+          "label": "Phễu chiết"
+        },
+        {
+          "id": "d",
+          "label": "Cốc thủy tinh"
+        },
+        {
+          "id": "e",
+          "label": "Đũa thủy tinh"
+        },
+        {
+          "id": "f",
+          "label": "Đèn cồn"
+        }
+      ],
+      "correctIds": [
+        "a",
+        "b",
+        "d",
+        "e"
+      ]
+    },
+    "hints": [
+      {
+        "level": 1,
+        "text": "Lọc không cần đun nóng."
+      },
+      {
+        "level": 2,
+        "text": "Phễu chiết dùng cho hai chất lỏng không tan vào nhau."
+      }
+    ],
+    "steps": [
+      {
+        "kind": "identify",
+        "title": "Đề hỏi gì?",
+        "body": "Dụng cụ cho phép lọc."
+      },
+      {
+        "kind": "knowledge",
+        "title": "Ghi nhớ",
+        "body": "Lọc cần phễu, giấy lọc, cốc hứng, đũa thủy tinh để rót."
+      },
+      {
+        "kind": "answer",
+        "title": "Kết luận",
+        "body": "Chọn phễu, giấy lọc, cốc thủy tinh, đũa thủy tinh."
+      }
+    ],
+    "finalSolution": "Dụng cụ lọc: phễu, giấy lọc, cốc thủy tinh, đũa thủy tinh. Đèn cồn dùng khi cô cạn; phễu chiết dùng khi chiết.",
+    "commonMistakes": []
+  },
+  {
+    "id": "g6-b17-mcq-003",
+    "lessonId": "g6-b17",
+    "skillIds": [
+      "separation-methods"
+    ],
+    "difficulty": 3,
+    "prompt": "Trong phễu chiết có dầu ăn và nước đã tách thành hai lớp. Khi mở khóa phễu, chất nào chảy ra trước và vì sao?",
+    "answer": {
+      "kind": "mcq-single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Dầu ăn, vì dầu nặng hơn nước"
+        },
+        {
+          "id": "b",
+          "label": "Nước, vì nước nặng hơn dầu nên nằm ở lớp dưới"
+        },
+        {
+          "id": "c",
+          "label": "Cả hai cùng chảy ra vì đã tan vào nhau"
+        },
+        {
+          "id": "d",
+          "label": "Dầu ăn, vì dầu nằm ở lớp dưới"
+        }
+      ],
+      "correctId": "b"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "text": "Khóa phễu chiết nằm ở đáy phễu."
+      },
+      {
+        "level": 2,
+        "text": "Dầu nổi trên mặt nước."
+      }
+    ],
+    "steps": [
+      {
+        "kind": "identify",
+        "title": "Phân tích",
+        "body": "Hai lớp chất lỏng: lớp trên và lớp dưới."
+      },
+      {
+        "kind": "knowledge",
+        "title": "Ghi nhớ",
+        "body": "Dầu nhẹ hơn nước nên ở trên; khóa ở đáy nên lớp dưới chảy ra trước."
+      },
+      {
+        "kind": "answer",
+        "title": "Kết luận",
+        "body": "Nước chảy ra trước vì nước nặng hơn, nằm ở lớp dưới."
+      }
+    ],
+    "finalSolution": "Nước nặng hơn dầu nên nằm ở lớp dưới, gần khóa phễu, vì vậy chảy ra trước.",
+    "commonMistakes": [
+      {
+        "id": "oil-heavier",
+        "message": "Dầu ăn nhẹ hơn nước nên luôn nổi ở lớp trên."
+      }
+    ]
+  },
+  {
+    "id": "g6-b17-mcq-004",
+    "lessonId": "g6-b17",
+    "skillIds": [
+      "separation-in-life"
+    ],
+    "difficulty": 1,
+    "prompt": "Ở vùng biển, người dân làm muối bằng cách nào?",
+    "answer": {
+      "kind": "mcq-single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Lọc nước biển qua giấy lọc"
+        },
+        {
+          "id": "b",
+          "label": "Dùng phễu chiết tách muối khỏi nước"
+        },
+        {
+          "id": "c",
+          "label": "Dẫn nước biển vào ruộng muối, phơi nắng cho nước bay hơi để muối kết tinh"
+        },
+        {
+          "id": "d",
+          "label": "Dùng nam châm hút muối"
+        }
+      ],
+      "correctId": "c"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "text": "Muối tan trong nước biển."
+      },
+      {
+        "level": 2,
+        "text": "Ánh nắng làm nước bay hơi, giống cô cạn."
+      }
+    ],
+    "steps": [
+      {
+        "kind": "identify",
+        "title": "Đề hỏi gì?",
+        "body": "Cách làm muối từ nước biển."
+      },
+      {
+        "kind": "knowledge",
+        "title": "Ghi nhớ",
+        "body": "Làm bay hơi nước (nhờ nắng, gió) để thu muối — giống phương pháp cô cạn."
+      },
+      {
+        "kind": "answer",
+        "title": "Kết luận",
+        "body": "Phơi nước biển trên ruộng muối cho nước bay hơi, muối kết tinh."
+      }
+    ],
+    "finalSolution": "Người dân phơi nước biển trên ruộng muối; nước bay hơi, muối kết tinh lại.",
+    "commonMistakes": []
+  },
+  {
+    "id": "g6-b17-ordering-001",
+    "lessonId": "g6-b17",
+    "skillIds": [
+      "separation-in-life"
+    ],
+    "difficulty": 2,
+    "prompt": "Sắp xếp các bước tách muối ăn có lẫn cát theo đúng thứ tự.",
+    "answer": {
+      "kind": "ordering",
+      "correctOrder": [
+        "Hòa tan hỗn hợp vào nước, khuấy đều",
+        "Lọc để giữ cát lại trên giấy lọc",
+        "Đổ nước lọc (nước muối) vào bát sứ",
+        "Đun cô cạn đến khi nước bay hơi hết, thu được muối"
+      ]
+    },
+    "hints": [
+      {
+        "level": 1,
+        "text": "Muối tan trong nước, cát thì không."
+      },
+      {
+        "level": 2,
+        "text": "Lọc bỏ cát trước, cô cạn sau."
+      }
+    ],
+    "steps": [
+      {
+        "kind": "identify",
+        "title": "Mục tiêu",
+        "body": "Thu muối sạch từ hỗn hợp muối và cát."
+      },
+      {
+        "kind": "knowledge",
+        "title": "Kế hoạch",
+        "body": "Hòa tan → lọc bỏ chất không tan → cô cạn thu chất tan."
+      },
+      {
+        "kind": "answer",
+        "title": "Thứ tự",
+        "body": "Hòa tan → lọc → đổ nước lọc vào bát sứ → cô cạn."
+      }
+    ],
+    "finalSolution": "Hòa tan hỗn hợp vào nước → lọc giữ lại cát → đổ nước lọc vào bát sứ → cô cạn thu muối.",
+    "commonMistakes": [
+      {
+        "id": "evaporate-first",
+        "message": "Nếu cô cạn trước khi lọc, muối thu được vẫn còn lẫn cát."
+      }
+    ]
+  },
+  {
+    "id": "g6-b17-mcq-005",
+    "lessonId": "g6-b17",
+    "skillIds": [
+      "separation-in-life"
+    ],
+    "difficulty": 3,
+    "prompt": "Một hỗn hợp gồm dầu ăn, nước và cát. Thứ tự tách nào hợp lí?",
+    "answer": {
+      "kind": "mcq-single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Cô cạn trước, rồi lọc"
+        },
+        {
+          "id": "b",
+          "label": "Chỉ cần dùng nam châm"
+        },
+        {
+          "id": "c",
+          "label": "Chiết lấy cát ra trước"
+        },
+        {
+          "id": "d",
+          "label": "Lọc để tách cát, sau đó chiết để tách dầu ăn khỏi nước"
+        }
+      ],
+      "correctId": "d"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "text": "Cát là chất rắn không tan."
+      },
+      {
+        "level": 2,
+        "text": "Dầu và nước là hai chất lỏng không tan vào nhau."
+      }
+    ],
+    "steps": [
+      {
+        "kind": "identify",
+        "title": "Phân tích",
+        "body": "Có chất rắn không tan (cát) và hai chất lỏng không tan vào nhau (dầu, nước)."
+      },
+      {
+        "kind": "knowledge",
+        "title": "Chọn cách",
+        "body": "Cát → lọc. Dầu – nước → chiết."
+      },
+      {
+        "kind": "answer",
+        "title": "Kết luận",
+        "body": "Lọc tách cát, rồi chiết tách dầu khỏi nước."
+      }
+    ],
+    "finalSolution": "Lọc để giữ cát lại, phần nước lọc gồm dầu và nước được cho vào phễu chiết để tách riêng.",
+    "commonMistakes": []
+  }
+]

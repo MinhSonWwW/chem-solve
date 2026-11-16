@@ -85,6 +85,12 @@ export const SKILLS: Skill[] = [
   { id: 'food-concept', name: 'Lương thực & thực phẩm', grade: 6, lessonId: 'g6-b15', category: 'ly-thuyet', description: 'Phân biệt lương thực (giàu tinh bột) với thực phẩm.' },
   { id: 'nutrient-groups', name: 'Các nhóm chất dinh dưỡng', grade: 6, lessonId: 'g6-b15', category: 'ly-thuyet', description: 'Carbohydrate, protein, lipid, vitamin và chất khoáng: nguồn thực phẩm và vai trò; bữa ăn cân đối.' },
   { id: 'food-safety', name: 'Bảo quản & an toàn thực phẩm', grade: 6, lessonId: 'g6-b15', category: 'ly-thuyet', description: 'Dấu hiệu thực phẩm hỏng, cách bảo quản và chọn thực phẩm an toàn.' },
+  { id: 'pure-substance-mixture', name: 'Chất tinh khiết & hỗn hợp', grade: 6, lessonId: 'g6-b16', category: 'nhan-biet', description: 'Phân biệt chất tinh khiết, hỗn hợp đồng nhất và không đồng nhất.' },
+  { id: 'solution-suspension-emulsion', name: 'Dung dịch, huyền phù, nhũ tương', grade: 6, lessonId: 'g6-b16', category: 'nhan-biet', description: 'Chất tan, dung môi; nhận ra dung dịch, huyền phù, nhũ tương.' },
+  { id: 'dissolving', name: 'Sự hòa tan của chất', grade: 6, lessonId: 'g6-b16', category: 'thi-nghiem', description: 'Chất tan, chất không tan trong nước và các yếu tố ảnh hưởng đến sự hòa tan chất rắn.' },
+  { id: 'separation-basis', name: 'Cơ sở tách chất', grade: 6, lessonId: 'g6-b17', category: 'ly-thuyet', description: 'Tách chất dựa vào sự khác nhau về tính chất vật lí của các chất.' },
+  { id: 'separation-methods', name: 'Lọc, cô cạn, chiết', grade: 6, lessonId: 'g6-b17', category: 'thi-nghiem', description: 'Mục đích, dụng cụ và cách tiến hành lọc, cô cạn, chiết.' },
+  { id: 'separation-in-life', name: 'Tách chất trong đời sống', grade: 6, lessonId: 'g6-b17', category: 'thi-nghiem', description: 'Làm muối, lọc nước và lập kế hoạch tách hỗn hợp nhiều chất.' },
 
   // LỚP 7
   {

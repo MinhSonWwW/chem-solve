@@ -1,0 +1,765 @@
+{
+  "lessonId": "g6-b16",
+  "units": [
+    {
+      "id": "tinh-khiet-hon-hop",
+      "title": "Chất tinh khiết và hỗn hợp",
+      "fromExercises": [
+        "g6-b16-mcq-001",
+        "g6-b16-sort-001",
+        "g6-b16-mcq-002"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Hỗn hợp là gì?",
+          "difficulty": 1,
+          "explanation": "Hỗn hợp gồm nhiều chất trộn lẫn.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Chỉ gồm một chất"
+              },
+              {
+                "id": "b",
+                "label": "Gồm hai hay nhiều chất trộn lẫn với nhau"
+              },
+              {
+                "id": "c",
+                "label": "Một chất có tính chất không đổi"
+              },
+              {
+                "id": "d",
+                "label": "Chất cháy được"
+              }
+            ],
+            "correctId": "b"
+          }
+        },
+        {
+          "id": "q2",
+          "prompt": "Hỗn hợp nào sau đây là hỗn hợp đồng nhất?",
+          "difficulty": 1,
+          "explanation": "Nước muối có thành phần giống nhau ở mọi vị trí.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Nước muối"
+              },
+              {
+                "id": "b",
+                "label": "Nước lẫn cát"
+              },
+              {
+                "id": "c",
+                "label": "Cát trộn sỏi"
+              },
+              {
+                "id": "d",
+                "label": "Dầu ăn và nước"
+              }
+            ],
+            "correctId": "a"
+          }
+        },
+        {
+          "id": "q3",
+          "prompt": "Các nhận định sau về chất tinh khiết và hỗn hợp là đúng hay sai?",
+          "difficulty": 1,
+          "explanation": "Nước biển chứa muối và nhiều chất khác nên là hỗn hợp.",
+          "answer": {
+            "kind": "true-false",
+            "statements": [
+              {
+                "id": "s1",
+                "text": "Không khí là hỗn hợp của nhiều chất khí.",
+                "correct": true
+              },
+              {
+                "id": "s2",
+                "text": "Nước biển là chất tinh khiết.",
+                "correct": false
+              },
+              {
+                "id": "s3",
+                "text": "Nước cất là chất tinh khiết.",
+                "correct": true
+              }
+            ]
+          }
+        },
+        {
+          "id": "q4",
+          "prompt": "Xếp các hỗn hợp sau vào nhóm đồng nhất hoặc không đồng nhất.",
+          "difficulty": 2,
+          "explanation": "Hỗn hợp không đồng nhất có thể nhìn thấy các chất riêng.",
+          "answer": {
+            "kind": "sort",
+            "buckets": [
+              {
+                "id": "dn",
+                "label": "Hỗn hợp đồng nhất"
+              },
+              {
+                "id": "kdn",
+                "label": "Hỗn hợp không đồng nhất"
+              }
+            ],
+            "items": [
+              {
+                "id": "i1",
+                "label": "Nước đường",
+                "bucketId": "dn"
+              },
+              {
+                "id": "i2",
+                "label": "Giấm ăn",
+                "bucketId": "dn"
+              },
+              {
+                "id": "i3",
+                "label": "Nước muối loãng",
+                "bucketId": "dn"
+              },
+              {
+                "id": "i4",
+                "label": "Nước lẫn cát",
+                "bucketId": "kdn"
+              },
+              {
+                "id": "i5",
+                "label": "Muối trộn hạt tiêu",
+                "bucketId": "kdn"
+              },
+              {
+                "id": "i6",
+                "label": "Nước phù sa",
+                "bucketId": "kdn"
+              }
+            ]
+          }
+        },
+        {
+          "id": "q5",
+          "prompt": "Vì sao nước khoáng đóng chai không phải là chất tinh khiết?",
+          "difficulty": 2,
+          "explanation": "Nước khoáng gồm nước và các chất khoáng hòa tan.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Vì ngoài nước còn có một số chất khoáng hòa tan"
+              },
+              {
+                "id": "b",
+                "label": "Vì nước khoáng có màu"
+              },
+              {
+                "id": "c",
+                "label": "Vì nước khoáng không uống được"
+              },
+              {
+                "id": "d",
+                "label": "Vì nước khoáng là chất rắn"
+              }
+            ],
+            "correctId": "a"
+          }
+        },
+        {
+          "id": "q6",
+          "prompt": "Chọn các phát biểu đúng về chất tinh khiết.",
+          "difficulty": 2,
+          "explanation": "Chất tinh khiết chỉ có một chất nên không tách thêm được.",
+          "answer": {
+            "kind": "mcq-multi",
+            "options": [
+              {
+                "id": "a",
+                "label": "Chỉ gồm một chất"
+              },
+              {
+                "id": "b",
+                "label": "Có tính chất xác định, không đổi"
+              },
+              {
+                "id": "c",
+                "label": "Có thể tách thành nhiều chất khác nhau bằng cách lọc"
+              },
+              {
+                "id": "d",
+                "label": "Nước cất là một ví dụ"
+              }
+            ],
+            "correctIds": [
+              "a",
+              "b",
+              "d"
+            ]
+          }
+        },
+        {
+          "id": "q7",
+          "prompt": "Hai cốc nước trong suốt trông giống nhau: một cốc nước cất, một cốc nước muối loãng. Cách đơn giản, an toàn để phân biệt (không nếm) là gì?",
+          "difficulty": 3,
+          "explanation": "Nước bay hơi hết, muối còn lại thành cặn trắng.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Nhìn màu nước"
+              },
+              {
+                "id": "b",
+                "label": "Ngửi mùi"
+              },
+              {
+                "id": "c",
+                "label": "Đun cạn một ít nước ở mỗi cốc: cốc còn cặn trắng là nước muối"
+              },
+              {
+                "id": "d",
+                "label": "Lắc mạnh hai cốc"
+              }
+            ],
+            "correctId": "c"
+          }
+        },
+        {
+          "id": "q8",
+          "prompt": "Vàng 24K gần như là vàng nguyên chất, còn vàng 18K có pha thêm kim loại khác. Nhận xét nào đúng?",
+          "difficulty": 3,
+          "explanation": "Pha thêm kim loại khác tức là trộn nhiều chất → hỗn hợp.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Vàng 18K là hỗn hợp, vàng 24K gần như là chất tinh khiết"
+              },
+              {
+                "id": "b",
+                "label": "Cả hai đều là chất tinh khiết"
+              },
+              {
+                "id": "c",
+                "label": "Vàng 24K là hỗn hợp"
+              },
+              {
+                "id": "d",
+                "label": "Cả hai đều là dung dịch"
+              }
+            ],
+            "correctId": "a"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dung-dich",
+      "title": "Dung dịch, huyền phù, nhũ tương",
+      "fromExercises": [
+        "g6-b16-mcq-003",
+        "g6-b16-sort-002",
+        "g6-b16-mcq-004"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Trong dung dịch muối ăn, nước đóng vai trò gì?",
+          "difficulty": 1,
+          "explanation": "Nước hòa tan muối nên là dung môi.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Dung môi"
+              },
+              {
+                "id": "b",
+                "label": "Chất tan"
+              },
+              {
+                "id": "c",
+                "label": "Huyền phù"
+              },
+              {
+                "id": "d",
+                "label": "Nhũ tương"
+              }
+            ],
+            "correctId": "a"
+          }
+        },
+        {
+          "id": "q2",
+          "prompt": "Dầu ăn lắc mạnh với nước tạo thành hỗn hợp gì?",
+          "difficulty": 1,
+          "explanation": "Dầu là chất lỏng không tan trong nước.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Dung dịch"
+              },
+              {
+                "id": "b",
+                "label": "Huyền phù"
+              },
+              {
+                "id": "c",
+                "label": "Nhũ tương"
+              },
+              {
+                "id": "d",
+                "label": "Chất tinh khiết"
+              }
+            ],
+            "correctId": "c"
+          }
+        },
+        {
+          "id": "q3",
+          "prompt": "Nước phù sa (nước lẫn đất mịn) thuộc loại hỗn hợp nào?",
+          "difficulty": 1,
+          "explanation": "Hạt đất rắn lơ lửng trong nước.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Dung dịch"
+              },
+              {
+                "id": "b",
+                "label": "Huyền phù"
+              },
+              {
+                "id": "c",
+                "label": "Nhũ tương"
+              },
+              {
+                "id": "d",
+                "label": "Chất tinh khiết"
+              }
+            ],
+            "correctId": "b"
+          }
+        },
+        {
+          "id": "q4",
+          "prompt": "Ghép mỗi khái niệm với mô tả đúng.",
+          "difficulty": 2,
+          "explanation": "Phân biệt theo chất bị phân tán là rắn hay lỏng, có tan hay không.",
+          "answer": {
+            "kind": "match",
+            "pairs": [
+              {
+                "left": "Dung dịch",
+                "right": "Hỗn hợp đồng nhất của chất tan và dung môi"
+              },
+              {
+                "left": "Huyền phù",
+                "right": "Hạt chất rắn lơ lửng trong chất lỏng"
+              },
+              {
+                "left": "Nhũ tương",
+                "right": "Chất lỏng phân tán trong chất lỏng khác không tan vào nhau"
+              },
+              {
+                "left": "Dung môi",
+                "right": "Chất dùng để hòa tan chất khác"
+              }
+            ]
+          }
+        },
+        {
+          "id": "q5",
+          "prompt": "Các nhận định sau về dung dịch, huyền phù, nhũ tương là đúng hay sai?",
+          "difficulty": 2,
+          "explanation": "Nhũ tương để yên sẽ tách lớp.",
+          "answer": {
+            "kind": "true-false",
+            "statements": [
+              {
+                "id": "s1",
+                "text": "Dung dịch là hỗn hợp đồng nhất.",
+                "correct": true
+              },
+              {
+                "id": "s2",
+                "text": "Huyền phù để lâu thì chất rắn lắng xuống.",
+                "correct": true
+              },
+              {
+                "id": "s3",
+                "text": "Nhũ tương dầu và nước để yên vẫn đồng nhất mãi mãi.",
+                "correct": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "q6",
+          "prompt": "Cho một thìa bột mì vào nước rồi khuấy, thu được hỗn hợp đục. Hỗn hợp đó là gì?",
+          "difficulty": 2,
+          "explanation": "Bột mì không tan, lơ lửng trong nước.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Dung dịch"
+              },
+              {
+                "id": "b",
+                "label": "Huyền phù"
+              },
+              {
+                "id": "c",
+                "label": "Nhũ tương"
+              },
+              {
+                "id": "d",
+                "label": "Chất tinh khiết"
+              }
+            ],
+            "correctId": "b"
+          }
+        },
+        {
+          "id": "q7",
+          "prompt": "Trên chai thuốc nước có ghi \"Lắc kĩ trước khi dùng\". Vì sao cần lắc?",
+          "difficulty": 3,
+          "explanation": "Lắc đều giúp mỗi lần uống có đủ lượng thuốc.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Để thuốc nóng lên"
+              },
+              {
+                "id": "b",
+                "label": "Vì thuốc là huyền phù hoặc nhũ tương, để lâu các chất lắng xuống hoặc tách lớp; lắc để thuốc phân bố đều"
+              },
+              {
+                "id": "c",
+                "label": "Để thuốc thành chất tinh khiết"
+              },
+              {
+                "id": "d",
+                "label": "Để thuốc bay hơi bớt"
+              }
+            ],
+            "correctId": "b"
+          }
+        },
+        {
+          "id": "q8",
+          "prompt": "Những hỗn hợp nào là dung dịch?",
+          "difficulty": 3,
+          "explanation": "Nước phù sa là huyền phù; dầu lắc với nước là nhũ tương.",
+          "answer": {
+            "kind": "mcq-multi",
+            "options": [
+              {
+                "id": "a",
+                "label": "Nước muối"
+              },
+              {
+                "id": "b",
+                "label": "Nước đường"
+              },
+              {
+                "id": "c",
+                "label": "Giấm ăn"
+              },
+              {
+                "id": "d",
+                "label": "Nước phù sa"
+              },
+              {
+                "id": "e",
+                "label": "Dầu ăn lắc với nước"
+              }
+            ],
+            "correctIds": [
+              "a",
+              "b",
+              "c"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "hoa-tan",
+      "title": "Sự hòa tan của chất",
+      "fromExercises": [
+        "g6-b16-mcq-005",
+        "g6-b16-tf-001",
+        "g6-b16-mcq-006"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Chất nào dưới đây tan tốt trong nước?",
+          "difficulty": 1,
+          "explanation": "Muối ăn tan tạo thành nước muối.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Cát"
+              },
+              {
+                "id": "b",
+                "label": "Dầu ăn"
+              },
+              {
+                "id": "c",
+                "label": "Muối ăn"
+              },
+              {
+                "id": "d",
+                "label": "Đá vôi"
+              }
+            ],
+            "correctId": "c"
+          }
+        },
+        {
+          "id": "q2",
+          "prompt": "Các nhận định sau về tính tan trong nước là đúng hay sai?",
+          "difficulty": 1,
+          "explanation": "Đá vôi không tan trong nước.",
+          "answer": {
+            "kind": "true-false",
+            "statements": [
+              {
+                "id": "s1",
+                "text": "Dầu ăn không tan trong nước.",
+                "correct": true
+              },
+              {
+                "id": "s2",
+                "text": "Đá vôi tan tốt trong nước.",
+                "correct": false
+              },
+              {
+                "id": "s3",
+                "text": "Đường tan được trong nước.",
+                "correct": true
+              }
+            ]
+          }
+        },
+        {
+          "id": "q3",
+          "prompt": "Việc nào giúp muối tan nhanh hơn trong nước?",
+          "difficulty": 1,
+          "explanation": "Khuấy giúp muối tiếp xúc với nước nhiều hơn.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Để yên cốc nước"
+              },
+              {
+                "id": "b",
+                "label": "Khuấy đều"
+              },
+              {
+                "id": "c",
+                "label": "Dùng cục muối thật to"
+              },
+              {
+                "id": "d",
+                "label": "Dùng nước đá"
+              }
+            ],
+            "correctId": "b"
+          }
+        },
+        {
+          "id": "q4",
+          "prompt": "Yếu tố nào ảnh hưởng đến lượng chất rắn hòa tan được trong nước?",
+          "difficulty": 2,
+          "explanation": "Màu cốc không ảnh hưởng đến sự hòa tan.",
+          "answer": {
+            "kind": "mcq-multi",
+            "options": [
+              {
+                "id": "a",
+                "label": "Loại chất rắn"
+              },
+              {
+                "id": "b",
+                "label": "Nhiệt độ của nước"
+              },
+              {
+                "id": "c",
+                "label": "Lượng nước"
+              },
+              {
+                "id": "d",
+                "label": "Màu của cốc đựng"
+              }
+            ],
+            "correctIds": [
+              "a",
+              "b",
+              "c"
+            ]
+          }
+        },
+        {
+          "id": "q5",
+          "prompt": "Xếp các chất sau vào nhóm tan hoặc không tan trong nước.",
+          "difficulty": 2,
+          "explanation": "Chất không tan sẽ lắng xuống, nổi lên hoặc tách lớp.",
+          "answer": {
+            "kind": "sort",
+            "buckets": [
+              {
+                "id": "tan",
+                "label": "Tan trong nước"
+              },
+              {
+                "id": "ktan",
+                "label": "Không tan trong nước"
+              }
+            ],
+            "items": [
+              {
+                "id": "i1",
+                "label": "Muối ăn",
+                "bucketId": "tan"
+              },
+              {
+                "id": "i2",
+                "label": "Đường",
+                "bucketId": "tan"
+              },
+              {
+                "id": "i3",
+                "label": "Bột ngọt",
+                "bucketId": "tan"
+              },
+              {
+                "id": "i4",
+                "label": "Cát",
+                "bucketId": "ktan"
+              },
+              {
+                "id": "i5",
+                "label": "Dầu ăn",
+                "bucketId": "ktan"
+              },
+              {
+                "id": "i6",
+                "label": "Đá vôi",
+                "bucketId": "ktan"
+              }
+            ]
+          }
+        },
+        {
+          "id": "q6",
+          "prompt": "Cho thêm dần muối vào cốc nước và khuấy, đến lúc muối không tan thêm được nữa. Điều này cho thấy gì?",
+          "difficulty": 2,
+          "explanation": "Ở mỗi nhiệt độ, lượng nước có hạn chỉ hòa tan được lượng muối có hạn.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Một lượng nước nhất định chỉ hòa tan được một lượng muối nhất định"
+              },
+              {
+                "id": "b",
+                "label": "Muối đã biến thành chất khác"
+              },
+              {
+                "id": "c",
+                "label": "Nước đã bay hơi hết"
+              },
+              {
+                "id": "d",
+                "label": "Muối không tan trong nước"
+              }
+            ],
+            "correctId": "a"
+          }
+        },
+        {
+          "id": "q7",
+          "prompt": "Vì sao khi pha cà phê, người ta thường dùng nước nóng thay vì nước lạnh?",
+          "difficulty": 3,
+          "explanation": "Nhiệt độ cao giúp nhiều chất rắn tan nhanh và nhiều hơn.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Vì nước lạnh không phải là dung môi"
+              },
+              {
+                "id": "b",
+                "label": "Vì nước nóng giúp các chất trong cà phê tan nhanh và nhiều hơn"
+              },
+              {
+                "id": "c",
+                "label": "Vì cà phê chỉ tan ở 200 °C"
+              },
+              {
+                "id": "d",
+                "label": "Vì nước nóng làm cà phê nhẹ hơn"
+              }
+            ],
+            "correctId": "b"
+          }
+        },
+        {
+          "id": "q8",
+          "prompt": "Ở cùng nhiệt độ, bạn A hòa tan muối vào 100 mL nước, bạn B hòa tan cùng loại muối vào 200 mL nước, đến khi không tan thêm được. Bạn nào hòa tan được nhiều muối hơn?",
+          "difficulty": 3,
+          "explanation": "Lượng nước càng nhiều thì hòa tan được càng nhiều muối.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Bạn A"
+              },
+              {
+                "id": "b",
+                "label": "Bạn B"
+              },
+              {
+                "id": "c",
+                "label": "Như nhau"
+              },
+              {
+                "id": "d",
+                "label": "Không thể biết"
+              }
+            ],
+            "correctId": "b"
+          }
+        }
+      ]
+    }
+  ]
+}

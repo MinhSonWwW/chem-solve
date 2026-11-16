@@ -1,0 +1,710 @@
+{
+  "lessonId": "g6-b17",
+  "units": [
+    {
+      "id": "co-so-tach",
+      "title": "Cơ sở tách chất",
+      "fromExercises": [
+        "g6-b17-mcq-001",
+        "g6-b17-match-001",
+        "g6-b17-mcq-002"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Tính chất nào giúp tách được cát ra khỏi nước muối bằng cách lọc?",
+          "difficulty": 1,
+          "explanation": "Lọc giữ lại chất rắn không tan.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Cát không tan trong nước, hạt cát bị giấy lọc giữ lại"
+              },
+              {
+                "id": "b",
+                "label": "Cát tan trong nước"
+              },
+              {
+                "id": "c",
+                "label": "Cát nhẹ hơn nước"
+              },
+              {
+                "id": "d",
+                "label": "Cát bị nam châm hút"
+              }
+            ],
+            "correctId": "a"
+          }
+        },
+        {
+          "id": "q2",
+          "prompt": "Các nhận định sau về cơ sở tách chất là đúng hay sai?",
+          "difficulty": 1,
+          "explanation": "Lọc chỉ dùng cho chất rắn không tan trong chất lỏng.",
+          "answer": {
+            "kind": "true-false",
+            "statements": [
+              {
+                "id": "s1",
+                "text": "Có thể dùng nam châm tách vụn sắt khỏi cát.",
+                "correct": true
+              },
+              {
+                "id": "s2",
+                "text": "Muốn tách chất phải dựa vào sự khác nhau về tính chất của các chất.",
+                "correct": true
+              },
+              {
+                "id": "s3",
+                "text": "Mọi hỗn hợp đều tách được bằng cách lọc.",
+                "correct": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "q3",
+          "prompt": "Tách chất ra khỏi hỗn hợp nhằm mục đích gì?",
+          "difficulty": 1,
+          "explanation": "Tách chất là biến đổi vật lí, không tạo ra chất mới.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Làm hỗn hợp bẩn hơn"
+              },
+              {
+                "id": "b",
+                "label": "Thu được chất tinh khiết hơn hoặc loại bỏ chất không mong muốn"
+              },
+              {
+                "id": "c",
+                "label": "Tạo ra chất mới"
+              },
+              {
+                "id": "d",
+                "label": "Làm các chất tan vào nhau"
+              }
+            ],
+            "correctId": "b"
+          }
+        },
+        {
+          "id": "q4",
+          "prompt": "Ghép mỗi hỗn hợp với cách tách phù hợp.",
+          "difficulty": 2,
+          "explanation": "Mỗi cách tách dùng một điểm khác nhau giữa các chất.",
+          "answer": {
+            "kind": "match",
+            "pairs": [
+              {
+                "left": "Nước lẫn cát",
+                "right": "Lọc"
+              },
+              {
+                "left": "Nước muối (cần lấy muối)",
+                "right": "Cô cạn"
+              },
+              {
+                "left": "Dầu ăn lẫn nước",
+                "right": "Chiết"
+              },
+              {
+                "left": "Mạt sắt lẫn cát",
+                "right": "Dùng nam châm"
+              }
+            ]
+          }
+        },
+        {
+          "id": "q5",
+          "prompt": "Người ta sảy gạo bằng nia trong gió để loại trấu. Cách này dựa vào tính chất nào?",
+          "difficulty": 2,
+          "explanation": "Sảy dựa vào sự khác nhau về độ nặng nhẹ.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Trấu nhẹ hơn hạt gạo nên bị gió thổi ra ngoài"
+              },
+              {
+                "id": "b",
+                "label": "Trấu tan trong nước"
+              },
+              {
+                "id": "c",
+                "label": "Trấu bị nam châm hút"
+              },
+              {
+                "id": "d",
+                "label": "Trấu nặng hơn gạo"
+              }
+            ],
+            "correctId": "a"
+          }
+        },
+        {
+          "id": "q6",
+          "prompt": "Đãi cát tìm vàng dựa vào tính chất nào?",
+          "difficulty": 2,
+          "explanation": "Hạt nặng lắng xuống, hạt nhẹ bị nước cuốn đi.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Vàng tan trong nước"
+              },
+              {
+                "id": "b",
+                "label": "Vàng nặng hơn cát nên lắng xuống đáy khi lắc cùng nước"
+              },
+              {
+                "id": "c",
+                "label": "Vàng bị nam châm hút"
+              },
+              {
+                "id": "d",
+                "label": "Vàng nhẹ hơn cát"
+              }
+            ],
+            "correctId": "b"
+          }
+        },
+        {
+          "id": "q7",
+          "prompt": "Mẹ làm rơi một nắm đinh ghim bằng sắt lẫn vào hộp cúc áo bằng nhựa. Cách nhanh nhất để lấy riêng đinh ghim là gì?",
+          "difficulty": 3,
+          "explanation": "Sắt bị nam châm hút, nhựa thì không.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Đổ nước vào hộp rồi lọc"
+              },
+              {
+                "id": "b",
+                "label": "Đun nóng hộp cúc"
+              },
+              {
+                "id": "c",
+                "label": "Dùng nam châm hút đinh ghim sắt"
+              },
+              {
+                "id": "d",
+                "label": "Cho vào phễu chiết"
+              }
+            ],
+            "correctId": "c"
+          }
+        },
+        {
+          "id": "q8",
+          "prompt": "Rây bột mì để loại bỏ những hạt vón cục to dựa vào tính chất nào?",
+          "difficulty": 3,
+          "explanation": "Hạt nhỏ lọt qua lỗ rây, hạt to bị giữ lại.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Tính tan"
+              },
+              {
+                "id": "b",
+                "label": "Kích thước hạt khác nhau"
+              },
+              {
+                "id": "c",
+                "label": "Nhiệt độ sôi"
+              },
+              {
+                "id": "d",
+                "label": "Màu sắc"
+              }
+            ],
+            "correctId": "b"
+          }
+        }
+      ]
+    },
+    {
+      "id": "loc-co-can-chiet",
+      "title": "Lọc, cô cạn, chiết",
+      "fromExercises": [
+        "g6-b17-match-002",
+        "g6-b17-multi-001",
+        "g6-b17-mcq-003"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Dụng cụ dùng để chiết dầu ăn ra khỏi nước là gì?",
+          "difficulty": 1,
+          "explanation": "Phễu chiết có khóa ở đáy để cho lớp dưới chảy ra.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Giấy lọc"
+              },
+              {
+                "id": "b",
+                "label": "Phễu chiết"
+              },
+              {
+                "id": "c",
+                "label": "Bát sứ"
+              },
+              {
+                "id": "d",
+                "label": "Nam châm"
+              }
+            ],
+            "correctId": "b"
+          }
+        },
+        {
+          "id": "q2",
+          "prompt": "Phương pháp cô cạn dùng để làm gì?",
+          "difficulty": 1,
+          "explanation": "Cô cạn: đun cho nước bay hơi hết.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Thu chất rắn đã tan trong dung dịch bằng cách làm bay hơi dung môi"
+              },
+              {
+                "id": "b",
+                "label": "Tách hai chất lỏng không tan vào nhau"
+              },
+              {
+                "id": "c",
+                "label": "Tách vụn sắt"
+              },
+              {
+                "id": "d",
+                "label": "Giữ cát lại trên giấy lọc"
+              }
+            ],
+            "correctId": "a"
+          }
+        },
+        {
+          "id": "q3",
+          "prompt": "Các nhận định sau về lọc và cô cạn là đúng hay sai?",
+          "difficulty": 1,
+          "explanation": "Dầu và nước cần tách bằng cách chiết.",
+          "answer": {
+            "kind": "true-false",
+            "statements": [
+              {
+                "id": "s1",
+                "text": "Khi lọc, chất rắn không tan được giữ lại trên giấy lọc.",
+                "correct": true
+              },
+              {
+                "id": "s2",
+                "text": "Cô cạn nước muối sẽ thu được muối ăn.",
+                "correct": true
+              },
+              {
+                "id": "s3",
+                "text": "Có thể tách dầu ăn ra khỏi nước bằng giấy lọc thông thường.",
+                "correct": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "q4",
+          "prompt": "Cần những dụng cụ nào để cô cạn nước muối?",
+          "difficulty": 2,
+          "explanation": "Cô cạn cần đun nóng dung dịch trong bát sứ.",
+          "answer": {
+            "kind": "mcq-multi",
+            "options": [
+              {
+                "id": "a",
+                "label": "Bát sứ"
+              },
+              {
+                "id": "b",
+                "label": "Đèn cồn"
+              },
+              {
+                "id": "c",
+                "label": "Giá đỡ hoặc kiềng"
+              },
+              {
+                "id": "d",
+                "label": "Phễu chiết"
+              }
+            ],
+            "correctIds": [
+              "a",
+              "b",
+              "c"
+            ]
+          }
+        },
+        {
+          "id": "q5",
+          "prompt": "Lọc hỗn hợp nước muối có lẫn cát, nước lọc chảy xuống cốc chứa những gì?",
+          "difficulty": 2,
+          "explanation": "Muối tan nên đi qua giấy lọc cùng nước.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Chỉ có cát"
+              },
+              {
+                "id": "b",
+                "label": "Nước và muối đã hòa tan"
+              },
+              {
+                "id": "c",
+                "label": "Chỉ có nước cất"
+              },
+              {
+                "id": "d",
+                "label": "Nước và cát"
+              }
+            ],
+            "correctId": "b"
+          }
+        },
+        {
+          "id": "q6",
+          "prompt": "Sắp xếp các bước chiết dầu ăn ra khỏi nước theo đúng thứ tự.",
+          "difficulty": 2,
+          "explanation": "Phải chờ tách lớp rồi mới mở khóa.",
+          "answer": {
+            "kind": "ordering",
+            "correctOrder": [
+              "Đổ hỗn hợp dầu và nước vào phễu chiết",
+              "Để yên cho dầu và nước tách thành hai lớp",
+              "Mở khóa cho lớp nước ở dưới chảy xuống cốc",
+              "Khóa lại khi lớp nước vừa chảy hết, dầu còn lại trong phễu"
+            ]
+          }
+        },
+        {
+          "id": "q7",
+          "prompt": "Bạn Bình lọc nước đục nhưng nước chảy xuống cốc vẫn còn đục. Nguyên nhân có thể là gì?",
+          "difficulty": 3,
+          "explanation": "Hạt bẩn lọt qua chỗ rách hoặc tràn qua mép giấy.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Nước quá sạch"
+              },
+              {
+                "id": "b",
+                "label": "Giấy lọc bị rách hoặc rót nước tràn qua mép giấy lọc"
+              },
+              {
+                "id": "c",
+                "label": "Dùng đũa thủy tinh để rót"
+              },
+              {
+                "id": "d",
+                "label": "Đặt cốc hứng dưới phễu"
+              }
+            ],
+            "correctId": "b"
+          }
+        },
+        {
+          "id": "q8",
+          "prompt": "Xăng và nước không tan vào nhau, xăng nổi lên trên. Nên dùng cách nào để tách chúng?",
+          "difficulty": 3,
+          "explanation": "Hai chất lỏng không tan vào nhau → chiết. Xăng rất dễ cháy nên tuyệt đối không đun nóng.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Lọc"
+              },
+              {
+                "id": "b",
+                "label": "Cô cạn"
+              },
+              {
+                "id": "c",
+                "label": "Chiết"
+              },
+              {
+                "id": "d",
+                "label": "Dùng nam châm"
+              }
+            ],
+            "correctId": "c"
+          }
+        }
+      ]
+    },
+    {
+      "id": "doi-song",
+      "title": "Tách chất trong đời sống",
+      "fromExercises": [
+        "g6-b17-mcq-004",
+        "g6-b17-ordering-001",
+        "g6-b17-mcq-005"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Người ta vớt lớp mỡ nổi trên mặt nồi nước dùng là dựa vào tính chất nào?",
+          "difficulty": 1,
+          "explanation": "Mỡ nổi thành lớp trên mặt nước nên vớt được.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Mỡ nhẹ hơn nước và không tan trong nước"
+              },
+              {
+                "id": "b",
+                "label": "Mỡ tan trong nước"
+              },
+              {
+                "id": "c",
+                "label": "Mỡ nặng hơn nước"
+              },
+              {
+                "id": "d",
+                "label": "Mỡ bị nam châm hút"
+              }
+            ],
+            "correctId": "a"
+          }
+        },
+        {
+          "id": "q2",
+          "prompt": "Các nhận định sau về tách chất trong đời sống là đúng hay sai?",
+          "difficulty": 1,
+          "explanation": "Muối tan trong nước nên đi qua lớp cát, sỏi.",
+          "answer": {
+            "kind": "true-false",
+            "statements": [
+              {
+                "id": "s1",
+                "text": "Bể lọc nước bằng cát, sỏi giữ lại các hạt bẩn không tan.",
+                "correct": true
+              },
+              {
+                "id": "s2",
+                "text": "Phơi nước biển cho nước bay hơi để thu muối.",
+                "correct": true
+              },
+              {
+                "id": "s3",
+                "text": "Lọc nước biển qua cát, sỏi sẽ loại bỏ hết muối.",
+                "correct": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "q3",
+          "prompt": "Pha trà bằng túi lọc: túi lọc có tác dụng giống phương pháp nào?",
+          "difficulty": 1,
+          "explanation": "Túi lọc giữ bã trà lại, nước trà đi qua.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Lọc"
+              },
+              {
+                "id": "b",
+                "label": "Cô cạn"
+              },
+              {
+                "id": "c",
+                "label": "Chiết"
+              },
+              {
+                "id": "d",
+                "label": "Dùng nam châm"
+              }
+            ],
+            "correctId": "a"
+          }
+        },
+        {
+          "id": "q4",
+          "prompt": "Những hoạt động nào trong đời sống dùng phương pháp lọc?",
+          "difficulty": 2,
+          "explanation": "Phơi nước biển là làm bay hơi; nam châm dựa vào tính bị hút.",
+          "answer": {
+            "kind": "mcq-multi",
+            "options": [
+              {
+                "id": "a",
+                "label": "Lọc bã khi làm sữa đậu nành"
+              },
+              {
+                "id": "b",
+                "label": "Lọc nước giếng qua bể cát, sỏi"
+              },
+              {
+                "id": "c",
+                "label": "Phơi nước biển làm muối"
+              },
+              {
+                "id": "d",
+                "label": "Dùng nam châm hút đinh"
+              }
+            ],
+            "correctIds": [
+              "a",
+              "b"
+            ]
+          }
+        },
+        {
+          "id": "q5",
+          "prompt": "Xếp các hoạt động sau theo phương pháp tách chất được dùng.",
+          "difficulty": 2,
+          "explanation": "Lọc giữ chất rắn; cô cạn làm bay hơi nước để thu chất tan.",
+          "answer": {
+            "kind": "sort",
+            "buckets": [
+              {
+                "id": "loc",
+                "label": "Lọc"
+              },
+              {
+                "id": "cocan",
+                "label": "Cô cạn, làm bay hơi"
+              }
+            ],
+            "items": [
+              {
+                "id": "i1",
+                "label": "Pha cà phê bằng phin",
+                "bucketId": "loc"
+              },
+              {
+                "id": "i2",
+                "label": "Dùng rá chắt nước khi vo gạo",
+                "bucketId": "loc"
+              },
+              {
+                "id": "i3",
+                "label": "Làm muối từ nước biển",
+                "bucketId": "cocan"
+              },
+              {
+                "id": "i4",
+                "label": "Đun cạn nước muối để thu muối",
+                "bucketId": "cocan"
+              }
+            ]
+          }
+        },
+        {
+          "id": "q6",
+          "prompt": "Một số gia đình dùng bể lọc gồm các lớp sỏi, cát, than hoa để lọc nước giếng. Nhận xét nào đúng về nước sau khi lọc?",
+          "difficulty": 2,
+          "explanation": "Lọc không loại hết chất tan và vi khuẩn.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Đã trở thành nước cất"
+              },
+              {
+                "id": "b",
+                "label": "Chắc chắn đã hết vi khuẩn"
+              },
+              {
+                "id": "c",
+                "label": "Trong hơn vì hạt bẩn không tan bị giữ lại, nhưng vẫn nên đun sôi trước khi uống"
+              },
+              {
+                "id": "d",
+                "label": "Chứa nhiều cát hơn"
+              }
+            ],
+            "correctId": "c"
+          }
+        },
+        {
+          "id": "q7",
+          "prompt": "Khi xảy ra sự cố tràn dầu trên biển, người ta dùng phao quây và thiết bị hút lớp dầu nổi. Cách làm này dựa trên tính chất nào?",
+          "difficulty": 3,
+          "explanation": "Lớp dầu nổi trên mặt biển nên có thể quây lại và hút đi.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Dầu nhẹ hơn nước, không tan trong nước nên nổi thành lớp trên mặt"
+              },
+              {
+                "id": "b",
+                "label": "Dầu tan hoàn toàn trong nước biển"
+              },
+              {
+                "id": "c",
+                "label": "Dầu nặng hơn nước"
+              },
+              {
+                "id": "d",
+                "label": "Dầu bị nam châm hút"
+              }
+            ],
+            "correctId": "a"
+          }
+        },
+        {
+          "id": "q8",
+          "prompt": "Hỗn hợp gồm mạt sắt, muối ăn và cát. Thứ tự tách nào hợp lí nhất?",
+          "difficulty": 3,
+          "explanation": "Tách từng chất dựa vào từng điểm khác nhau: bị nam châm hút, tính tan.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Cô cạn → lọc → dùng nam châm"
+              },
+              {
+                "id": "b",
+                "label": "Dùng nam châm hút mạt sắt → hòa tan phần còn lại vào nước, lọc lấy cát → cô cạn nước lọc thu muối"
+              },
+              {
+                "id": "c",
+                "label": "Chiết → lọc → cô cạn"
+              },
+              {
+                "id": "d",
+                "label": "Chỉ cần lọc một lần"
+              }
+            ],
+            "correctId": "b"
+          }
+        }
+      ]
+    }
+  ]
+}
