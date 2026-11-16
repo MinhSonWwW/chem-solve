@@ -75,6 +75,19 @@ Dữ liệu curriculum được thiết kế linh hoạt cho phép mở rộng m
 
 ### 2.1. 🧪 Môn Hóa học (`chem`)
 
+- **Lớp 6:**
+  - **Chương 2: Chất quanh ta**
+    - Bài 9: Sự đa dạng của chất
+    - Bài 10: Các thể của chất và sự chuyển thể
+    - Bài 11: Oxygen. Không khí
+  - **Chương 3: Một số vật liệu, nguyên liệu, nhiên liệu, lương thực – thực phẩm thông dụng**
+    - Bài 12: Một số vật liệu
+    - Bài 13: Một số nguyên liệu (đá vôi $CaCO_3$, quặng)
+    - Bài 14: Một số nhiên liệu
+    - Bài 15: Một số lương thực, thực phẩm
+  - **Chương 4: Hỗn hợp. Tách chất ra khỏi hỗn hợp**
+    - Bài 16: Hỗn hợp các chất (chất tinh khiết, dung dịch, huyền phù, nhũ tương)
+    - Bài 17: Tách chất khỏi hỗn hợp (lọc, cô cạn, chiết)
 - **Lớp 7:**
   - **Bài 1:** Phương pháp và kĩ năng học tập môn Khoa học tự nhiên
   - **Chương 1: Nguyên tử. Sơ lược về bảng tuần hoàn các nguyên tố hóa học**
