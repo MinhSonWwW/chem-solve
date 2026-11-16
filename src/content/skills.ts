@@ -73,6 +73,18 @@ export const SKILLS: Skill[] = [
     category: 'thi-nghiem',
     description: 'Tỉ lệ thành phần các khí trong không khí (nitrogen 78%, oxygen 21%), thí nghiệm úp cốc đốt nến và biện pháp giảm ô nhiễm không khí.',
   },
+  { id: 'materials-concept', name: 'Vật liệu thông dụng', grade: 6, lessonId: 'g6-b12', category: 'ly-thuyet', description: 'Khái niệm vật liệu; nhận ra vật liệu (kim loại, nhựa, cao su, thủy tinh, gốm, gỗ) làm nên đồ vật.' },
+  { id: 'materials-properties', name: 'Tính chất & ứng dụng vật liệu', grade: 6, lessonId: 'g6-b12', category: 'ly-thuyet', description: 'Liên hệ tính chất của vật liệu (dẫn điện, dẫn nhiệt, đàn hồi, trong suốt…) với công dụng.' },
+  { id: 'materials-sustainable', name: 'Dùng vật liệu bền vững', grade: 6, lessonId: 'g6-b12', category: 'ly-thuyet', description: 'Dùng vật liệu an toàn, chống gỉ, giảm rác nhựa, tái sử dụng và tái chế.' },
+  { id: 'raw-materials-concept', name: 'Nguyên liệu', grade: 6, lessonId: 'g6-b13', category: 'ly-thuyet', description: 'Khái niệm nguyên liệu và sản phẩm chế biến từ nguyên liệu (cát, đất sét, mía, quặng…).' },
+  { id: 'limestone-and-ores', name: 'Đá vôi & quặng', grade: 6, lessonId: 'g6-b13', category: 'thi-nghiem', description: 'Tính chất, ứng dụng của đá vôi (CaCO3) và một số quặng (sắt, bauxite, apatite).' },
+  { id: 'raw-materials-sustainable', name: 'Khai thác nguyên liệu bền vững', grade: 6, lessonId: 'g6-b13', category: 'ly-thuyet', description: 'Tác hại của khai thác bừa bãi và cách dùng nguyên liệu tiết kiệm, tái chế.' },
+  { id: 'fuels-concept', name: 'Nhiên liệu & phân loại', grade: 6, lessonId: 'g6-b14', category: 'ly-thuyet', description: 'Khái niệm nhiên liệu; phân loại nhiên liệu rắn, lỏng, khí.' },
+  { id: 'fuels-safe-use', name: 'Dùng nhiên liệu an toàn, hiệu quả', grade: 6, lessonId: 'g6-b14', category: 'thi-nghiem', description: 'Cung cấp đủ oxygen, tăng diện tích tiếp xúc, phòng ngộ độc khí CO và xử lí rò rỉ gas.' },
+  { id: 'fuels-sustainable', name: 'Nhiên liệu & phát triển bền vững', grade: 6, lessonId: 'g6-b14', category: 'ly-thuyet', description: 'Nhiên liệu hóa thạch, khí thải CO2, tiết kiệm nhiên liệu và năng lượng tái tạo.' },
+  { id: 'food-concept', name: 'Lương thực & thực phẩm', grade: 6, lessonId: 'g6-b15', category: 'ly-thuyet', description: 'Phân biệt lương thực (giàu tinh bột) với thực phẩm.' },
+  { id: 'nutrient-groups', name: 'Các nhóm chất dinh dưỡng', grade: 6, lessonId: 'g6-b15', category: 'ly-thuyet', description: 'Carbohydrate, protein, lipid, vitamin và chất khoáng: nguồn thực phẩm và vai trò; bữa ăn cân đối.' },
+  { id: 'food-safety', name: 'Bảo quản & an toàn thực phẩm', grade: 6, lessonId: 'g6-b15', category: 'ly-thuyet', description: 'Dấu hiệu thực phẩm hỏng, cách bảo quản và chọn thực phẩm an toàn.' },
 
   // LỚP 7
   {

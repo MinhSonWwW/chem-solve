@@ -1,0 +1,614 @@
+[
+  {
+    "id": "g6-b14-mcq-001",
+    "lessonId": "g6-b14",
+    "skillIds": [
+      "fuels-concept"
+    ],
+    "difficulty": 1,
+    "prompt": "Nhiên liệu là gì?",
+    "answer": {
+      "kind": "mcq-single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Chất dùng để dập tắt đám cháy"
+        },
+        {
+          "id": "b",
+          "label": "Vật liệu tự nhiên chưa qua xử lí"
+        },
+        {
+          "id": "c",
+          "label": "Thức ăn chứa nhiều tinh bột"
+        },
+        {
+          "id": "d",
+          "label": "Những chất cháy được, khi cháy tỏa nhiệt và phát sáng"
+        }
+      ],
+      "correctId": "d"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "text": "Nhiên liệu được đốt để lấy nhiệt."
+      },
+      {
+        "level": 2,
+        "text": "Than, củi, xăng, gas đều là nhiên liệu."
+      }
+    ],
+    "steps": [
+      {
+        "kind": "identify",
+        "title": "Đề hỏi gì?",
+        "body": "Khái niệm nhiên liệu."
+      },
+      {
+        "kind": "knowledge",
+        "title": "Ghi nhớ",
+        "body": "Nhiên liệu là những chất cháy được, khi cháy tỏa nhiệt và phát sáng."
+      },
+      {
+        "kind": "answer",
+        "title": "Kết luận",
+        "body": "Nhiên liệu là **chất cháy được, tỏa nhiệt và phát sáng** khi cháy."
+      }
+    ],
+    "finalSolution": "Nhiên liệu là những chất cháy được, khi cháy tỏa nhiệt và phát sáng.",
+    "commonMistakes": [
+      {
+        "id": "nguyen-lieu",
+        "message": "Vật liệu thô chưa xử lí là nguyên liệu, không phải nhiên liệu."
+      }
+    ]
+  },
+  {
+    "id": "g6-b14-sort-001",
+    "lessonId": "g6-b14",
+    "skillIds": [
+      "fuels-concept"
+    ],
+    "difficulty": 2,
+    "prompt": "Phân loại các nhiên liệu sau theo thể của chúng ở điều kiện thường.",
+    "answer": {
+      "kind": "sort",
+      "buckets": [
+        {
+          "id": "ran",
+          "label": "Nhiên liệu rắn"
+        },
+        {
+          "id": "long",
+          "label": "Nhiên liệu lỏng"
+        },
+        {
+          "id": "khi",
+          "label": "Nhiên liệu khí"
+        }
+      ],
+      "items": [
+        {
+          "id": "i1",
+          "label": "Than đá",
+          "bucketId": "ran"
+        },
+        {
+          "id": "i2",
+          "label": "Củi",
+          "bucketId": "ran"
+        },
+        {
+          "id": "i3",
+          "label": "Than tổ ong",
+          "bucketId": "ran"
+        },
+        {
+          "id": "i4",
+          "label": "Xăng",
+          "bucketId": "long"
+        },
+        {
+          "id": "i5",
+          "label": "Dầu hỏa",
+          "bucketId": "long"
+        },
+        {
+          "id": "i6",
+          "label": "Cồn",
+          "bucketId": "long"
+        },
+        {
+          "id": "i7",
+          "label": "Khí thiên nhiên",
+          "bucketId": "khi"
+        },
+        {
+          "id": "i8",
+          "label": "Biogas",
+          "bucketId": "khi"
+        }
+      ]
+    },
+    "hints": [
+      {
+        "level": 1,
+        "text": "Nhiên liệu nào cầm được trên tay? Nhiên liệu nào rót được?"
+      },
+      {
+        "level": 2,
+        "text": "Biogas là khí sinh ra từ chất thải chăn nuôi."
+      }
+    ],
+    "steps": [
+      {
+        "kind": "identify",
+        "title": "Đề hỏi gì?",
+        "body": "Xếp 8 nhiên liệu theo thể rắn, lỏng, khí."
+      },
+      {
+        "kind": "knowledge",
+        "title": "Ghi nhớ",
+        "body": "Rắn: than, củi. Lỏng: xăng, dầu, cồn. Khí: khí thiên nhiên, gas, biogas."
+      },
+      {
+        "kind": "answer",
+        "title": "Kết quả",
+        "body": "Rắn: than đá, củi, than tổ ong. Lỏng: xăng, dầu hỏa, cồn. Khí: khí thiên nhiên, biogas."
+      }
+    ],
+    "finalSolution": "Rắn: than đá, củi, than tổ ong; Lỏng: xăng, dầu hỏa, cồn; Khí: khí thiên nhiên, biogas.",
+    "commonMistakes": []
+  },
+  {
+    "id": "g6-b14-mcq-002",
+    "lessonId": "g6-b14",
+    "skillIds": [
+      "fuels-concept"
+    ],
+    "difficulty": 3,
+    "prompt": "Một gia đình dùng bếp gas để nấu ăn, xe máy chạy bằng xăng và bếp than tổ ong để nướng. Nhận xét nào đúng?",
+    "answer": {
+      "kind": "mcq-single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Gia đình dùng cả nhiên liệu rắn, lỏng và khí"
+        },
+        {
+          "id": "b",
+          "label": "Gia đình chỉ dùng nhiên liệu khí"
+        },
+        {
+          "id": "c",
+          "label": "Xăng là nhiên liệu rắn"
+        },
+        {
+          "id": "d",
+          "label": "Than tổ ong là nhiên liệu khí"
+        }
+      ],
+      "correctId": "a"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "text": "Xác định thể của từng nhiên liệu: gas, xăng, than tổ ong."
+      },
+      {
+        "level": 2,
+        "text": "Gas là khí, xăng là lỏng, than là rắn."
+      }
+    ],
+    "steps": [
+      {
+        "kind": "identify",
+        "title": "Liệt kê",
+        "body": "Gas, xăng, than tổ ong."
+      },
+      {
+        "kind": "knowledge",
+        "title": "Phân loại",
+        "body": "Gas: khí. Xăng: lỏng. Than tổ ong: rắn."
+      },
+      {
+        "kind": "answer",
+        "title": "Kết luận",
+        "body": "Gia đình dùng đủ cả ba loại nhiên liệu rắn, lỏng, khí."
+      }
+    ],
+    "finalSolution": "Gas là nhiên liệu khí, xăng là nhiên liệu lỏng, than tổ ong là nhiên liệu rắn nên gia đình dùng cả ba loại.",
+    "commonMistakes": []
+  },
+  {
+    "id": "g6-b14-mcq-003",
+    "lessonId": "g6-b14",
+    "skillIds": [
+      "fuels-safe-use"
+    ],
+    "difficulty": 1,
+    "prompt": "Muốn nhiên liệu cháy tốt, cần cung cấp đủ khí nào?",
+    "answer": {
+      "kind": "mcq-single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Nitrogen"
+        },
+        {
+          "id": "b",
+          "label": "Oxygen"
+        },
+        {
+          "id": "c",
+          "label": "Carbon dioxide"
+        },
+        {
+          "id": "d",
+          "label": "Hơi nước"
+        }
+      ],
+      "correctId": "b"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "text": "Đây là khí duy trì sự cháy đã học ở bài Oxygen – Không khí."
+      },
+      {
+        "level": 2,
+        "text": "Khí này chiếm khoảng 21% thể tích không khí."
+      }
+    ],
+    "steps": [
+      {
+        "kind": "identify",
+        "title": "Đề hỏi gì?",
+        "body": "Khí cần cho sự cháy."
+      },
+      {
+        "kind": "knowledge",
+        "title": "Ghi nhớ",
+        "body": "Oxygen duy trì sự cháy; thiếu oxygen nhiên liệu cháy kém."
+      },
+      {
+        "kind": "answer",
+        "title": "Kết luận",
+        "body": "Cần cung cấp đủ **oxygen** (không khí)."
+      }
+    ],
+    "finalSolution": "Oxygen duy trì sự cháy, nên cần cung cấp đủ không khí (oxygen) để nhiên liệu cháy tốt.",
+    "commonMistakes": [
+      {
+        "id": "co2-fire",
+        "message": "Carbon dioxide không duy trì sự cháy, còn được dùng để dập lửa."
+      }
+    ]
+  },
+  {
+    "id": "g6-b14-tf-001",
+    "lessonId": "g6-b14",
+    "skillIds": [
+      "fuels-safe-use"
+    ],
+    "difficulty": 2,
+    "prompt": "Các nhận định sau về cách đốt nhiên liệu là đúng hay sai?",
+    "answer": {
+      "kind": "true-false",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Chẻ nhỏ củi giúp củi cháy tốt hơn vì tăng diện tích tiếp xúc với không khí.",
+          "correct": true
+        },
+        {
+          "id": "s2",
+          "text": "Than tổ ong có nhiều lỗ để không khí lưu thông, giúp than cháy tốt.",
+          "correct": true
+        },
+        {
+          "id": "s3",
+          "text": "Nhiên liệu cháy thiếu oxygen có thể sinh ra khí carbon monoxide rất độc.",
+          "correct": true
+        },
+        {
+          "id": "s4",
+          "text": "Cho thật nhiều than vào bếp là cách đun nấu tiết kiệm nhất.",
+          "correct": false
+        }
+      ]
+    },
+    "hints": [
+      {
+        "level": 1,
+        "text": "Nhiên liệu cháy tốt khi tiếp xúc nhiều với không khí."
+      },
+      {
+        "level": 2,
+        "text": "Dùng quá nhiều nhiên liệu so với nhu cầu là lãng phí."
+      }
+    ],
+    "steps": [
+      {
+        "kind": "identify",
+        "title": "Xét từng nhận định",
+        "body": "Có 4 nhận định."
+      },
+      {
+        "kind": "knowledge",
+        "title": "Nguyên tắc",
+        "body": "Đủ oxygen, tăng diện tích tiếp xúc, dùng lượng nhiên liệu vừa đủ. Thiếu oxygen sinh [[CO]]."
+      },
+      {
+        "kind": "answer",
+        "title": "Kết quả",
+        "body": "Đúng – Đúng – Đúng – Sai."
+      }
+    ],
+    "finalSolution": "Ba nhận định đầu đúng. Nhận định cuối sai: cho quá nhiều than vừa lãng phí vừa dễ cháy thiếu oxygen.",
+    "commonMistakes": []
+  },
+  {
+    "id": "g6-b14-mcq-004",
+    "lessonId": "g6-b14",
+    "skillIds": [
+      "fuels-safe-use"
+    ],
+    "difficulty": 3,
+    "prompt": "Khi ngửi thấy mùi gas rò rỉ trong bếp, việc làm nào ĐÚNG?",
+    "answer": {
+      "kind": "mcq-single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Bật đèn để tìm chỗ rò rỉ"
+        },
+        {
+          "id": "b",
+          "label": "Bật quạt điện cho gas bay đi"
+        },
+        {
+          "id": "c",
+          "label": "Khóa van bình gas, mở cửa cho thoáng, không bật lửa hay bật, tắt thiết bị điện"
+        },
+        {
+          "id": "d",
+          "label": "Châm lửa thử xem có đúng là gas không"
+        }
+      ],
+      "correctId": "c"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "text": "Một tia lửa nhỏ khi bật công tắc điện cũng có thể gây cháy nổ."
+      },
+      {
+        "level": 2,
+        "text": "Việc đầu tiên là ngăn gas tiếp tục thoát ra và làm loãng gas."
+      }
+    ],
+    "steps": [
+      {
+        "kind": "identify",
+        "title": "Tình huống",
+        "body": "Gas rò rỉ, dễ gây cháy nổ."
+      },
+      {
+        "kind": "knowledge",
+        "title": "Nguyên tắc an toàn",
+        "body": "Khóa van, mở cửa thông thoáng, tránh mọi tia lửa (bật lửa, công tắc điện, quạt)."
+      },
+      {
+        "kind": "answer",
+        "title": "Kết luận",
+        "body": "Khóa van, mở cửa, không bật lửa hay thiết bị điện, báo người lớn."
+      }
+    ],
+    "finalSolution": "Khóa van bình gas, mở cửa cho gas thoát ra và tuyệt đối không tạo tia lửa (bật lửa, công tắc điện, quạt điện).",
+    "commonMistakes": [
+      {
+        "id": "electric-spark",
+        "message": "Bật đèn hay quạt có thể tạo tia lửa điện làm gas bốc cháy, nổ."
+      }
+    ]
+  },
+  {
+    "id": "g6-b14-mcq-005",
+    "lessonId": "g6-b14",
+    "skillIds": [
+      "fuels-sustainable"
+    ],
+    "difficulty": 1,
+    "prompt": "Nhóm nào gồm toàn nhiên liệu hóa thạch?",
+    "answer": {
+      "kind": "mcq-single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Củi, rơm, rạ"
+        },
+        {
+          "id": "b",
+          "label": "Than đá, dầu mỏ, khí thiên nhiên"
+        },
+        {
+          "id": "c",
+          "label": "Cồn, biogas"
+        },
+        {
+          "id": "d",
+          "label": "Gió, ánh sáng Mặt Trời"
+        }
+      ],
+      "correctId": "b"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "text": "Nhiên liệu hóa thạch hình thành từ xác sinh vật bị chôn vùi hàng triệu năm."
+      },
+      {
+        "level": 2,
+        "text": "Chúng được khai thác từ lòng đất."
+      }
+    ],
+    "steps": [
+      {
+        "kind": "identify",
+        "title": "Đề hỏi gì?",
+        "body": "Nhóm toàn nhiên liệu hóa thạch."
+      },
+      {
+        "kind": "knowledge",
+        "title": "Ghi nhớ",
+        "body": "Nhiên liệu hóa thạch: than đá, dầu mỏ, khí thiên nhiên."
+      },
+      {
+        "kind": "answer",
+        "title": "Kết luận",
+        "body": "Than đá, dầu mỏ, khí thiên nhiên."
+      }
+    ],
+    "finalSolution": "Than đá, dầu mỏ và khí thiên nhiên là nhiên liệu hóa thạch. Gió, ánh sáng Mặt Trời là nguồn năng lượng, không phải nhiên liệu.",
+    "commonMistakes": []
+  },
+  {
+    "id": "g6-b14-multi-001",
+    "lessonId": "g6-b14",
+    "skillIds": [
+      "fuels-sustainable"
+    ],
+    "difficulty": 2,
+    "prompt": "Đốt nhiều nhiên liệu hóa thạch gây ra những hậu quả nào?",
+    "answer": {
+      "kind": "mcq-multi",
+      "options": [
+        {
+          "id": "a",
+          "label": "Thải nhiều carbon dioxide, góp phần làm Trái Đất nóng lên"
+        },
+        {
+          "id": "b",
+          "label": "Ô nhiễm không khí bởi khói bụi, khí độc"
+        },
+        {
+          "id": "c",
+          "label": "Làm tăng lượng oxygen trong không khí"
+        },
+        {
+          "id": "d",
+          "label": "Làm cạn kiệt nguồn nhiên liệu"
+        }
+      ],
+      "correctIds": [
+        "a",
+        "b",
+        "d"
+      ]
+    },
+    "hints": [
+      {
+        "level": 1,
+        "text": "Sự cháy tiêu thụ oxygen chứ không tạo ra oxygen."
+      },
+      {
+        "level": 2,
+        "text": "Nhiên liệu hóa thạch có hạn."
+      }
+    ],
+    "steps": [
+      {
+        "kind": "identify",
+        "title": "Đề hỏi gì?",
+        "body": "Hậu quả của việc đốt nhiều nhiên liệu hóa thạch."
+      },
+      {
+        "kind": "knowledge",
+        "title": "Ghi nhớ",
+        "body": "Thải [[CO2]] gây nóng lên toàn cầu, sinh khói bụi, khí độc, làm cạn kiệt tài nguyên."
+      },
+      {
+        "kind": "answer",
+        "title": "Kết luận",
+        "body": "Chọn (a), (b), (d)."
+      }
+    ],
+    "finalSolution": "Hậu quả: tăng [[CO2]] làm Trái Đất nóng lên, ô nhiễm không khí, cạn kiệt nhiên liệu. Sự cháy tiêu thụ oxygen nên không làm oxygen tăng.",
+    "commonMistakes": [
+      {
+        "id": "burn-oxygen",
+        "message": "Sự cháy lấy oxygen từ không khí, không sinh ra oxygen."
+      }
+    ]
+  },
+  {
+    "id": "g6-b14-multi-002",
+    "lessonId": "g6-b14",
+    "skillIds": [
+      "fuels-sustainable"
+    ],
+    "difficulty": 3,
+    "prompt": "Những việc làm nào giúp sử dụng nhiên liệu tiết kiệm và bền vững?",
+    "answer": {
+      "kind": "mcq-multi",
+      "options": [
+        {
+          "id": "a",
+          "label": "Đi xe đạp hoặc đi bộ khi quãng đường ngắn"
+        },
+        {
+          "id": "b",
+          "label": "Tắt bếp ngay khi nấu xong"
+        },
+        {
+          "id": "c",
+          "label": "Để xe máy nổ máy khi dừng chờ lâu"
+        },
+        {
+          "id": "d",
+          "label": "Dùng bình nước nóng năng lượng Mặt Trời"
+        },
+        {
+          "id": "e",
+          "label": "Để ngọn lửa bếp gas lan rộng ra ngoài đáy nồi"
+        }
+      ],
+      "correctIds": [
+        "a",
+        "b",
+        "d"
+      ]
+    },
+    "hints": [
+      {
+        "level": 1,
+        "text": "Loại bỏ những việc đốt nhiên liệu mà không đem lại lợi ích."
+      },
+      {
+        "level": 2,
+        "text": "Lửa tràn ra ngoài đáy nồi chỉ làm nóng không khí xung quanh."
+      }
+    ],
+    "steps": [
+      {
+        "kind": "identify",
+        "title": "Phân tích",
+        "body": "Việc nào giảm lượng nhiên liệu tiêu thụ hoặc thay bằng năng lượng sạch?"
+      },
+      {
+        "kind": "knowledge",
+        "title": "Nguyên tắc",
+        "body": "Dùng vừa đủ, không để lãng phí, ưu tiên năng lượng tái tạo."
+      },
+      {
+        "kind": "answer",
+        "title": "Kết luận",
+        "body": "Chọn: đi xe đạp/đi bộ, tắt bếp khi nấu xong, dùng bình nước nóng năng lượng Mặt Trời."
+      }
+    ],
+    "finalSolution": "Chọn (a), (b), (d). Để xe nổ máy khi chờ và để lửa tràn ra ngoài đáy nồi đều gây lãng phí nhiên liệu.",
+    "commonMistakes": []
+  }
+]

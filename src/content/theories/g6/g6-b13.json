@@ -1,0 +1,74 @@
+{
+  "lessonId": "g6-b13",
+  "nodeId": "g6-b13-theory",
+  "title": "Một số nguyên liệu",
+  "subtitle": "Nguyên liệu là gì, đá vôi và quặng, khai thác nguyên liệu bền vững",
+  "estimatedMinutes": 2,
+  "cards": [
+    {
+      "id": "c1",
+      "badge": "Khái niệm",
+      "badgeColor": "purple",
+      "title": "Nguyên liệu là gì?",
+      "content": "Nguyên liệu là vật liệu tự nhiên (vật liệu thô) chưa qua xử lí, cần được chế biến để tạo thành sản phẩm.",
+      "bulletPoints": [
+        "Khai thác từ mỏ: quặng sắt, quặng bauxite, đá vôi, cát, đất sét, than đá, dầu mỏ…",
+        "Từ nông, lâm nghiệp: gỗ, mía, bông…",
+        "Ví dụ chế biến: cát → thủy tinh; đất sét → gạch, ngói, đồ gốm; mía → đường; quặng sắt → gang, thép."
+      ],
+      "callout": "💡 Nguyên liệu là \"vật liệu thô\" — phải qua chế biến mới thành sản phẩm dùng được."
+    },
+    {
+      "id": "c2",
+      "badge": "Đá vôi & quặng",
+      "badgeColor": "emerald",
+      "title": "Hai nguyên liệu khai thác từ mỏ",
+      "content": "Đá vôi và quặng là những nguyên liệu quan trọng của nhiều ngành sản xuất:",
+      "bulletPoints": [
+        "Đá vôi: thành phần chính là calcium carbonate ([[CaCO3]]); cứng, không tan trong nước.",
+        "Khi nung ở nhiệt độ cao, đá vôi bị phân hủy tạo vôi sống (thành phần chính là [[CaO]]) và khí carbon dioxide ([[CO2]]). Nhỏ giấm lên đá vôi thấy sủi bọt khí.",
+        "Ứng dụng của đá vôi: sản xuất vôi, xi măng, làm đá xây dựng.",
+        "Quặng là đất đá chứa khoáng chất (thường chứa kim loại) với hàm lượng đủ lớn để khai thác: quặng sắt → gang, thép; quặng bauxite → nhôm; quặng apatite → phân lân."
+      ],
+      "callout": "📌 Nhớ nhanh: đá vôi → vôi, xi măng; bauxite → nhôm; quặng sắt → gang, thép."
+    },
+    {
+      "id": "c3",
+      "badge": "Bền vững",
+      "badgeColor": "amber",
+      "title": "Khai thác, sử dụng nguyên liệu hợp lí",
+      "content": "Nhiều nguyên liệu khoáng sản cần hàng triệu năm mới hình thành, nên không phải là vô tận:",
+      "bulletPoints": [
+        "Khai thác bừa bãi gây bụi, ồn, sạt lở, ô nhiễm đất và nước, làm cạn kiệt tài nguyên.",
+        "Giải pháp: khai thác theo quy hoạch, dùng tiết kiệm, tái chế kim loại, giấy, thủy tinh, trồng rừng bù lại."
+      ],
+      "callout": "🌱 Thu gom lon nhôm, sắt vụn để tái chế là góp phần giảm khai thác quặng!"
+    }
+  ],
+  "quickCheck": {
+    "prompt": "Nguyên liệu chính để sản xuất vôi sống là gì?",
+    "options": [
+      {
+        "id": "opt-1",
+        "text": "Đá vôi",
+        "correct": true
+      },
+      {
+        "id": "opt-2",
+        "text": "Cát",
+        "correct": false
+      },
+      {
+        "id": "opt-3",
+        "text": "Quặng bauxite",
+        "correct": false
+      },
+      {
+        "id": "opt-4",
+        "text": "Mía",
+        "correct": false
+      }
+    ],
+    "explanation": "Chính xác! Nung đá vôi (thành phần chính [[CaCO3]]) ở nhiệt độ cao thu được vôi sống và khí carbon dioxide."
+  }
+}

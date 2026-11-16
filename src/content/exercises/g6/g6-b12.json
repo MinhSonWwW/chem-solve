@@ -1,0 +1,631 @@
+[
+  {
+    "id": "g6-b12-mcq-001",
+    "lessonId": "g6-b12",
+    "skillIds": [
+      "materials-concept"
+    ],
+    "difficulty": 1,
+    "prompt": "Theo em, vật liệu được hiểu như thế nào?",
+    "answer": {
+      "kind": "mcq-single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Chất cháy được và tỏa nhiều nhiệt khi cháy"
+        },
+        {
+          "id": "b",
+          "label": "Một chất hoặc hỗn hợp nhiều chất được con người dùng làm đầu vào để sản xuất, chế tạo sản phẩm"
+        },
+        {
+          "id": "c",
+          "label": "Thức ăn chứa nhiều tinh bột, cung cấp năng lượng cho cơ thể"
+        },
+        {
+          "id": "d",
+          "label": "Chỉ những chất có sẵn trong tự nhiên, con người không làm ra được"
+        }
+      ],
+      "correctId": "b"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "text": "Vật liệu là \"đầu vào\" để làm ra đồ vật."
+      },
+      {
+        "level": 2,
+        "text": "Nhựa, kim loại, gỗ… đều là vật liệu vì được dùng để chế tạo sản phẩm."
+      }
+    ],
+    "steps": [
+      {
+        "kind": "identify",
+        "title": "Đề hỏi gì?",
+        "body": "Tìm khái niệm đúng của vật liệu."
+      },
+      {
+        "kind": "knowledge",
+        "title": "Ghi nhớ",
+        "body": "Vật liệu là chất hoặc hỗn hợp chất dùng để sản xuất, chế tạo sản phẩm. Chất cháy tỏa nhiệt là nhiên liệu; thức ăn giàu tinh bột là lương thực."
+      },
+      {
+        "kind": "answer",
+        "title": "Kết luận",
+        "body": "Vật liệu là **một chất hoặc hỗn hợp nhiều chất** được con người dùng để sản xuất, chế tạo sản phẩm."
+      }
+    ],
+    "finalSolution": "Vật liệu là một chất hoặc hỗn hợp nhiều chất được con người dùng làm đầu vào để sản xuất, chế tạo các sản phẩm phục vụ cuộc sống.",
+    "commonMistakes": [
+      {
+        "id": "confuse-fuel",
+        "message": "Đừng nhầm vật liệu với nhiên liệu: nhiên liệu là chất cháy được để lấy nhiệt."
+      }
+    ]
+  },
+  {
+    "id": "g6-b12-sort-001",
+    "lessonId": "g6-b12",
+    "skillIds": [
+      "materials-concept"
+    ],
+    "difficulty": 2,
+    "prompt": "Xếp mỗi đồ vật vào nhóm vật liệu chính tạo nên nó.",
+    "answer": {
+      "kind": "sort",
+      "buckets": [
+        {
+          "id": "kl",
+          "label": "Kim loại"
+        },
+        {
+          "id": "tt",
+          "label": "Thủy tinh"
+        },
+        {
+          "id": "gom",
+          "label": "Gốm sứ"
+        },
+        {
+          "id": "cs",
+          "label": "Cao su"
+        }
+      ],
+      "items": [
+        {
+          "id": "i1",
+          "label": "Nồi nhôm",
+          "bucketId": "kl"
+        },
+        {
+          "id": "i2",
+          "label": "Lõi dây điện",
+          "bucketId": "kl"
+        },
+        {
+          "id": "i3",
+          "label": "Cửa kính",
+          "bucketId": "tt"
+        },
+        {
+          "id": "i4",
+          "label": "Lọ hoa trong suốt",
+          "bucketId": "tt"
+        },
+        {
+          "id": "i5",
+          "label": "Bát ăn cơm bằng sứ",
+          "bucketId": "gom"
+        },
+        {
+          "id": "i6",
+          "label": "Viên gạch nung",
+          "bucketId": "gom"
+        },
+        {
+          "id": "i7",
+          "label": "Lốp xe đạp",
+          "bucketId": "cs"
+        },
+        {
+          "id": "i8",
+          "label": "Ủng đi mưa",
+          "bucketId": "cs"
+        }
+      ]
+    },
+    "hints": [
+      {
+        "level": 1,
+        "text": "Nghĩ xem đồ vật cần tính chất gì: dẫn điện, trong suốt, chịu nhiệt hay đàn hồi?"
+      },
+      {
+        "level": 2,
+        "text": "Gạch nung làm từ đất sét nung nên thuộc nhóm gốm; lốp xe cần đàn hồi nên làm bằng cao su."
+      }
+    ],
+    "steps": [
+      {
+        "kind": "identify",
+        "title": "Đề hỏi gì?",
+        "body": "Xác định vật liệu chính của 8 đồ vật."
+      },
+      {
+        "kind": "knowledge",
+        "title": "Dựa vào tính chất",
+        "body": "Kim loại dẫn điện, dẫn nhiệt tốt; thủy tinh trong suốt; gốm sứ cứng, chịu nhiệt; cao su đàn hồi, không thấm nước."
+      },
+      {
+        "kind": "answer",
+        "title": "Kết quả",
+        "body": "Kim loại: nồi nhôm, lõi dây điện. Thủy tinh: cửa kính, lọ hoa trong suốt. Gốm sứ: bát sứ, gạch nung. Cao su: lốp xe đạp, ủng đi mưa."
+      }
+    ],
+    "finalSolution": "Kim loại: nồi nhôm, lõi dây điện; Thủy tinh: cửa kính, lọ hoa trong suốt; Gốm sứ: bát sứ, viên gạch nung; Cao su: lốp xe đạp, ủng đi mưa.",
+    "commonMistakes": [
+      {
+        "id": "brick-is-ceramic",
+        "message": "Gạch nung là sản phẩm gốm (đất sét nung), không phải đá hay kim loại."
+      }
+    ]
+  },
+  {
+    "id": "g6-b12-multi-001",
+    "lessonId": "g6-b12",
+    "skillIds": [
+      "materials-concept"
+    ],
+    "difficulty": 3,
+    "prompt": "Một chiếc xe đạp có khung sắt được sơn, săm lốp bằng cao su, yên bọc nhựa và gương chiếu hậu bằng thủy tinh. Những nhận xét nào đúng?",
+    "answer": {
+      "kind": "mcq-multi",
+      "options": [
+        {
+          "id": "a",
+          "label": "Một đồ vật có thể được làm từ nhiều vật liệu khác nhau"
+        },
+        {
+          "id": "b",
+          "label": "Lốp xe làm bằng cao su vì cao su có tính đàn hồi tốt"
+        },
+        {
+          "id": "c",
+          "label": "Xe đạp chỉ được làm từ một loại vật liệu là kim loại"
+        },
+        {
+          "id": "d",
+          "label": "Khung sắt được sơn để hạn chế bị gỉ"
+        }
+      ],
+      "correctIds": [
+        "a",
+        "b",
+        "d"
+      ]
+    },
+    "hints": [
+      {
+        "level": 1,
+        "text": "Đếm xem trên xe đạp có bao nhiêu loại vật liệu."
+      },
+      {
+        "level": 2,
+        "text": "Sắt dễ gỉ trong không khí ẩm; lớp sơn ngăn sắt tiếp xúc với không khí ẩm."
+      }
+    ],
+    "steps": [
+      {
+        "kind": "identify",
+        "title": "Phân tích",
+        "body": "Xe đạp có sắt, cao su, nhựa, thủy tinh — tức là nhiều vật liệu."
+      },
+      {
+        "kind": "knowledge",
+        "title": "Tính chất từng vật liệu",
+        "body": "Cao su đàn hồi nên làm lốp êm; sắt bền nhưng dễ gỉ nên cần sơn phủ."
+      },
+      {
+        "kind": "answer",
+        "title": "Kết luận",
+        "body": "Các nhận xét đúng: một đồ vật làm từ nhiều vật liệu; lốp cao su vì đàn hồi; khung sắt sơn để hạn chế gỉ."
+      }
+    ],
+    "finalSolution": "Đúng: (a), (b), (d). Xe đạp được làm từ nhiều vật liệu (sắt, cao su, nhựa, thủy tinh), nên nhận xét \"chỉ một loại vật liệu\" là sai.",
+    "commonMistakes": []
+  },
+  {
+    "id": "g6-b12-match-001",
+    "lessonId": "g6-b12",
+    "skillIds": [
+      "materials-properties"
+    ],
+    "difficulty": 1,
+    "prompt": "Ghép mỗi vật liệu với tính chất nổi bật của nó.",
+    "answer": {
+      "kind": "match",
+      "pairs": [
+        {
+          "left": "Kim loại",
+          "right": "Dẫn điện, dẫn nhiệt tốt"
+        },
+        {
+          "left": "Cao su",
+          "right": "Đàn hồi tốt, không thấm nước"
+        },
+        {
+          "left": "Thủy tinh",
+          "right": "Trong suốt nhưng dễ vỡ"
+        },
+        {
+          "left": "Gỗ",
+          "right": "Dễ gia công nhưng dễ bị mối mọt, ẩm mục"
+        },
+        {
+          "left": "Gốm sứ",
+          "right": "Cứng, chịu nhiệt nhưng giòn"
+        }
+      ]
+    },
+    "hints": [
+      {
+        "level": 1,
+        "text": "Nghĩ đến đồ vật quen thuộc: dây điện, lốp xe, cửa kính, bàn gỗ, bát sứ."
+      },
+      {
+        "level": 2,
+        "text": "Bát sứ chịu được nước sôi nhưng rơi xuống đất thì vỡ."
+      }
+    ],
+    "steps": [
+      {
+        "kind": "identify",
+        "title": "Đề hỏi gì?",
+        "body": "Ghép 5 vật liệu với tính chất đặc trưng."
+      },
+      {
+        "kind": "knowledge",
+        "title": "Ghi nhớ",
+        "body": "Kim loại dẫn điện, dẫn nhiệt; cao su đàn hồi; thủy tinh trong suốt, dễ vỡ; gỗ dễ gia công, dễ mục; gốm sứ cứng, chịu nhiệt, giòn."
+      },
+      {
+        "kind": "answer",
+        "title": "Kết quả",
+        "body": "Kim loại – dẫn điện, dẫn nhiệt; Cao su – đàn hồi; Thủy tinh – trong suốt, dễ vỡ; Gỗ – dễ gia công, dễ mục; Gốm sứ – cứng, chịu nhiệt, giòn."
+      }
+    ],
+    "finalSolution": "Kim loại: dẫn điện, dẫn nhiệt tốt; Cao su: đàn hồi, không thấm nước; Thủy tinh: trong suốt, dễ vỡ; Gỗ: dễ gia công, dễ mục; Gốm sứ: cứng, chịu nhiệt, giòn.",
+    "commonMistakes": []
+  },
+  {
+    "id": "g6-b12-tf-001",
+    "lessonId": "g6-b12",
+    "skillIds": [
+      "materials-properties"
+    ],
+    "difficulty": 2,
+    "prompt": "Các nhận định sau về tính chất của nhựa và thủy tinh là đúng hay sai?",
+    "answer": {
+      "kind": "true-false",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Nhựa thường nhẹ, cách điện và dễ tạo hình.",
+          "correct": true
+        },
+        {
+          "id": "s2",
+          "text": "Mọi loại nhựa đều chịu được nhiệt độ cao nên đựng được thức ăn đang sôi.",
+          "correct": false
+        },
+        {
+          "id": "s3",
+          "text": "Phần lớn đồ nhựa rất khó phân hủy trong tự nhiên.",
+          "correct": true
+        },
+        {
+          "id": "s4",
+          "text": "Thủy tinh dẫn điện tốt nên được dùng làm lõi dây điện.",
+          "correct": false
+        }
+      ]
+    },
+    "hints": [
+      {
+        "level": 1,
+        "text": "Nhựa có nhiều loại; nhiều loại bị mềm, biến dạng khi gặp nhiệt độ cao."
+      },
+      {
+        "level": 2,
+        "text": "Thủy tinh cách điện, không dẫn điện."
+      }
+    ],
+    "steps": [
+      {
+        "kind": "identify",
+        "title": "Xét từng nhận định",
+        "body": "Có 4 nhận định về nhựa và thủy tinh."
+      },
+      {
+        "kind": "knowledge",
+        "title": "Tính chất",
+        "body": "Nhựa nhẹ, cách điện, dễ tạo hình, khó phân hủy; nhiều loại kém chịu nhiệt. Thủy tinh trong suốt, cách điện."
+      },
+      {
+        "kind": "answer",
+        "title": "Kết quả",
+        "body": "Đúng – Sai – Đúng – Sai."
+      }
+    ],
+    "finalSolution": "Nhận định 1 và 3 đúng. Nhận định 2 sai vì nhiều loại nhựa bị biến dạng khi nóng; nhận định 4 sai vì thủy tinh không dẫn điện.",
+    "commonMistakes": [
+      {
+        "id": "plastic-heat",
+        "message": "Không phải nhựa nào cũng chịu nhiệt; chỉ dùng hộp nhựa có ghi rõ chịu nhiệt để đựng đồ nóng."
+      }
+    ]
+  },
+  {
+    "id": "g6-b12-mcq-002",
+    "lessonId": "g6-b12",
+    "skillIds": [
+      "materials-properties"
+    ],
+    "difficulty": 3,
+    "prompt": "Vì sao thân xoong thường làm bằng kim loại, còn tay cầm lại làm bằng nhựa chịu nhiệt hoặc gỗ?",
+    "answer": {
+      "kind": "mcq-single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Vì kim loại nhẹ hơn nhựa và gỗ"
+        },
+        {
+          "id": "b",
+          "label": "Vì nhựa và gỗ dẫn nhiệt tốt hơn kim loại"
+        },
+        {
+          "id": "c",
+          "label": "Vì kim loại dẫn nhiệt tốt giúp nấu nhanh, còn nhựa, gỗ dẫn nhiệt kém nên cầm không bị nóng tay"
+        },
+        {
+          "id": "d",
+          "label": "Vì chỉ để xoong trông đẹp hơn"
+        }
+      ],
+      "correctId": "c"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "text": "Thân xoong cần truyền nhiệt từ bếp vào thức ăn."
+      },
+      {
+        "level": 2,
+        "text": "Tay cầm cần làm sao để tay không bị bỏng."
+      }
+    ],
+    "steps": [
+      {
+        "kind": "identify",
+        "title": "Yêu cầu của từng bộ phận",
+        "body": "Thân xoong cần dẫn nhiệt tốt; tay cầm cần cách nhiệt."
+      },
+      {
+        "kind": "knowledge",
+        "title": "Tính chất vật liệu",
+        "body": "Kim loại dẫn nhiệt tốt; nhựa, gỗ dẫn nhiệt kém (cách nhiệt)."
+      },
+      {
+        "kind": "answer",
+        "title": "Kết luận",
+        "body": "Thân bằng kim loại để nấu nhanh, tay cầm bằng nhựa hoặc gỗ để không nóng tay."
+      }
+    ],
+    "finalSolution": "Kim loại dẫn nhiệt tốt nên thân xoong làm nóng thức ăn nhanh; nhựa chịu nhiệt và gỗ dẫn nhiệt kém nên tay cầm không bị nóng.",
+    "commonMistakes": [
+      {
+        "id": "reverse-conduction",
+        "message": "Nhiều bạn nhầm chiều: kim loại mới là vật liệu dẫn nhiệt tốt, còn nhựa và gỗ cách nhiệt."
+      }
+    ]
+  },
+  {
+    "id": "g6-b12-mcq-003",
+    "lessonId": "g6-b12",
+    "skillIds": [
+      "materials-sustainable"
+    ],
+    "difficulty": 1,
+    "prompt": "Cách nào giúp hạn chế đồ dùng bằng sắt bị gỉ?",
+    "answer": {
+      "kind": "mcq-single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Ngâm thường xuyên trong nước muối"
+        },
+        {
+          "id": "b",
+          "label": "Để ngoài trời cho mưa nắng tự nhiên"
+        },
+        {
+          "id": "c",
+          "label": "Lau bằng khăn ướt rồi để nguyên chỗ ẩm"
+        },
+        {
+          "id": "d",
+          "label": "Sơn phủ hoặc bôi dầu mỡ và để nơi khô ráo"
+        }
+      ],
+      "correctId": "d"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "text": "Sắt dễ gỉ khi tiếp xúc với nước và không khí ẩm."
+      },
+      {
+        "level": 2,
+        "text": "Cần ngăn sắt tiếp xúc với hơi ẩm."
+      }
+    ],
+    "steps": [
+      {
+        "kind": "identify",
+        "title": "Đề hỏi gì?",
+        "body": "Tìm cách bảo vệ đồ sắt khỏi gỉ."
+      },
+      {
+        "kind": "knowledge",
+        "title": "Nguyên nhân gỉ",
+        "body": "Sắt bị gỉ nhanh trong môi trường ẩm, nhất là nước muối."
+      },
+      {
+        "kind": "answer",
+        "title": "Kết luận",
+        "body": "Sơn phủ, bôi dầu mỡ và để nơi khô ráo giúp hạn chế gỉ."
+      }
+    ],
+    "finalSolution": "Sơn phủ hoặc bôi dầu mỡ ngăn sắt tiếp xúc với không khí ẩm; để nơi khô ráo cũng giúp sắt lâu bị gỉ.",
+    "commonMistakes": []
+  },
+  {
+    "id": "g6-b12-multi-002",
+    "lessonId": "g6-b12",
+    "skillIds": [
+      "materials-sustainable"
+    ],
+    "difficulty": 2,
+    "prompt": "Những việc làm nào giúp sử dụng vật liệu tiết kiệm và bảo vệ môi trường?",
+    "answer": {
+      "kind": "mcq-multi",
+      "options": [
+        {
+          "id": "a",
+          "label": "Dùng túi vải, hạn chế túi nilon dùng một lần"
+        },
+        {
+          "id": "b",
+          "label": "Phân loại rác để tái chế giấy, nhựa, kim loại"
+        },
+        {
+          "id": "c",
+          "label": "Vứt đồ nhựa cũ xuống sông, suối"
+        },
+        {
+          "id": "d",
+          "label": "Rửa sạch và dùng lại chai lọ thủy tinh"
+        },
+        {
+          "id": "e",
+          "label": "Đốt túi nilon ngoài trời cho nhanh hết"
+        }
+      ],
+      "correctIds": [
+        "a",
+        "b",
+        "d"
+      ]
+    },
+    "hints": [
+      {
+        "level": 1,
+        "text": "Ưu tiên giảm dùng, dùng lại và tái chế."
+      },
+      {
+        "level": 2,
+        "text": "Đốt nhựa sinh khói độc; vứt xuống sông gây ô nhiễm nước."
+      }
+    ],
+    "steps": [
+      {
+        "kind": "identify",
+        "title": "Đề hỏi gì?",
+        "body": "Chọn các việc giúp tiết kiệm vật liệu và bảo vệ môi trường."
+      },
+      {
+        "kind": "knowledge",
+        "title": "Nguyên tắc",
+        "body": "Giảm thiểu – tái sử dụng – tái chế. Không xả rác, không đốt nhựa."
+      },
+      {
+        "kind": "answer",
+        "title": "Kết luận",
+        "body": "Đúng: dùng túi vải, phân loại rác tái chế, dùng lại chai lọ thủy tinh."
+      }
+    ],
+    "finalSolution": "Chọn (a), (b), (d). Vứt nhựa xuống sông và đốt túi nilon đều gây ô nhiễm môi trường.",
+    "commonMistakes": [
+      {
+        "id": "burn-plastic",
+        "message": "Đốt nhựa không làm rác \"biến mất\" mà sinh ra khói và khí độc."
+      }
+    ]
+  },
+  {
+    "id": "g6-b12-mcq-004",
+    "lessonId": "g6-b12",
+    "skillIds": [
+      "materials-sustainable"
+    ],
+    "difficulty": 3,
+    "prompt": "Nhà bạn Lan muốn làm mái che cho sân phơi: mái cần cho ánh sáng đi qua, nhẹ và khó vỡ khi gặp mưa đá. Vật liệu nào phù hợp nhất?",
+    "answer": {
+      "kind": "mcq-single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Tấm nhựa trong suốt loại dày"
+        },
+        {
+          "id": "b",
+          "label": "Kính thủy tinh thường"
+        },
+        {
+          "id": "c",
+          "label": "Tôn kim loại"
+        },
+        {
+          "id": "d",
+          "label": "Ván gỗ"
+        }
+      ],
+      "correctId": "a"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "text": "Gạch bỏ các vật liệu không cho ánh sáng đi qua."
+      },
+      {
+        "level": 2,
+        "text": "Trong hai vật liệu trong suốt, loại nào nhẹ và khó vỡ hơn?"
+      }
+    ],
+    "steps": [
+      {
+        "kind": "identify",
+        "title": "Yêu cầu",
+        "body": "Mái cần: trong suốt, nhẹ, khó vỡ."
+      },
+      {
+        "kind": "knowledge",
+        "title": "So sánh",
+        "body": "Tôn và gỗ không trong suốt. Kính thủy tinh trong suốt nhưng nặng, dễ vỡ. Tấm nhựa trong suốt nhẹ và khó vỡ."
+      },
+      {
+        "kind": "answer",
+        "title": "Kết luận",
+        "body": "Chọn tấm nhựa trong suốt loại dày."
+      }
+    ],
+    "finalSolution": "Tấm nhựa trong suốt loại dày đáp ứng đủ: cho ánh sáng đi qua, nhẹ và khó vỡ. Kính thường dễ vỡ, còn tôn và gỗ không cho ánh sáng đi qua.",
+    "commonMistakes": [
+      {
+        "id": "glass-breaks",
+        "message": "Thủy tinh trong suốt nhưng dễ vỡ, mảnh vỡ sắc nên không hợp làm mái nơi có mưa đá."
+      }
+    ]
+  }
+]

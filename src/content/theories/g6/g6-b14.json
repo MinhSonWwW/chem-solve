@@ -1,0 +1,76 @@
+{
+  "lessonId": "g6-b14",
+  "nodeId": "g6-b14-theory",
+  "title": "Một số nhiên liệu",
+  "subtitle": "Nhiên liệu và phân loại, sử dụng an toàn, hiệu quả và bền vững",
+  "estimatedMinutes": 2,
+  "cards": [
+    {
+      "id": "c1",
+      "badge": "Khái niệm",
+      "badgeColor": "purple",
+      "title": "Nhiên liệu là gì?",
+      "content": "Nhiên liệu là những chất cháy được, khi cháy tỏa nhiệt và phát sáng. Nhiệt đó dùng để đun nấu, sưởi ấm, chạy động cơ, sản xuất điện…",
+      "bulletPoints": [
+        "Nhiên liệu rắn: than đá, than củi, củi, gỗ…",
+        "Nhiên liệu lỏng: xăng, dầu hỏa, dầu diesel, cồn…",
+        "Nhiên liệu khí: khí thiên nhiên, khí gas, biogas…"
+      ],
+      "callout": "💡 Phân loại nhiên liệu theo thể: rắn – lỏng – khí."
+    },
+    {
+      "id": "c2",
+      "badge": "An toàn & hiệu quả",
+      "badgeColor": "emerald",
+      "title": "Đốt nhiên liệu sao cho cháy tốt, an toàn",
+      "content": "Muốn nhiên liệu cháy tốt và tiết kiệm, cần:",
+      "bulletPoints": [
+        "Cung cấp đủ không khí (oxygen) cho sự cháy, ví dụ quạt gió vào bếp, bếp than có lỗ thông khí.",
+        "Tăng diện tích tiếp xúc của nhiên liệu với không khí: chẻ nhỏ củi, than tổ ong có nhiều lỗ.",
+        "Điều chỉnh lượng nhiên liệu vừa với nhu cầu: ngọn lửa vừa với đáy nồi, tắt bếp khi nấu xong.",
+        "Thiếu oxygen, nhiên liệu cháy không hoàn toàn, sinh nhiều khói, muội và khí carbon monoxide ([[CO]]) rất độc."
+      ],
+      "callout": "⚠️ Không đốt than để sưởi trong phòng kín: khí [[CO]] có thể gây ngộ độc rất nguy hiểm!"
+    },
+    {
+      "id": "c3",
+      "badge": "Bền vững",
+      "badgeColor": "amber",
+      "title": "Nhiên liệu và phát triển bền vững",
+      "content": "Than đá, dầu mỏ, khí thiên nhiên là nhiên liệu hóa thạch: trữ lượng có hạn và không tái tạo được trong thời gian ngắn.",
+      "bulletPoints": [
+        "Đốt nhiên liệu hóa thạch thải nhiều carbon dioxide ([[CO2]]), góp phần làm Trái Đất nóng lên, và có thể sinh khí độc như [[SO2]], [[CO]].",
+        "Tiết kiệm: đi xe đạp, đi bộ quãng ngắn; dùng phương tiện công cộng; tắt bếp, tắt máy khi không dùng.",
+        "Dùng năng lượng thay thế: Mặt Trời, gió, sức nước, biogas, xăng sinh học E5.",
+        "An toàn khi dùng gas: khóa van sau khi nấu; khi ngửi thấy mùi gas thì khóa van, mở cửa thông thoáng, tuyệt đối không bật lửa hay bật, tắt thiết bị điện."
+      ],
+      "callout": "🌱 Mỗi lần tắt bếp đúng lúc là tiết kiệm nhiên liệu và giảm khí thải."
+    }
+  ],
+  "quickCheck": {
+    "prompt": "Vì sao không được đốt than để sưởi ấm trong phòng đóng kín cửa?",
+    "options": [
+      {
+        "id": "opt-1",
+        "text": "Vì than cháy thiếu oxygen sinh ra khí carbon monoxide rất độc, có thể gây tử vong",
+        "correct": true
+      },
+      {
+        "id": "opt-2",
+        "text": "Vì than cháy sinh ra quá nhiều oxygen",
+        "correct": false
+      },
+      {
+        "id": "opt-3",
+        "text": "Vì phòng kín làm than không tỏa nhiệt",
+        "correct": false
+      },
+      {
+        "id": "opt-4",
+        "text": "Vì than sẽ tự tắt ngay lập tức",
+        "correct": false
+      }
+    ],
+    "explanation": "Đúng vậy! Trong phòng kín, oxygen bị tiêu hao dần, than cháy không hoàn toàn sinh ra khí [[CO]] không màu, không mùi nhưng rất độc."
+  }
+}

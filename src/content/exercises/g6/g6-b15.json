@@ -1,0 +1,596 @@
+[
+  {
+    "id": "g6-b15-mcq-001",
+    "lessonId": "g6-b15",
+    "skillIds": [
+      "food-concept"
+    ],
+    "difficulty": 1,
+    "prompt": "Lương thực là thức ăn chứa nhiều chất nào?",
+    "answer": {
+      "kind": "mcq-single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Chất béo"
+        },
+        {
+          "id": "b",
+          "label": "Chất khoáng"
+        },
+        {
+          "id": "c",
+          "label": "Tinh bột"
+        },
+        {
+          "id": "d",
+          "label": "Nước"
+        }
+      ],
+      "correctId": "c"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "text": "Nghĩ đến cơm, ngô, khoai."
+      },
+      {
+        "level": 2,
+        "text": "Chất này thuộc nhóm carbohydrate."
+      }
+    ],
+    "steps": [
+      {
+        "kind": "identify",
+        "title": "Đề hỏi gì?",
+        "body": "Thành phần chủ yếu của lương thực."
+      },
+      {
+        "kind": "knowledge",
+        "title": "Ghi nhớ",
+        "body": "Lương thực là thức ăn chứa nhiều tinh bột, nguồn năng lượng chính."
+      },
+      {
+        "kind": "answer",
+        "title": "Kết luận",
+        "body": "Lương thực chứa nhiều **tinh bột**."
+      }
+    ],
+    "finalSolution": "Lương thực là thức ăn chứa hàm lượng lớn tinh bột, là nguồn chính cung cấp năng lượng cho cơ thể.",
+    "commonMistakes": []
+  },
+  {
+    "id": "g6-b15-sort-001",
+    "lessonId": "g6-b15",
+    "skillIds": [
+      "food-concept"
+    ],
+    "difficulty": 2,
+    "prompt": "Xếp các thức ăn sau vào nhóm phù hợp.",
+    "answer": {
+      "kind": "sort",
+      "buckets": [
+        {
+          "id": "lt",
+          "label": "Lương thực (giàu tinh bột)"
+        },
+        {
+          "id": "tp",
+          "label": "Thực phẩm không phải lương thực"
+        }
+      ],
+      "items": [
+        {
+          "id": "i1",
+          "label": "Gạo",
+          "bucketId": "lt"
+        },
+        {
+          "id": "i2",
+          "label": "Ngô",
+          "bucketId": "lt"
+        },
+        {
+          "id": "i3",
+          "label": "Khoai lang",
+          "bucketId": "lt"
+        },
+        {
+          "id": "i4",
+          "label": "Sắn",
+          "bucketId": "lt"
+        },
+        {
+          "id": "i5",
+          "label": "Thịt lợn",
+          "bucketId": "tp"
+        },
+        {
+          "id": "i6",
+          "label": "Cá",
+          "bucketId": "tp"
+        },
+        {
+          "id": "i7",
+          "label": "Trứng gà",
+          "bucketId": "tp"
+        },
+        {
+          "id": "i8",
+          "label": "Rau cải",
+          "bucketId": "tp"
+        }
+      ]
+    },
+    "hints": [
+      {
+        "level": 1,
+        "text": "Thức ăn nào chứa nhiều tinh bột?"
+      },
+      {
+        "level": 2,
+        "text": "Thịt, cá, trứng giàu đạm; rau giàu vitamin."
+      }
+    ],
+    "steps": [
+      {
+        "kind": "identify",
+        "title": "Đề hỏi gì?",
+        "body": "Tách lương thực ra khỏi các thực phẩm khác."
+      },
+      {
+        "kind": "knowledge",
+        "title": "Dấu hiệu",
+        "body": "Lương thực giàu tinh bột: gạo, ngô, khoai, sắn."
+      },
+      {
+        "kind": "answer",
+        "title": "Kết quả",
+        "body": "Lương thực: gạo, ngô, khoai lang, sắn. Thực phẩm khác: thịt lợn, cá, trứng gà, rau cải."
+      }
+    ],
+    "finalSolution": "Lương thực: gạo, ngô, khoai lang, sắn. Thực phẩm không phải lương thực: thịt lợn, cá, trứng gà, rau cải.",
+    "commonMistakes": [
+      {
+        "id": "protein-not-staple",
+        "message": "Thịt, cá, trứng rất bổ nhưng giàu protein, không phải lương thực."
+      }
+    ]
+  },
+  {
+    "id": "g6-b15-mcq-002",
+    "lessonId": "g6-b15",
+    "skillIds": [
+      "food-concept"
+    ],
+    "difficulty": 3,
+    "prompt": "Bữa sáng của bạn Nam chỉ có một cốc nước cam. Sau hai tiết học, Nam thấy đói và mệt. Nam nên ăn thêm gì vào bữa sáng để có năng lượng lâu hơn?",
+    "answer": {
+      "kind": "mcq-single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Thêm một cốc nước lọc"
+        },
+        {
+          "id": "b",
+          "label": "Bánh mì, xôi hoặc bát phở (giàu tinh bột)"
+        },
+        {
+          "id": "c",
+          "label": "Một cốc trà đá"
+        },
+        {
+          "id": "d",
+          "label": "Kẹo cao su"
+        }
+      ],
+      "correctId": "b"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "text": "Nguồn năng lượng chính của cơ thể đến từ đâu?"
+      },
+      {
+        "level": 2,
+        "text": "Lương thực giàu tinh bột cung cấp năng lượng chính."
+      }
+    ],
+    "steps": [
+      {
+        "kind": "identify",
+        "title": "Vấn đề",
+        "body": "Nam thiếu năng lượng vì bữa sáng quá ít."
+      },
+      {
+        "kind": "knowledge",
+        "title": "Ghi nhớ",
+        "body": "Tinh bột (carbohydrate) trong lương thực là nguồn năng lượng chính."
+      },
+      {
+        "kind": "answer",
+        "title": "Kết luận",
+        "body": "Nam nên ăn thêm thức ăn giàu tinh bột như bánh mì, xôi, phở."
+      }
+    ],
+    "finalSolution": "Nam nên ăn thêm bánh mì, xôi hoặc phở — các món làm từ lương thực giàu tinh bột, cung cấp năng lượng cho buổi học.",
+    "commonMistakes": []
+  },
+  {
+    "id": "g6-b15-match-001",
+    "lessonId": "g6-b15",
+    "skillIds": [
+      "nutrient-groups"
+    ],
+    "difficulty": 1,
+    "prompt": "Ghép mỗi nhóm chất dinh dưỡng với thực phẩm chứa nhiều chất đó.",
+    "answer": {
+      "kind": "match",
+      "pairs": [
+        {
+          "left": "Carbohydrate (chất bột, đường)",
+          "right": "Gạo, ngô, khoai"
+        },
+        {
+          "left": "Protein (chất đạm)",
+          "right": "Thịt, cá, trứng"
+        },
+        {
+          "left": "Lipid (chất béo)",
+          "right": "Dầu ăn, mỡ, bơ"
+        },
+        {
+          "left": "Vitamin và chất khoáng",
+          "right": "Rau xanh, quả chín"
+        }
+      ]
+    },
+    "hints": [
+      {
+        "level": 1,
+        "text": "Chất bột có nhiều trong lương thực."
+      },
+      {
+        "level": 2,
+        "text": "Dầu ăn, mỡ là chất béo."
+      }
+    ],
+    "steps": [
+      {
+        "kind": "identify",
+        "title": "Đề hỏi gì?",
+        "body": "Ghép 4 nhóm chất với nguồn thực phẩm."
+      },
+      {
+        "kind": "knowledge",
+        "title": "Ghi nhớ",
+        "body": "Carbohydrate: gạo, ngô, khoai. Protein: thịt, cá, trứng. Lipid: dầu, mỡ, bơ. Vitamin, khoáng: rau, quả."
+      },
+      {
+        "kind": "answer",
+        "title": "Kết quả",
+        "body": "Ghép theo đúng thứ tự trên."
+      }
+    ],
+    "finalSolution": "Carbohydrate – gạo, ngô, khoai; Protein – thịt, cá, trứng; Lipid – dầu ăn, mỡ, bơ; Vitamin và chất khoáng – rau xanh, quả chín.",
+    "commonMistakes": []
+  },
+  {
+    "id": "g6-b15-tf-001",
+    "lessonId": "g6-b15",
+    "skillIds": [
+      "nutrient-groups"
+    ],
+    "difficulty": 2,
+    "prompt": "Các nhận định sau về vai trò của chất dinh dưỡng là đúng hay sai?",
+    "answer": {
+      "kind": "true-false",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Carbohydrate là nguồn cung cấp năng lượng chính cho cơ thể.",
+          "correct": true
+        },
+        {
+          "id": "s2",
+          "text": "Protein cần cho sự xây dựng và phát triển cơ thể.",
+          "correct": true
+        },
+        {
+          "id": "s3",
+          "text": "Chất béo giúp cơ thể hấp thụ một số vitamin như A, D, E, K.",
+          "correct": true
+        },
+        {
+          "id": "s4",
+          "text": "Chỉ cần ăn thật nhiều một loại thực phẩm là đủ chất.",
+          "correct": false
+        }
+      ]
+    },
+    "hints": [
+      {
+        "level": 1,
+        "text": "Mỗi nhóm chất có vai trò riêng, không thay thế nhau hoàn toàn."
+      },
+      {
+        "level": 2,
+        "text": "Một loại thực phẩm không chứa đủ mọi chất cơ thể cần."
+      }
+    ],
+    "steps": [
+      {
+        "kind": "identify",
+        "title": "Xét từng nhận định",
+        "body": "Có 4 nhận định."
+      },
+      {
+        "kind": "knowledge",
+        "title": "Vai trò",
+        "body": "Carbohydrate: năng lượng. Protein: xây dựng cơ thể. Lipid: dự trữ năng lượng, hòa tan vitamin A, D, E, K. Cần ăn đa dạng."
+      },
+      {
+        "kind": "answer",
+        "title": "Kết quả",
+        "body": "Đúng – Đúng – Đúng – Sai."
+      }
+    ],
+    "finalSolution": "Ba nhận định đầu đúng. Nhận định cuối sai: cần ăn đa dạng, cân đối nhiều loại thực phẩm.",
+    "commonMistakes": []
+  },
+  {
+    "id": "g6-b15-mcq-003",
+    "lessonId": "g6-b15",
+    "skillIds": [
+      "nutrient-groups"
+    ],
+    "difficulty": 3,
+    "prompt": "Thực đơn bữa trưa nào dưới đây cân đối các nhóm chất dinh dưỡng nhất?",
+    "answer": {
+      "kind": "mcq-single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Mì gói và nước ngọt"
+        },
+        {
+          "id": "b",
+          "label": "Cơm trắng và muối vừng"
+        },
+        {
+          "id": "c",
+          "label": "Cơm, cá kho, rau luộc và một quả chuối"
+        },
+        {
+          "id": "d",
+          "label": "Thịt rán, khoai tây chiên và nước ngọt"
+        }
+      ],
+      "correctId": "c"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "text": "Thực đơn tốt cần có tinh bột, đạm, chất béo vừa phải, rau quả."
+      },
+      {
+        "level": 2,
+        "text": "Thực đơn nào có cả rau và quả?"
+      }
+    ],
+    "steps": [
+      {
+        "kind": "identify",
+        "title": "Yêu cầu",
+        "body": "Chọn thực đơn có đủ các nhóm chất."
+      },
+      {
+        "kind": "knowledge",
+        "title": "Phân tích",
+        "body": "Cơm: tinh bột; cá kho: đạm và chất béo; rau, chuối: vitamin, chất khoáng. Các thực đơn khác thiếu rau quả hoặc quá nhiều dầu mỡ, đường."
+      },
+      {
+        "kind": "answer",
+        "title": "Kết luận",
+        "body": "Cơm, cá kho, rau luộc, quả chuối."
+      }
+    ],
+    "finalSolution": "Cơm, cá kho, rau luộc và quả chuối có đủ tinh bột, đạm, chất béo, vitamin và chất khoáng.",
+    "commonMistakes": [
+      {
+        "id": "fried-food",
+        "message": "Món chiên rán ngon nhưng nhiều chất béo; ăn thường xuyên dễ thừa cân."
+      }
+    ]
+  },
+  {
+    "id": "g6-b15-mcq-004",
+    "lessonId": "g6-b15",
+    "skillIds": [
+      "food-safety"
+    ],
+    "difficulty": 1,
+    "prompt": "Cách nào thường dùng để bảo quản thịt, cá tươi trong vài ngày?",
+    "answer": {
+      "kind": "mcq-single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Để trong ngăn mát hoặc ngăn đá tủ lạnh"
+        },
+        {
+          "id": "b",
+          "label": "Phơi ngoài nắng nhiều ngày, không che đậy"
+        },
+        {
+          "id": "c",
+          "label": "Để ở nhiệt độ phòng"
+        },
+        {
+          "id": "d",
+          "label": "Ngâm trong nước lã"
+        }
+      ],
+      "correctId": "a"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "text": "Vi sinh vật phát triển chậm ở nhiệt độ thấp."
+      },
+      {
+        "level": 2,
+        "text": "Tủ lạnh giữ thực phẩm ở nhiệt độ thấp."
+      }
+    ],
+    "steps": [
+      {
+        "kind": "identify",
+        "title": "Đề hỏi gì?",
+        "body": "Cách bảo quản thịt, cá tươi."
+      },
+      {
+        "kind": "knowledge",
+        "title": "Ghi nhớ",
+        "body": "Nhiệt độ thấp làm chậm sự phát triển của vi sinh vật."
+      },
+      {
+        "kind": "answer",
+        "title": "Kết luận",
+        "body": "Để trong ngăn mát hoặc ngăn đá tủ lạnh."
+      }
+    ],
+    "finalSolution": "Làm lạnh hoặc cấp đông trong tủ lạnh giúp thịt, cá giữ được lâu hơn.",
+    "commonMistakes": []
+  },
+  {
+    "id": "g6-b15-multi-001",
+    "lessonId": "g6-b15",
+    "skillIds": [
+      "food-safety"
+    ],
+    "difficulty": 2,
+    "prompt": "Dấu hiệu nào cho thấy thực phẩm đã hỏng, không nên ăn?",
+    "answer": {
+      "kind": "mcq-multi",
+      "options": [
+        {
+          "id": "a",
+          "label": "Có mùi ôi, thiu"
+        },
+        {
+          "id": "b",
+          "label": "Bị mốc"
+        },
+        {
+          "id": "c",
+          "label": "Rau còn tươi, xanh"
+        },
+        {
+          "id": "d",
+          "label": "Hộp đồ hộp bị phồng, méo nắp"
+        }
+      ],
+      "correctIds": [
+        "a",
+        "b",
+        "d"
+      ]
+    },
+    "hints": [
+      {
+        "level": 1,
+        "text": "Dùng mắt và mũi để kiểm tra."
+      },
+      {
+        "level": 2,
+        "text": "Hộp bị phồng là dấu hiệu bên trong có khí do vi sinh vật sinh ra."
+      }
+    ],
+    "steps": [
+      {
+        "kind": "identify",
+        "title": "Đề hỏi gì?",
+        "body": "Dấu hiệu thực phẩm hỏng."
+      },
+      {
+        "kind": "knowledge",
+        "title": "Ghi nhớ",
+        "body": "Mùi lạ, mốc, đồ hộp phồng nắp đều là dấu hiệu hỏng."
+      },
+      {
+        "kind": "answer",
+        "title": "Kết luận",
+        "body": "Chọn: mùi ôi thiu, bị mốc, hộp phồng méo nắp."
+      }
+    ],
+    "finalSolution": "Mùi ôi thiu, mốc, đồ hộp phồng méo nắp là dấu hiệu thực phẩm đã hỏng. Rau tươi xanh là thực phẩm tốt.",
+    "commonMistakes": []
+  },
+  {
+    "id": "g6-b15-mcq-005",
+    "lessonId": "g6-b15",
+    "skillIds": [
+      "food-safety"
+    ],
+    "difficulty": 3,
+    "prompt": "Mẹ mua 1 kg thịt nhưng hôm nay chỉ dùng khoảng một phần ba. Cách xử lí phần còn lại nào hợp lí nhất?",
+    "answer": {
+      "kind": "mcq-single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Để cả miếng ở ngoài bếp đến hôm sau"
+        },
+        {
+          "id": "b",
+          "label": "Rã đông rồi cấp đông lại nhiều lần mỗi khi cần"
+        },
+        {
+          "id": "c",
+          "label": "Chia nhỏ phần chưa dùng, bọc kín và cho vào ngăn đá"
+        },
+        {
+          "id": "d",
+          "label": "Để ngăn mát cả tháng"
+        }
+      ],
+      "correctId": "c"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "text": "Thịt để ở nhiệt độ phòng nhanh hỏng."
+      },
+      {
+        "level": 2,
+        "text": "Chia nhỏ giúp mỗi lần chỉ lấy đủ dùng, không phải rã đông cả khối."
+      }
+    ],
+    "steps": [
+      {
+        "kind": "identify",
+        "title": "Tình huống",
+        "body": "Còn khoảng hai phần ba số thịt chưa dùng."
+      },
+      {
+        "kind": "knowledge",
+        "title": "Nguyên tắc",
+        "body": "Cấp đông giữ thịt lâu; rã đông, cấp đông nhiều lần làm thịt kém chất lượng, dễ nhiễm khuẩn."
+      },
+      {
+        "kind": "answer",
+        "title": "Kết luận",
+        "body": "Chia nhỏ, bọc kín, để ngăn đá."
+      }
+    ],
+    "finalSolution": "Chia nhỏ phần thịt chưa dùng, bọc kín rồi cấp đông; mỗi lần lấy ra một phần vừa đủ dùng.",
+    "commonMistakes": [
+      {
+        "id": "refreeze",
+        "message": "Rã đông rồi cấp đông lại nhiều lần làm thực phẩm dễ hỏng, mất chất."
+      }
+    ]
+  }
+]

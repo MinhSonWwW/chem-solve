@@ -1,0 +1,723 @@
+{
+  "lessonId": "g6-b13",
+  "units": [
+    {
+      "id": "nguyen-lieu",
+      "title": "Nguyên liệu là gì?",
+      "fromExercises": [
+        "g6-b13-mcq-001",
+        "g6-b13-multi-001",
+        "g6-b13-mcq-002"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Nguyên liệu chính để sản xuất thủy tinh là gì?",
+          "difficulty": 1,
+          "explanation": "Cát là nguyên liệu chính để nấu thủy tinh.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Mía"
+              },
+              {
+                "id": "b",
+                "label": "Cát"
+              },
+              {
+                "id": "c",
+                "label": "Than"
+              },
+              {
+                "id": "d",
+                "label": "Gỗ"
+              }
+            ],
+            "correctId": "b"
+          }
+        },
+        {
+          "id": "q2",
+          "prompt": "Mía là nguyên liệu để sản xuất sản phẩm nào?",
+          "difficulty": 1,
+          "explanation": "Nước mía được chế biến thành đường.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Muối ăn"
+              },
+              {
+                "id": "b",
+                "label": "Xi măng"
+              },
+              {
+                "id": "c",
+                "label": "Đường"
+              },
+              {
+                "id": "d",
+                "label": "Nhôm"
+              }
+            ],
+            "correctId": "c"
+          }
+        },
+        {
+          "id": "q3",
+          "prompt": "Các nhận định sau về nguyên liệu là đúng hay sai?",
+          "difficulty": 1,
+          "explanation": "Nguyên liệu là vật liệu thô, chưa qua chế biến.",
+          "answer": {
+            "kind": "true-false",
+            "statements": [
+              {
+                "id": "s1",
+                "text": "Gỗ khai thác từ rừng là nguyên liệu để làm giấy, đồ nội thất.",
+                "correct": true
+              },
+              {
+                "id": "s2",
+                "text": "Nguyên liệu luôn là sản phẩm đã chế biến hoàn chỉnh.",
+                "correct": false
+              },
+              {
+                "id": "s3",
+                "text": "Dầu mỏ là nguyên liệu để sản xuất xăng, dầu, nhựa.",
+                "correct": true
+              }
+            ]
+          }
+        },
+        {
+          "id": "q4",
+          "prompt": "Ghép mỗi nguyên liệu với sản phẩm chính làm ra từ nó.",
+          "difficulty": 2,
+          "explanation": "Mỗi nguyên liệu qua chế biến tạo ra sản phẩm riêng.",
+          "answer": {
+            "kind": "match",
+            "pairs": [
+              {
+                "left": "Cát",
+                "right": "Thủy tinh"
+              },
+              {
+                "left": "Đất sét",
+                "right": "Gạch, ngói"
+              },
+              {
+                "left": "Mía",
+                "right": "Đường"
+              },
+              {
+                "left": "Quặng sắt",
+                "right": "Gang, thép"
+              },
+              {
+                "left": "Bông",
+                "right": "Sợi vải"
+              }
+            ]
+          }
+        },
+        {
+          "id": "q5",
+          "prompt": "Xếp các nguyên liệu theo nguồn gốc của chúng.",
+          "difficulty": 2,
+          "explanation": "Khoáng sản lấy từ mỏ; mía, bông, gỗ là sản phẩm trồng trọt, lâm nghiệp.",
+          "answer": {
+            "kind": "sort",
+            "buckets": [
+              {
+                "id": "mo",
+                "label": "Khai thác từ mỏ"
+              },
+              {
+                "id": "nl",
+                "label": "Từ nông, lâm nghiệp"
+              }
+            ],
+            "items": [
+              {
+                "id": "i1",
+                "label": "Quặng sắt",
+                "bucketId": "mo"
+              },
+              {
+                "id": "i2",
+                "label": "Đá vôi",
+                "bucketId": "mo"
+              },
+              {
+                "id": "i3",
+                "label": "Than đá",
+                "bucketId": "mo"
+              },
+              {
+                "id": "i4",
+                "label": "Mía",
+                "bucketId": "nl"
+              },
+              {
+                "id": "i5",
+                "label": "Bông",
+                "bucketId": "nl"
+              },
+              {
+                "id": "i6",
+                "label": "Gỗ",
+                "bucketId": "nl"
+              }
+            ]
+          }
+        },
+        {
+          "id": "q6",
+          "prompt": "Nguyên liệu nào dưới đây có nguồn gốc từ thực vật?",
+          "difficulty": 2,
+          "explanation": "Bông lấy từ quả cây bông, dùng để kéo sợi.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Quặng bauxite"
+              },
+              {
+                "id": "b",
+                "label": "Đá vôi"
+              },
+              {
+                "id": "c",
+                "label": "Bông"
+              },
+              {
+                "id": "d",
+                "label": "Cát"
+              }
+            ],
+            "correctId": "c"
+          }
+        },
+        {
+          "id": "q7",
+          "prompt": "Sản phẩm X được làm như sau: khai thác đất sét → nhào trộn, tạo hình → phơi khô → nung trong lò. X có thể là gì?",
+          "difficulty": 3,
+          "explanation": "Đất sét nung tạo ra gạch, ngói, đồ gốm.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Gạch, ngói hoặc đồ gốm"
+              },
+              {
+                "id": "b",
+                "label": "Thủy tinh"
+              },
+              {
+                "id": "c",
+                "label": "Gang"
+              },
+              {
+                "id": "d",
+                "label": "Đường"
+              }
+            ],
+            "correctId": "a"
+          }
+        },
+        {
+          "id": "q8",
+          "prompt": "Vì sao nhà máy xi măng thường được xây gần núi đá vôi?",
+          "difficulty": 3,
+          "explanation": "Nguyên liệu nặng, cần khối lượng lớn nên đặt nhà máy gần nguồn nguyên liệu.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Vì đá vôi là nhiên liệu đốt lò"
+              },
+              {
+                "id": "b",
+                "label": "Vì đá vôi là nguyên liệu chính, ở gần giúp giảm chi phí vận chuyển"
+              },
+              {
+                "id": "c",
+                "label": "Vì núi đá vôi làm mát nhà máy"
+              },
+              {
+                "id": "d",
+                "label": "Vì đá vôi có nhiều nước"
+              }
+            ],
+            "correctId": "b"
+          }
+        }
+      ]
+    },
+    {
+      "id": "da-voi-quang",
+      "title": "Đá vôi và quặng",
+      "fromExercises": [
+        "g6-b13-mcq-003",
+        "g6-b13-tf-001",
+        "g6-b13-mcq-004"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Quặng bauxite là nguyên liệu chính để sản xuất kim loại nào?",
+          "difficulty": 1,
+          "explanation": "Nhôm được sản xuất từ quặng bauxite.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Sắt"
+              },
+              {
+                "id": "b",
+                "label": "Nhôm"
+              },
+              {
+                "id": "c",
+                "label": "Đồng"
+              },
+              {
+                "id": "d",
+                "label": "Vàng"
+              }
+            ],
+            "correctId": "b"
+          }
+        },
+        {
+          "id": "q2",
+          "prompt": "Quặng là gì?",
+          "difficulty": 1,
+          "explanation": "Quặng chứa khoáng chất có giá trị, đủ nhiều để khai thác.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Đất dùng để trồng trọt"
+              },
+              {
+                "id": "b",
+                "label": "Đất đá chứa khoáng chất (thường chứa kim loại) với hàm lượng đủ lớn để khai thác"
+              },
+              {
+                "id": "c",
+                "label": "Chất cháy được"
+              },
+              {
+                "id": "d",
+                "label": "Thức ăn cho vật nuôi"
+              }
+            ],
+            "correctId": "b"
+          }
+        },
+        {
+          "id": "q3",
+          "prompt": "Các nhận định sau về ứng dụng của đá vôi là đúng hay sai?",
+          "difficulty": 1,
+          "explanation": "Đá vôi là nguyên liệu, không phải nhiên liệu.",
+          "answer": {
+            "kind": "true-false",
+            "statements": [
+              {
+                "id": "s1",
+                "text": "Đá vôi dùng để sản xuất vôi sống.",
+                "correct": true
+              },
+              {
+                "id": "s2",
+                "text": "Đá vôi dùng để sản xuất xi măng.",
+                "correct": true
+              },
+              {
+                "id": "s3",
+                "text": "Đá vôi là nhiên liệu dùng để chạy xe máy.",
+                "correct": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "q4",
+          "prompt": "Ghép mỗi quặng hoặc đá với sản phẩm làm ra từ nó.",
+          "difficulty": 2,
+          "explanation": "Mỗi loại quặng là nguồn nguyên liệu cho một ngành sản xuất.",
+          "answer": {
+            "kind": "match",
+            "pairs": [
+              {
+                "left": "Quặng sắt",
+                "right": "Gang, thép"
+              },
+              {
+                "left": "Quặng bauxite",
+                "right": "Nhôm"
+              },
+              {
+                "left": "Quặng apatite",
+                "right": "Phân lân"
+              },
+              {
+                "left": "Đá vôi",
+                "right": "Vôi sống, xi măng"
+              }
+            ]
+          }
+        },
+        {
+          "id": "q5",
+          "prompt": "Nung đá vôi ở nhiệt độ cao, ta thu được những gì?",
+          "difficulty": 2,
+          "explanation": "Đá vôi bị nhiệt phân hủy tạo vôi sống ([[CaO]]) và [[CO2]].",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Muối ăn và nước"
+              },
+              {
+                "id": "b",
+                "label": "Vôi sống và khí carbon dioxide"
+              },
+              {
+                "id": "c",
+                "label": "Nhôm và oxygen"
+              },
+              {
+                "id": "d",
+                "label": "Xăng và dầu"
+              }
+            ],
+            "correctId": "b"
+          }
+        },
+        {
+          "id": "q6",
+          "prompt": "Nhỏ giấm lên một mẩu đá vôi, ta quan sát thấy hiện tượng gì?",
+          "difficulty": 2,
+          "explanation": "Giấm tác dụng với đá vôi sinh ra khí carbon dioxide.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Đá chuyển sang màu xanh"
+              },
+              {
+                "id": "b",
+                "label": "Không có hiện tượng gì"
+              },
+              {
+                "id": "c",
+                "label": "Có sủi bọt khí"
+              },
+              {
+                "id": "d",
+                "label": "Đá bốc cháy"
+              }
+            ],
+            "correctId": "c"
+          }
+        },
+        {
+          "id": "q7",
+          "prompt": "Vì sao không nên lau bậc thềm lát đá vôi bằng nước có pha giấm?",
+          "difficulty": 3,
+          "explanation": "Đá vôi tác dụng với giấm nên bị ăn mòn dần.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Vì giấm tác dụng với đá vôi làm mặt đá bị ăn mòn, mất bóng"
+              },
+              {
+                "id": "b",
+                "label": "Vì giấm làm đá vôi dẫn điện"
+              },
+              {
+                "id": "c",
+                "label": "Vì giấm làm đá vôi bốc cháy"
+              },
+              {
+                "id": "d",
+                "label": "Vì giấm không ảnh hưởng gì nhưng có mùi"
+              }
+            ],
+            "correctId": "a"
+          }
+        },
+        {
+          "id": "q8",
+          "prompt": "Những sản phẩm nào có nguyên liệu ban đầu là đá vôi?",
+          "difficulty": 3,
+          "explanation": "Vôi và xi măng đều sản xuất từ đá vôi.",
+          "answer": {
+            "kind": "mcq-multi",
+            "options": [
+              {
+                "id": "a",
+                "label": "Vôi quét tường"
+              },
+              {
+                "id": "b",
+                "label": "Xi măng"
+              },
+              {
+                "id": "c",
+                "label": "Đường kính"
+              },
+              {
+                "id": "d",
+                "label": "Dây điện bằng đồng"
+              }
+            ],
+            "correctIds": [
+              "a",
+              "b"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "khai-thac",
+      "title": "Khai thác nguyên liệu bền vững",
+      "fromExercises": [
+        "g6-b13-mcq-005",
+        "g6-b13-multi-002",
+        "g6-b13-mcq-006"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Nguyên liệu nào sau đây có thể tái tạo được nếu con người trồng lại?",
+          "difficulty": 1,
+          "explanation": "Rừng trồng có thể trồng lại sau khai thác.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Quặng sắt"
+              },
+              {
+                "id": "b",
+                "label": "Đá vôi"
+              },
+              {
+                "id": "c",
+                "label": "Gỗ rừng trồng"
+              },
+              {
+                "id": "d",
+                "label": "Dầu mỏ"
+              }
+            ],
+            "correctId": "c"
+          }
+        },
+        {
+          "id": "q2",
+          "prompt": "Các nhận định sau về tài nguyên khoáng sản là đúng hay sai?",
+          "difficulty": 1,
+          "explanation": "Khai thác quá mức gây ô nhiễm và cạn kiệt tài nguyên.",
+          "answer": {
+            "kind": "true-false",
+            "statements": [
+              {
+                "id": "s1",
+                "text": "Quặng, dầu mỏ cần hàng triệu năm để hình thành.",
+                "correct": true
+              },
+              {
+                "id": "s2",
+                "text": "Tái chế sắt thép phế liệu giúp giảm khai thác quặng sắt.",
+                "correct": true
+              },
+              {
+                "id": "s3",
+                "text": "Khai thác khoáng sản càng nhiều càng tốt cho môi trường.",
+                "correct": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "q3",
+          "prompt": "Việc làm nào giúp tiết kiệm nguyên liệu khoáng sản?",
+          "difficulty": 1,
+          "explanation": "Tái chế kim loại giúp giảm khai thác quặng.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Vứt lon nhôm vào sông"
+              },
+              {
+                "id": "b",
+                "label": "Thu gom sắt vụn, lon nhôm để tái chế"
+              },
+              {
+                "id": "c",
+                "label": "Chôn sắt vụn xuống đất"
+              },
+              {
+                "id": "d",
+                "label": "Đốt rác kim loại"
+              }
+            ],
+            "correctId": "b"
+          }
+        },
+        {
+          "id": "q4",
+          "prompt": "Sắp xếp các bước làm ra đinh sắt từ quặng sắt theo đúng thứ tự.",
+          "difficulty": 2,
+          "explanation": "Đi từ nguyên liệu thô → xử lí → luyện kim → gia công sản phẩm.",
+          "answer": {
+            "kind": "ordering",
+            "correctOrder": [
+              "Khai thác quặng sắt ở mỏ",
+              "Nghiền, sàng, loại bớt đất đá lẫn trong quặng",
+              "Luyện quặng trong lò cao thành gang, rồi luyện thành thép",
+              "Kéo thép thành sợi, cắt và dập thành đinh"
+            ]
+          }
+        },
+        {
+          "id": "q5",
+          "prompt": "Biện pháp nào giúp sử dụng nguyên liệu hiệu quả, bền vững?",
+          "difficulty": 2,
+          "explanation": "Phá rừng không trồng lại làm cạn kiệt tài nguyên.",
+          "answer": {
+            "kind": "mcq-multi",
+            "options": [
+              {
+                "id": "a",
+                "label": "Khai thác theo quy hoạch"
+              },
+              {
+                "id": "b",
+                "label": "Tái chế kim loại, giấy, thủy tinh"
+              },
+              {
+                "id": "c",
+                "label": "Trồng rừng bù lại sau khai thác gỗ"
+              },
+              {
+                "id": "d",
+                "label": "Phá rừng lấy gỗ mà không trồng lại"
+              }
+            ],
+            "correctIds": [
+              "a",
+              "b",
+              "c"
+            ]
+          }
+        },
+        {
+          "id": "q6",
+          "prompt": "Vì sao quanh các mỏ khai thác đá thường có nhiều bụi?",
+          "difficulty": 2,
+          "explanation": "Nổ mìn, nghiền, vận chuyển đá sinh nhiều bụi.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Vì nổ mìn, nghiền đá làm bụi đá bay vào không khí"
+              },
+              {
+                "id": "b",
+                "label": "Vì đá vôi tự bốc hơi"
+              },
+              {
+                "id": "c",
+                "label": "Vì cây cối ở đó tạo ra bụi"
+              },
+              {
+                "id": "d",
+                "label": "Vì mỏ đá có nhiều nước"
+              }
+            ],
+            "correctId": "a"
+          }
+        },
+        {
+          "id": "q7",
+          "prompt": "Tái chế lon nhôm cũ thay vì sản xuất nhôm mới đem lại lợi ích gì?",
+          "difficulty": 3,
+          "explanation": "Nhôm tái chế dùng ít năng lượng hơn nhiều so với nhôm làm từ quặng.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Làm tăng khai thác quặng bauxite"
+              },
+              {
+                "id": "b",
+                "label": "Giảm khai thác quặng bauxite và tiết kiệm năng lượng"
+              },
+              {
+                "id": "c",
+                "label": "Không có lợi ích gì"
+              },
+              {
+                "id": "d",
+                "label": "Làm nhôm biến thành sắt"
+              }
+            ],
+            "correctId": "b"
+          }
+        },
+        {
+          "id": "q8",
+          "prompt": "Nếu một vùng khai thác cát trên sông quá mức, hậu quả dễ xảy ra là gì?",
+          "difficulty": 3,
+          "explanation": "Hút cát quá mức làm lòng sông sâu, bờ sông dễ sạt lở.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Nước sông sạch hơn"
+              },
+              {
+                "id": "b",
+                "label": "Lượng cát trên sông tăng lên"
+              },
+              {
+                "id": "c",
+                "label": "Sạt lở bờ sông, ảnh hưởng nhà cửa và đồng ruộng"
+              },
+              {
+                "id": "d",
+                "label": "Không ảnh hưởng gì"
+              }
+            ],
+            "correctId": "c"
+          }
+        }
+      ]
+    }
+  ]
+}

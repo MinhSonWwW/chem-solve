@@ -1,0 +1,741 @@
+{
+  "lessonId": "g6-b15",
+  "units": [
+    {
+      "id": "luong-thuc",
+      "title": "Lương thực và thực phẩm",
+      "fromExercises": [
+        "g6-b15-mcq-001",
+        "g6-b15-sort-001",
+        "g6-b15-mcq-002"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Thức ăn nào sau đây là lương thực?",
+          "difficulty": 1,
+          "explanation": "Ngô chứa nhiều tinh bột.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Thịt bò"
+              },
+              {
+                "id": "b",
+                "label": "Ngô"
+              },
+              {
+                "id": "c",
+                "label": "Trứng vịt"
+              },
+              {
+                "id": "d",
+                "label": "Rau muống"
+              }
+            ],
+            "correctId": "b"
+          }
+        },
+        {
+          "id": "q2",
+          "prompt": "Các nhận định sau về lương thực là đúng hay sai?",
+          "difficulty": 1,
+          "explanation": "Cá, trứng giàu protein, không phải lương thực.",
+          "answer": {
+            "kind": "true-false",
+            "statements": [
+              {
+                "id": "s1",
+                "text": "Gạo, ngô, khoai, sắn là lương thực.",
+                "correct": true
+              },
+              {
+                "id": "s2",
+                "text": "Lương thực chứa nhiều tinh bột.",
+                "correct": true
+              },
+              {
+                "id": "s3",
+                "text": "Cá, trứng là lương thực chính vì giàu tinh bột.",
+                "correct": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "q3",
+          "prompt": "Thực phẩm được hiểu là gì?",
+          "difficulty": 1,
+          "explanation": "Thực phẩm bao gồm cả đồ ăn và đồ uống.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Chỉ các loại hạt ngũ cốc"
+              },
+              {
+                "id": "b",
+                "label": "Sản phẩm con người ăn, uống ở dạng tươi sống hoặc đã qua sơ chế, chế biến, bảo quản"
+              },
+              {
+                "id": "c",
+                "label": "Chất cháy được"
+              },
+              {
+                "id": "d",
+                "label": "Vật liệu để chế tạo đồ dùng"
+              }
+            ],
+            "correctId": "b"
+          }
+        },
+        {
+          "id": "q4",
+          "prompt": "Những món nào được làm chủ yếu từ lương thực?",
+          "difficulty": 2,
+          "explanation": "Bánh mì làm từ bột mì; bánh phở, bún làm từ gạo.",
+          "answer": {
+            "kind": "mcq-multi",
+            "options": [
+              {
+                "id": "a",
+                "label": "Bánh mì"
+              },
+              {
+                "id": "b",
+                "label": "Bánh phở"
+              },
+              {
+                "id": "c",
+                "label": "Bún"
+              },
+              {
+                "id": "d",
+                "label": "Trứng luộc"
+              }
+            ],
+            "correctIds": [
+              "a",
+              "b",
+              "c"
+            ]
+          }
+        },
+        {
+          "id": "q5",
+          "prompt": "Vì sao lương thực là nguồn năng lượng chính của cơ thể?",
+          "difficulty": 2,
+          "explanation": "Tinh bột được cơ thể chuyển hóa thành năng lượng.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Vì chứa nhiều tinh bột, khi tiêu hóa cung cấp nhiều năng lượng"
+              },
+              {
+                "id": "b",
+                "label": "Vì chứa nhiều vitamin"
+              },
+              {
+                "id": "c",
+                "label": "Vì chứa nhiều nước"
+              },
+              {
+                "id": "d",
+                "label": "Vì không chứa chất gì"
+              }
+            ],
+            "correctId": "a"
+          }
+        },
+        {
+          "id": "q6",
+          "prompt": "Phân loại các thức ăn sau: thứ nào là lương thực, thứ nào là thực phẩm khác?",
+          "difficulty": 2,
+          "explanation": "Lúa mì, sắn, khoai tây giàu tinh bột.",
+          "answer": {
+            "kind": "sort",
+            "buckets": [
+              {
+                "id": "lt",
+                "label": "Lương thực"
+              },
+              {
+                "id": "tp",
+                "label": "Thực phẩm không phải lương thực"
+              }
+            ],
+            "items": [
+              {
+                "id": "i1",
+                "label": "Lúa mì",
+                "bucketId": "lt"
+              },
+              {
+                "id": "i2",
+                "label": "Sắn",
+                "bucketId": "lt"
+              },
+              {
+                "id": "i3",
+                "label": "Khoai tây",
+                "bucketId": "lt"
+              },
+              {
+                "id": "i4",
+                "label": "Sữa bò",
+                "bucketId": "tp"
+              },
+              {
+                "id": "i5",
+                "label": "Đậu phụ",
+                "bucketId": "tp"
+              },
+              {
+                "id": "i6",
+                "label": "Cà chua",
+                "bucketId": "tp"
+              }
+            ]
+          }
+        },
+        {
+          "id": "q7",
+          "prompt": "Vì sao người lao động nặng thường cần ăn nhiều cơm hơn người làm việc nhẹ?",
+          "difficulty": 3,
+          "explanation": "Làm việc nặng tiêu hao nhiều năng lượng.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Vì cơm có nhiều vitamin nhất"
+              },
+              {
+                "id": "b",
+                "label": "Vì họ cần nhiều năng lượng hơn, mà tinh bột là nguồn năng lượng chính"
+              },
+              {
+                "id": "c",
+                "label": "Vì cơm giúp ngủ ngon"
+              },
+              {
+                "id": "d",
+                "label": "Vì cơm không có chất dinh dưỡng"
+              }
+            ],
+            "correctId": "b"
+          }
+        },
+        {
+          "id": "q8",
+          "prompt": "Ở một số nước có khí hậu lạnh, không trồng được lúa, lương thực chính của người dân thường là gì?",
+          "difficulty": 3,
+          "explanation": "Lúa mì, khoai tây hợp khí hậu lạnh và giàu tinh bột.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Rau xanh"
+              },
+              {
+                "id": "b",
+                "label": "Thịt, cá"
+              },
+              {
+                "id": "c",
+                "label": "Lúa mì, khoai tây"
+              },
+              {
+                "id": "d",
+                "label": "Dầu ăn"
+              }
+            ],
+            "correctId": "c"
+          }
+        }
+      ]
+    },
+    {
+      "id": "chat-dinh-duong",
+      "title": "Các nhóm chất dinh dưỡng",
+      "fromExercises": [
+        "g6-b15-match-001",
+        "g6-b15-tf-001",
+        "g6-b15-mcq-003"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Thịt, cá, trứng, sữa giàu nhóm chất dinh dưỡng nào?",
+          "difficulty": 1,
+          "explanation": "Đây là các thực phẩm giàu đạm.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Carbohydrate"
+              },
+              {
+                "id": "b",
+                "label": "Protein (chất đạm)"
+              },
+              {
+                "id": "c",
+                "label": "Lipid"
+              },
+              {
+                "id": "d",
+                "label": "Vitamin"
+              }
+            ],
+            "correctId": "b"
+          }
+        },
+        {
+          "id": "q2",
+          "prompt": "Rau xanh, quả chín cung cấp nhiều chất gì?",
+          "difficulty": 1,
+          "explanation": "Rau quả giàu vitamin, chất khoáng và chất xơ.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Tinh bột"
+              },
+              {
+                "id": "b",
+                "label": "Chất béo"
+              },
+              {
+                "id": "c",
+                "label": "Vitamin và chất khoáng"
+              },
+              {
+                "id": "d",
+                "label": "Protein"
+              }
+            ],
+            "correctId": "c"
+          }
+        },
+        {
+          "id": "q3",
+          "prompt": "Dầu ăn, mỡ, bơ giàu nhóm chất nào?",
+          "difficulty": 1,
+          "explanation": "Dầu, mỡ, bơ là chất béo.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Lipid (chất béo)"
+              },
+              {
+                "id": "b",
+                "label": "Protein"
+              },
+              {
+                "id": "c",
+                "label": "Carbohydrate"
+              },
+              {
+                "id": "d",
+                "label": "Vitamin"
+              }
+            ],
+            "correctId": "a"
+          }
+        },
+        {
+          "id": "q4",
+          "prompt": "Ghép mỗi nhóm chất dinh dưỡng với vai trò chính của nó.",
+          "difficulty": 2,
+          "explanation": "Mỗi nhóm chất có vai trò riêng.",
+          "answer": {
+            "kind": "match",
+            "pairs": [
+              {
+                "left": "Carbohydrate",
+                "right": "Cung cấp năng lượng chính"
+              },
+              {
+                "left": "Protein",
+                "right": "Xây dựng, phát triển cơ thể"
+              },
+              {
+                "left": "Lipid",
+                "right": "Dự trữ năng lượng, hòa tan một số vitamin"
+              },
+              {
+                "left": "Vitamin và chất khoáng",
+                "right": "Tăng sức đề kháng, giúp cơ thể hoạt động bình thường"
+              }
+            ]
+          }
+        },
+        {
+          "id": "q5",
+          "prompt": "Các nhận định sau về chế độ ăn là đúng hay sai?",
+          "difficulty": 2,
+          "explanation": "Năng lượng chính đến từ carbohydrate, không phải vitamin.",
+          "answer": {
+            "kind": "true-false",
+            "statements": [
+              {
+                "id": "s1",
+                "text": "Ăn quá nhiều đồ ngọt, đồ chiên rán dễ gây thừa cân, béo phì.",
+                "correct": true
+              },
+              {
+                "id": "s2",
+                "text": "Thiếu protein kéo dài có thể làm trẻ chậm lớn.",
+                "correct": true
+              },
+              {
+                "id": "s3",
+                "text": "Vitamin cung cấp phần lớn năng lượng cho cơ thể.",
+                "correct": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "q6",
+          "prompt": "Thực phẩm nào giàu protein (chất đạm)?",
+          "difficulty": 2,
+          "explanation": "Dầu ăn là chất béo; đường là carbohydrate.",
+          "answer": {
+            "kind": "mcq-multi",
+            "options": [
+              {
+                "id": "a",
+                "label": "Đậu phụ"
+              },
+              {
+                "id": "b",
+                "label": "Trứng"
+              },
+              {
+                "id": "c",
+                "label": "Cá"
+              },
+              {
+                "id": "d",
+                "label": "Dầu ăn"
+              },
+              {
+                "id": "e",
+                "label": "Đường"
+              }
+            ],
+            "correctIds": [
+              "a",
+              "b",
+              "c"
+            ]
+          }
+        },
+        {
+          "id": "q7",
+          "prompt": "Bạn Lan hay bị chảy máu chân răng. Bác sĩ khuyên Lan ăn nhiều rau xanh, quả tươi như cam, ổi. Lời khuyên này nhằm bổ sung chủ yếu chất gì?",
+          "difficulty": 3,
+          "explanation": "Cam, ổi giàu vitamin C, giúp lợi răng khỏe hơn.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Chất béo"
+              },
+              {
+                "id": "b",
+                "label": "Tinh bột"
+              },
+              {
+                "id": "c",
+                "label": "Vitamin (nhất là vitamin C)"
+              },
+              {
+                "id": "d",
+                "label": "Protein"
+              }
+            ],
+            "correctId": "c"
+          }
+        },
+        {
+          "id": "q8",
+          "prompt": "Bữa trưa của Tú chỉ có cơm trắng và thịt kho trứng. Nên thêm món nào để bữa ăn cân đối hơn?",
+          "difficulty": 3,
+          "explanation": "Bữa ăn đang thiếu rau quả (vitamin, chất khoáng, chất xơ).",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Thêm một bát cơm"
+              },
+              {
+                "id": "b",
+                "label": "Một đĩa rau luộc hoặc quả chín"
+              },
+              {
+                "id": "c",
+                "label": "Thêm thịt rán"
+              },
+              {
+                "id": "d",
+                "label": "Một cốc nước ngọt"
+              }
+            ],
+            "correctId": "b"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bao-quan",
+      "title": "Bảo quản và an toàn thực phẩm",
+      "fromExercises": [
+        "g6-b15-mcq-004",
+        "g6-b15-multi-001",
+        "g6-b15-mcq-005"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Nguyên nhân chính làm thực phẩm bị ôi thiu, mốc là gì?",
+          "difficulty": 1,
+          "explanation": "Vi sinh vật phát triển mạnh khi nóng, ẩm.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Vi sinh vật (vi khuẩn, nấm mốc) phát triển"
+              },
+              {
+                "id": "b",
+                "label": "Do thực phẩm quá sạch"
+              },
+              {
+                "id": "c",
+                "label": "Do để trong tủ lạnh"
+              },
+              {
+                "id": "d",
+                "label": "Do ánh sáng đèn điện"
+              }
+            ],
+            "correctId": "a"
+          }
+        },
+        {
+          "id": "q2",
+          "prompt": "Các nhận định sau về an toàn thực phẩm là đúng hay sai?",
+          "difficulty": 1,
+          "explanation": "Nấm mốc có thể lan vào bên trong, nên bỏ cả chiếc bánh.",
+          "answer": {
+            "kind": "true-false",
+            "statements": [
+              {
+                "id": "s1",
+                "text": "Cần xem hạn sử dụng trước khi mua thực phẩm đóng gói.",
+                "correct": true
+              },
+              {
+                "id": "s2",
+                "text": "Bánh mì bị mốc chỉ cần bỏ chỗ mốc là ăn tiếp được an toàn.",
+                "correct": false
+              },
+              {
+                "id": "s3",
+                "text": "Cần rửa tay sạch trước khi chế biến thức ăn.",
+                "correct": true
+              }
+            ]
+          }
+        },
+        {
+          "id": "q3",
+          "prompt": "Cá khô, mực khô được bảo quản bằng cách nào?",
+          "difficulty": 1,
+          "explanation": "Làm khô giúp vi sinh vật khó phát triển.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Đóng hộp"
+              },
+              {
+                "id": "b",
+                "label": "Phơi hoặc sấy khô"
+              },
+              {
+                "id": "c",
+                "label": "Muối chua"
+              },
+              {
+                "id": "d",
+                "label": "Ngâm nước"
+              }
+            ],
+            "correctId": "b"
+          }
+        },
+        {
+          "id": "q4",
+          "prompt": "Ghép mỗi loại thực phẩm với cách bảo quản thường dùng.",
+          "difficulty": 2,
+          "explanation": "Mỗi cách bảo quản đều làm chậm sự phát triển của vi sinh vật.",
+          "answer": {
+            "kind": "match",
+            "pairs": [
+              {
+                "left": "Dưa cải, cà",
+                "right": "Muối chua"
+              },
+              {
+                "left": "Thịt, cá tươi",
+                "right": "Làm lạnh, cấp đông"
+              },
+              {
+                "left": "Cá, thịt trong hộp kín",
+                "right": "Đóng hộp"
+              },
+              {
+                "left": "Mực, tôm khô",
+                "right": "Phơi, sấy khô"
+              }
+            ]
+          }
+        },
+        {
+          "id": "q5",
+          "prompt": "Vì sao phơi khô giúp bảo quản thực phẩm được lâu hơn?",
+          "difficulty": 2,
+          "explanation": "Vi sinh vật cần nước để phát triển.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Vì làm giảm lượng nước, vi sinh vật khó phát triển"
+              },
+              {
+                "id": "b",
+                "label": "Vì làm thực phẩm nặng hơn"
+              },
+              {
+                "id": "c",
+                "label": "Vì làm tăng lượng nước"
+              },
+              {
+                "id": "d",
+                "label": "Vì làm thực phẩm có màu đẹp"
+              }
+            ],
+            "correctId": "a"
+          }
+        },
+        {
+          "id": "q6",
+          "prompt": "Khi mua thực phẩm đóng gói, em cần chú ý những gì?",
+          "difficulty": 2,
+          "explanation": "Giá rẻ không đảm bảo an toàn.",
+          "answer": {
+            "kind": "mcq-multi",
+            "options": [
+              {
+                "id": "a",
+                "label": "Hạn sử dụng"
+              },
+              {
+                "id": "b",
+                "label": "Nguồn gốc, nơi sản xuất"
+              },
+              {
+                "id": "c",
+                "label": "Bao bì còn nguyên vẹn"
+              },
+              {
+                "id": "d",
+                "label": "Chỉ cần chọn loại rẻ nhất"
+              }
+            ],
+            "correctIds": [
+              "a",
+              "b",
+              "c"
+            ]
+          }
+        },
+        {
+          "id": "q7",
+          "prompt": "Nồi canh nấu từ sáng để ở nhiệt độ phòng đến tối mùa hè, có mùi chua lạ. Nên làm gì?",
+          "difficulty": 3,
+          "explanation": "Mùi chua lạ là dấu hiệu canh đã hỏng; đun lại chưa chắc đã an toàn.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Đun sôi lại rồi ăn"
+              },
+              {
+                "id": "b",
+                "label": "Thêm muối cho hết chua"
+              },
+              {
+                "id": "c",
+                "label": "Đổ bỏ, không ăn để tránh ngộ độc"
+              },
+              {
+                "id": "d",
+                "label": "Cho vào tủ lạnh rồi ăn vào hôm sau"
+              }
+            ],
+            "correctId": "c"
+          }
+        },
+        {
+          "id": "q8",
+          "prompt": "Vì sao không nên để thực phẩm sống và thực phẩm chín chung một hộp?",
+          "difficulty": 3,
+          "explanation": "Đồ chín thường ăn ngay, không nấu lại nên dễ gây ngộ độc nếu nhiễm khuẩn.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Vì vi khuẩn từ đồ sống có thể lây sang đồ chín"
+              },
+              {
+                "id": "b",
+                "label": "Vì đồ chín sẽ thành đồ sống"
+              },
+              {
+                "id": "c",
+                "label": "Vì hộp sẽ bị vỡ"
+              },
+              {
+                "id": "d",
+                "label": "Vì đồ sống sẽ chín nhanh hơn"
+              }
+            ],
+            "correctId": "a"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "lessonId": "g6-b15",
+  "nodeId": "g6-b15-theory",
+  "title": "Một số lương thực, thực phẩm",
+  "subtitle": "Lương thực, thực phẩm, các nhóm chất dinh dưỡng và bảo quản an toàn",
+  "estimatedMinutes": 2,
+  "cards": [
+    {
+      "id": "c1",
+      "badge": "Khái niệm",
+      "badgeColor": "purple",
+      "title": "Lương thực và thực phẩm",
+      "content": "Hằng ngày, cơ thể cần ăn uống để có năng lượng và chất dinh dưỡng:",
+      "bulletPoints": [
+        "Lương thực: thức ăn chứa nhiều tinh bột, là nguồn chính cung cấp năng lượng, ví dụ gạo, ngô, khoai, sắn, lúa mì.",
+        "Thực phẩm: sản phẩm con người ăn, uống ở dạng tươi sống hoặc đã qua sơ chế, chế biến, bảo quản, ví dụ thịt, cá, trứng, sữa, rau, quả."
+      ],
+      "callout": "💡 Bát cơm, bắp ngô, củ khoai đều là lương thực — \"nhà máy năng lượng\" của bữa ăn."
+    },
+    {
+      "id": "c2",
+      "badge": "Chất dinh dưỡng",
+      "badgeColor": "emerald",
+      "title": "Các nhóm chất dinh dưỡng",
+      "content": "Lương thực, thực phẩm cung cấp các nhóm chất dinh dưỡng chính:",
+      "bulletPoints": [
+        "Carbohydrate (chất bột, đường) — có nhiều trong gạo, ngô, khoai, bánh mì: cung cấp năng lượng chính.",
+        "Protein (chất đạm) — có nhiều trong thịt, cá, trứng, sữa, đậu: xây dựng và phát triển cơ thể.",
+        "Lipid (chất béo) — có nhiều trong dầu ăn, mỡ, bơ, lạc, vừng: dự trữ năng lượng, giúp hấp thụ vitamin A, D, E, K.",
+        "Vitamin và chất khoáng — có nhiều trong rau xanh, quả chín: tăng sức đề kháng, giúp cơ thể hoạt động bình thường."
+      ],
+      "callout": "📌 Ăn đa dạng, cân đối các nhóm chất; không ăn quá nhiều đồ ngọt, đồ chiên rán."
+    },
+    {
+      "id": "c3",
+      "badge": "An toàn thực phẩm",
+      "badgeColor": "amber",
+      "title": "Bảo quản và chọn thực phẩm an toàn",
+      "content": "Lương thực, thực phẩm dễ bị hỏng (ôi, thiu, mốc) do vi sinh vật phát triển, nhất là khi nóng, ẩm.",
+      "bulletPoints": [
+        "Cách bảo quản: làm lạnh, cấp đông, phơi hoặc sấy khô, muối chua, đóng hộp…",
+        "Chọn thực phẩm tươi, rõ nguồn gốc, còn hạn sử dụng, bao bì nguyên vẹn.",
+        "Không ăn thực phẩm ôi thiu, mốc; rửa tay sạch trước khi chế biến và trước khi ăn."
+      ],
+      "callout": "⚠️ Thực phẩm hỏng có thể gây ngộ độc — \"không chắc chắn thì đừng ăn\"."
+    }
+  ],
+  "quickCheck": {
+    "prompt": "Nhóm nào dưới đây gồm toàn lương thực?",
+    "options": [
+      {
+        "id": "opt-1",
+        "text": "Gạo, ngô, khoai, sắn",
+        "correct": true
+      },
+      {
+        "id": "opt-2",
+        "text": "Thịt, cá, trứng, sữa",
+        "correct": false
+      },
+      {
+        "id": "opt-3",
+        "text": "Rau muống, cà chua, cam",
+        "correct": false
+      },
+      {
+        "id": "opt-4",
+        "text": "Dầu ăn, mỡ, bơ",
+        "correct": false
+      }
+    ],
+    "explanation": "Chính xác! Gạo, ngô, khoai, sắn chứa nhiều tinh bột nên là lương thực, nguồn năng lượng chính cho cơ thể."
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "lessonId": "g6-b12",
+  "nodeId": "g6-b12-theory",
+  "title": "Một số vật liệu thông dụng",
+  "subtitle": "Vật liệu là gì, tính chất – ứng dụng và cách dùng vật liệu bền vững",
+  "estimatedMinutes": 2,
+  "cards": [
+    {
+      "id": "c1",
+      "badge": "Khái niệm",
+      "badgeColor": "purple",
+      "title": "Vật liệu là gì?",
+      "content": "Vật liệu là một chất hoặc hỗn hợp nhiều chất được con người dùng làm đầu vào để sản xuất, chế tạo ra các sản phẩm phục vụ cuộc sống.",
+      "bulletPoints": [
+        "Vật liệu thông dụng: kim loại, nhựa, cao su, thủy tinh, gốm sứ, gỗ…",
+        "Một đồ vật có thể làm từ nhiều vật liệu: xe đạp có khung kim loại, lốp cao su, yên bọc nhựa.",
+        "Một vật liệu có thể làm ra nhiều đồ vật: nhựa dùng làm chai, ống nước, vỏ dây điện."
+      ],
+      "callout": "💡 Nhìn quanh lớp học: bàn ghế, cửa kính, quạt trần… mỗi thứ được làm từ vật liệu nào?"
+    },
+    {
+      "id": "c2",
+      "badge": "Tính chất & ứng dụng",
+      "badgeColor": "emerald",
+      "title": "Tính chất quyết định công dụng",
+      "content": "Mỗi vật liệu có tính chất riêng, nên được dùng vào việc phù hợp:",
+      "bulletPoints": [
+        "Kim loại: dẫn điện, dẫn nhiệt tốt, có ánh kim, bền; sắt dễ bị gỉ trong không khí ẩm. Dùng làm dây điện, xoong nồi, khung nhà, khung xe.",
+        "Nhựa: nhẹ, cách điện, cách nhiệt, dễ tạo hình; nhiều loại kém chịu nhiệt và rất khó phân hủy. Dùng làm vỏ dây điện, ống nước, đồ gia dụng.",
+        "Cao su: đàn hồi tốt, không thấm nước, cách điện. Dùng làm lốp xe, ủng, găng tay.",
+        "Thủy tinh: trong suốt, không gỉ, nhưng dễ vỡ. Dùng làm cửa kính, chai lọ, dụng cụ thí nghiệm.",
+        "Gốm sứ: cứng, chịu nhiệt, cách điện, nhưng giòn. Dùng làm gạch, ngói, bát đĩa.",
+        "Gỗ: dễ gia công, cách nhiệt, nhưng dễ cháy, dễ bị mối mọt, ẩm mục. Dùng làm bàn ghế, nhà cửa."
+      ],
+      "callout": "📌 Chọn vật liệu = xem đồ vật cần tính chất gì (dẫn điện? cách nhiệt? trong suốt? đàn hồi?)."
+    },
+    {
+      "id": "c3",
+      "badge": "Dùng bền vững",
+      "badgeColor": "amber",
+      "title": "Dùng vật liệu an toàn, tiết kiệm",
+      "content": "Sử dụng vật liệu đúng cách giúp đồ dùng bền hơn và bảo vệ môi trường:",
+      "bulletPoints": [
+        "Dùng đúng mục đích: chỉ đựng đồ nóng trong hộp nhựa ghi rõ chịu được nhiệt.",
+        "Bảo vệ đồ sắt khỏi gỉ: sơn phủ, bôi dầu mỡ, để nơi khô ráo.",
+        "Giảm rác: hạn chế đồ nhựa dùng một lần, tái sử dụng, phân loại rác để tái chế."
+      ],
+      "callout": "🌱 Một chiếc túi vải dùng nhiều lần thay được rất nhiều túi nilon!"
+    }
+  ],
+  "quickCheck": {
+    "prompt": "Vì sao dây điện trong nhà thường có lõi bằng đồng và vỏ bọc bằng nhựa?",
+    "options": [
+      {
+        "id": "opt-1",
+        "text": "Đồng dẫn điện tốt; nhựa cách điện giúp an toàn khi chạm vào",
+        "correct": true
+      },
+      {
+        "id": "opt-2",
+        "text": "Đồng cách điện; nhựa dẫn điện tốt",
+        "correct": false
+      },
+      {
+        "id": "opt-3",
+        "text": "Cả đồng và nhựa đều cách điện",
+        "correct": false
+      },
+      {
+        "id": "opt-4",
+        "text": "Chỉ để dây điện có màu đẹp",
+        "correct": false
+      }
+    ],
+    "explanation": "Đúng rồi! Lõi đồng (kim loại) dẫn điện tốt để truyền điện, còn vỏ nhựa cách điện để người dùng không bị điện giật."
+  }
+}

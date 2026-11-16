@@ -1,0 +1,750 @@
+{
+  "lessonId": "g6-b14",
+  "units": [
+    {
+      "id": "phan-loai",
+      "title": "Nhiên liệu và phân loại",
+      "fromExercises": [
+        "g6-b14-mcq-001",
+        "g6-b14-sort-001",
+        "g6-b14-mcq-002"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Nhiên liệu nào dưới đây ở thể lỏng?",
+          "difficulty": 1,
+          "explanation": "Xăng là chất lỏng, dễ bay hơi, dễ cháy.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Than đá"
+              },
+              {
+                "id": "b",
+                "label": "Củi"
+              },
+              {
+                "id": "c",
+                "label": "Xăng"
+              },
+              {
+                "id": "d",
+                "label": "Khí thiên nhiên"
+              }
+            ],
+            "correctId": "c"
+          }
+        },
+        {
+          "id": "q2",
+          "prompt": "Biogas là nhiên liệu ở thể nào?",
+          "difficulty": 1,
+          "explanation": "Biogas là khí sinh ra khi chất thải hữu cơ bị phân hủy.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Rắn"
+              },
+              {
+                "id": "b",
+                "label": "Lỏng"
+              },
+              {
+                "id": "c",
+                "label": "Khí"
+              },
+              {
+                "id": "d",
+                "label": "Vừa rắn vừa lỏng"
+              }
+            ],
+            "correctId": "c"
+          }
+        },
+        {
+          "id": "q3",
+          "prompt": "Các nhận định sau về phân loại nhiên liệu là đúng hay sai?",
+          "difficulty": 1,
+          "explanation": "Nước không cháy được nên không phải nhiên liệu.",
+          "answer": {
+            "kind": "true-false",
+            "statements": [
+              {
+                "id": "s1",
+                "text": "Củi, than là nhiên liệu rắn.",
+                "correct": true
+              },
+              {
+                "id": "s2",
+                "text": "Cồn là nhiên liệu lỏng.",
+                "correct": true
+              },
+              {
+                "id": "s3",
+                "text": "Nước là nhiên liệu vì có ở khắp nơi.",
+                "correct": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "q4",
+          "prompt": "Ghép mỗi nhiên liệu với công dụng phổ biến của nó.",
+          "difficulty": 2,
+          "explanation": "Mỗi nhiên liệu được dùng vào việc phù hợp với tính chất của nó.",
+          "answer": {
+            "kind": "match",
+            "pairs": [
+              {
+                "left": "Xăng",
+                "right": "Chạy động cơ xe máy, ô tô"
+              },
+              {
+                "left": "Khí gas",
+                "right": "Đun nấu bằng bếp gas"
+              },
+              {
+                "left": "Cồn",
+                "right": "Đốt đèn cồn trong phòng thí nghiệm"
+              },
+              {
+                "left": "Than đá",
+                "right": "Đốt lò nhà máy nhiệt điện"
+              }
+            ]
+          }
+        },
+        {
+          "id": "q5",
+          "prompt": "Vì sao cồn được dùng cho đèn cồn trong phòng thí nghiệm?",
+          "difficulty": 2,
+          "explanation": "Cồn cháy sạch, ít muội nên không làm đen dụng cụ.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Vì cồn dễ cháy, tỏa nhiệt và ít khói"
+              },
+              {
+                "id": "b",
+                "label": "Vì cồn không cháy được"
+              },
+              {
+                "id": "c",
+                "label": "Vì cồn là nhiên liệu rắn"
+              },
+              {
+                "id": "d",
+                "label": "Vì cồn có màu đẹp"
+              }
+            ],
+            "correctId": "a"
+          }
+        },
+        {
+          "id": "q6",
+          "prompt": "Những chất nào dưới đây là nhiên liệu?",
+          "difficulty": 2,
+          "explanation": "Cát và nước không cháy được.",
+          "answer": {
+            "kind": "mcq-multi",
+            "options": [
+              {
+                "id": "a",
+                "label": "Than củi"
+              },
+              {
+                "id": "b",
+                "label": "Dầu hỏa"
+              },
+              {
+                "id": "c",
+                "label": "Cát"
+              },
+              {
+                "id": "d",
+                "label": "Khí thiên nhiên"
+              },
+              {
+                "id": "e",
+                "label": "Nước"
+              }
+            ],
+            "correctIds": [
+              "a",
+              "b",
+              "d"
+            ]
+          }
+        },
+        {
+          "id": "q7",
+          "prompt": "So với than, củi, nhiên liệu khí (khí thiên nhiên, biogas) có ưu điểm gì khi đun nấu?",
+          "difficulty": 3,
+          "explanation": "Nhiên liệu khí vẫn cần oxygen và có thể gây cháy nổ nếu rò rỉ.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Dễ cháy hoàn toàn, tỏa nhiều nhiệt, ít khói bụi, dễ điều chỉnh ngọn lửa"
+              },
+              {
+                "id": "b",
+                "label": "Cháy được mà không cần oxygen"
+              },
+              {
+                "id": "c",
+                "label": "Không bao giờ gây cháy nổ"
+              },
+              {
+                "id": "d",
+                "label": "Không cần bảo quản cẩn thận"
+              }
+            ],
+            "correctId": "a"
+          }
+        },
+        {
+          "id": "q8",
+          "prompt": "Hầm biogas ở nông thôn tạo ra nhiên liệu từ nguồn nào?",
+          "difficulty": 3,
+          "explanation": "Chất thải hữu cơ phân hủy trong hầm kín sinh ra khí biogas.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Nước giếng"
+              },
+              {
+                "id": "b",
+                "label": "Phân, chất thải chăn nuôi và rác hữu cơ bị phân hủy"
+              },
+              {
+                "id": "c",
+                "label": "Đá vôi"
+              },
+              {
+                "id": "d",
+                "label": "Cát sông"
+              }
+            ],
+            "correctId": "b"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dung-an-toan",
+      "title": "Dùng nhiên liệu an toàn, hiệu quả",
+      "fromExercises": [
+        "g6-b14-mcq-003",
+        "g6-b14-tf-001",
+        "g6-b14-mcq-004"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Khí rất độc sinh ra khi than cháy thiếu không khí là khí nào?",
+          "difficulty": 1,
+          "explanation": "Khí [[CO]] không màu, không mùi nhưng rất độc.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Oxygen"
+              },
+              {
+                "id": "b",
+                "label": "Nitrogen"
+              },
+              {
+                "id": "c",
+                "label": "Carbon monoxide ([[CO]])"
+              },
+              {
+                "id": "d",
+                "label": "Hơi nước"
+              }
+            ],
+            "correctId": "c"
+          }
+        },
+        {
+          "id": "q2",
+          "prompt": "Các nhận định sau về an toàn khi dùng nhiên liệu là đúng hay sai?",
+          "difficulty": 1,
+          "explanation": "Đốt than trong phòng kín có thể gây ngộ độc khí [[CO]].",
+          "answer": {
+            "kind": "true-false",
+            "statements": [
+              {
+                "id": "s1",
+                "text": "Sau khi nấu xong cần khóa van bình gas.",
+                "correct": true
+              },
+              {
+                "id": "s2",
+                "text": "Có thể đốt than tổ ong sưởi ấm trong phòng ngủ đóng kín cửa.",
+                "correct": false
+              },
+              {
+                "id": "s3",
+                "text": "Xăng, dầu cần để xa nguồn lửa.",
+                "correct": true
+              }
+            ]
+          }
+        },
+        {
+          "id": "q3",
+          "prompt": "Để than trong bếp cháy mạnh hơn, người ta thường làm gì?",
+          "difficulty": 1,
+          "explanation": "Quạt gió cung cấp thêm oxygen cho sự cháy.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Đậy kín cửa bếp"
+              },
+              {
+                "id": "b",
+                "label": "Quạt thêm gió vào bếp"
+              },
+              {
+                "id": "c",
+                "label": "Đổ nước vào bếp"
+              },
+              {
+                "id": "d",
+                "label": "Vùi than bằng tro"
+              }
+            ],
+            "correctId": "b"
+          }
+        },
+        {
+          "id": "q4",
+          "prompt": "Vì sao người ta chẻ nhỏ củi trước khi đun?",
+          "difficulty": 2,
+          "explanation": "Củi nhỏ tiếp xúc nhiều với oxygen hơn nên cháy nhanh, đều.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Để củi nặng hơn"
+              },
+              {
+                "id": "b",
+                "label": "Để tăng diện tích tiếp xúc giữa củi và không khí, giúp củi cháy tốt"
+              },
+              {
+                "id": "c",
+                "label": "Để củi không cháy"
+              },
+              {
+                "id": "d",
+                "label": "Để giảm lượng oxygen"
+              }
+            ],
+            "correctId": "b"
+          }
+        },
+        {
+          "id": "q5",
+          "prompt": "Ngọn lửa bếp gas có màu vàng, nhiều muội đen bám đáy nồi. Điều đó cho thấy gì?",
+          "difficulty": 2,
+          "explanation": "Lửa gas cháy tốt thường có màu xanh; lửa vàng, nhiều muội là dấu hiệu thiếu không khí.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Gas đang cháy rất tốt"
+              },
+              {
+                "id": "b",
+                "label": "Nhiên liệu cháy không hoàn toàn do thiếu không khí"
+              },
+              {
+                "id": "c",
+                "label": "Gas bị lẫn nước"
+              },
+              {
+                "id": "d",
+                "label": "Nồi bị gỉ"
+              }
+            ],
+            "correctId": "b"
+          }
+        },
+        {
+          "id": "q6",
+          "prompt": "Biện pháp nào giúp đun nấu tiết kiệm nhiên liệu?",
+          "difficulty": 2,
+          "explanation": "Dùng nhiệt đúng lúc, đúng chỗ giúp tiết kiệm nhiên liệu.",
+          "answer": {
+            "kind": "mcq-multi",
+            "options": [
+              {
+                "id": "a",
+                "label": "Điều chỉnh ngọn lửa vừa với đáy nồi"
+              },
+              {
+                "id": "b",
+                "label": "Đậy vung khi đun"
+              },
+              {
+                "id": "c",
+                "label": "Chuẩn bị sẵn thực phẩm trước khi bật bếp"
+              },
+              {
+                "id": "d",
+                "label": "Để bếp cháy to khi không nấu"
+              }
+            ],
+            "correctIds": [
+              "a",
+              "b",
+              "c"
+            ]
+          }
+        },
+        {
+          "id": "q7",
+          "prompt": "Nhà bạn Hà đặt bếp than tổ ong trong căn bếp nhỏ và đóng kín cửa vào mùa đông. Lời khuyên nào đúng nhất?",
+          "difficulty": 3,
+          "explanation": "Phòng kín thiếu oxygen, than cháy sinh khí [[CO]] gây ngộ độc.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Đóng kín cửa để giữ ấm"
+              },
+              {
+                "id": "b",
+                "label": "Để bếp ở nơi thông thoáng, mở cửa cho không khí lưu thông; tốt nhất nên đổi sang bếp ít khói hơn"
+              },
+              {
+                "id": "c",
+                "label": "Mang bếp vào phòng ngủ cho ấm"
+              },
+              {
+                "id": "d",
+                "label": "Cho thêm thật nhiều than để lửa to"
+              }
+            ],
+            "correctId": "b"
+          }
+        },
+        {
+          "id": "q8",
+          "prompt": "Vì sao không được để ô tô nổ máy lâu trong gara đóng kín?",
+          "difficulty": 3,
+          "explanation": "Khí thải động cơ chứa [[CO]]; trong không gian kín khí này tích tụ rất nguy hiểm.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Vì xe sẽ hết xăng ngay"
+              },
+              {
+                "id": "b",
+                "label": "Vì khí thải có carbon monoxide độc tích tụ lại, gây ngộ độc"
+              },
+              {
+                "id": "c",
+                "label": "Vì gara sẽ lạnh đi"
+              },
+              {
+                "id": "d",
+                "label": "Vì xăng biến thành nước"
+              }
+            ],
+            "correctId": "b"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ben-vung",
+      "title": "Nhiên liệu và phát triển bền vững",
+      "fromExercises": [
+        "g6-b14-mcq-005",
+        "g6-b14-multi-001",
+        "g6-b14-multi-002"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Nguồn năng lượng nào là năng lượng tái tạo, có thể thay thế dần nhiên liệu hóa thạch?",
+          "difficulty": 1,
+          "explanation": "Ánh sáng Mặt Trời gần như không cạn kiệt.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Than đá"
+              },
+              {
+                "id": "b",
+                "label": "Dầu mỏ"
+              },
+              {
+                "id": "c",
+                "label": "Năng lượng Mặt Trời"
+              },
+              {
+                "id": "d",
+                "label": "Khí thiên nhiên"
+              }
+            ],
+            "correctId": "c"
+          }
+        },
+        {
+          "id": "q2",
+          "prompt": "Các nhận định sau về nhiên liệu hóa thạch là đúng hay sai?",
+          "difficulty": 1,
+          "explanation": "Dầu mỏ cần hàng triệu năm để hình thành.",
+          "answer": {
+            "kind": "true-false",
+            "statements": [
+              {
+                "id": "s1",
+                "text": "Nhiên liệu hóa thạch có trữ lượng có hạn.",
+                "correct": true
+              },
+              {
+                "id": "s2",
+                "text": "Đốt than đá thải ra khí carbon dioxide.",
+                "correct": true
+              },
+              {
+                "id": "s3",
+                "text": "Dầu mỏ được hình thành lại chỉ sau vài năm.",
+                "correct": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "q3",
+          "prompt": "Xăng E5 là xăng có pha thêm khoảng 5% chất nào?",
+          "difficulty": 1,
+          "explanation": "Cồn sinh học làm từ nông sản như sắn, mía, giúp giảm dùng xăng từ dầu mỏ.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Nước"
+              },
+              {
+                "id": "b",
+                "label": "Cồn sinh học (ethanol)"
+              },
+              {
+                "id": "c",
+                "label": "Muối ăn"
+              },
+              {
+                "id": "d",
+                "label": "Dầu ăn"
+              }
+            ],
+            "correctId": "b"
+          }
+        },
+        {
+          "id": "q4",
+          "prompt": "Những nguồn nào là năng lượng tái tạo?",
+          "difficulty": 2,
+          "explanation": "Than đá, dầu mỏ là nhiên liệu hóa thạch, không tái tạo.",
+          "answer": {
+            "kind": "mcq-multi",
+            "options": [
+              {
+                "id": "a",
+                "label": "Gió"
+              },
+              {
+                "id": "b",
+                "label": "Ánh sáng Mặt Trời"
+              },
+              {
+                "id": "c",
+                "label": "Sức nước"
+              },
+              {
+                "id": "d",
+                "label": "Than đá"
+              },
+              {
+                "id": "e",
+                "label": "Dầu mỏ"
+              }
+            ],
+            "correctIds": [
+              "a",
+              "b",
+              "c"
+            ]
+          }
+        },
+        {
+          "id": "q5",
+          "prompt": "Khí nào sinh ra khi đốt nhiên liệu là nguyên nhân chính làm tăng hiệu ứng nhà kính?",
+          "difficulty": 2,
+          "explanation": "Lượng [[CO2]] tăng làm Trái Đất giữ nhiệt nhiều hơn.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Oxygen"
+              },
+              {
+                "id": "b",
+                "label": "Nitrogen"
+              },
+              {
+                "id": "c",
+                "label": "Carbon dioxide"
+              },
+              {
+                "id": "d",
+                "label": "Hydrogen"
+              }
+            ],
+            "correctId": "c"
+          }
+        },
+        {
+          "id": "q6",
+          "prompt": "Xếp các nguồn sau vào nhóm phù hợp.",
+          "difficulty": 2,
+          "explanation": "Nhiên liệu hóa thạch có hạn; năng lượng tái tạo được bổ sung liên tục.",
+          "answer": {
+            "kind": "sort",
+            "buckets": [
+              {
+                "id": "ht",
+                "label": "Nhiên liệu hóa thạch"
+              },
+              {
+                "id": "tt",
+                "label": "Năng lượng tái tạo"
+              }
+            ],
+            "items": [
+              {
+                "id": "i1",
+                "label": "Than đá",
+                "bucketId": "ht"
+              },
+              {
+                "id": "i2",
+                "label": "Dầu mỏ",
+                "bucketId": "ht"
+              },
+              {
+                "id": "i3",
+                "label": "Khí thiên nhiên",
+                "bucketId": "ht"
+              },
+              {
+                "id": "i4",
+                "label": "Gió",
+                "bucketId": "tt"
+              },
+              {
+                "id": "i5",
+                "label": "Ánh sáng Mặt Trời",
+                "bucketId": "tt"
+              },
+              {
+                "id": "i6",
+                "label": "Sức nước",
+                "bucketId": "tt"
+              }
+            ]
+          }
+        },
+        {
+          "id": "q7",
+          "prompt": "Trường em muốn giảm lượng nhiên liệu hóa thạch tiêu thụ. Đề xuất nào hiệu quả và dễ làm nhất?",
+          "difficulty": 3,
+          "explanation": "Phần lớn điện vẫn được sản xuất từ nhiên liệu hóa thạch, nên tiết kiệm điện cũng là tiết kiệm nhiên liệu.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Bật điều hòa cả ngày"
+              },
+              {
+                "id": "b",
+                "label": "Đốt rác trong sân trường"
+              },
+              {
+                "id": "c",
+                "label": "Tắt điện khi ra khỏi lớp, khuyến khích đi xe đạp, lắp pin mặt trời nếu có điều kiện"
+              },
+              {
+                "id": "d",
+                "label": "Tăng thêm xe đưa đón riêng cho từng bạn"
+              }
+            ],
+            "correctId": "c"
+          }
+        },
+        {
+          "id": "q8",
+          "prompt": "Vì sao nên làm hầm biogas từ chất thải chăn nuôi?",
+          "difficulty": 3,
+          "explanation": "Mọi nhiên liệu đều cần oxygen để cháy.",
+          "answer": {
+            "kind": "mcq-multi",
+            "options": [
+              {
+                "id": "a",
+                "label": "Tận dụng chất thải, giảm ô nhiễm môi trường"
+              },
+              {
+                "id": "b",
+                "label": "Thay thế một phần củi, than khi đun nấu"
+              },
+              {
+                "id": "c",
+                "label": "Bã thải sau hầm có thể dùng làm phân bón"
+              },
+              {
+                "id": "d",
+                "label": "Vì biogas cháy được mà không cần oxygen"
+              }
+            ],
+            "correctIds": [
+              "a",
+              "b",
+              "c"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

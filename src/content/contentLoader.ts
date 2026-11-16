@@ -226,6 +226,14 @@ export async function loadExercisesForNode(
     if (nodeId.endsWith('boss')) return allExercises.slice(0, 6);
   }
 
+  if (/^g6-b1[2-7]$/.test(lessonId)) {
+    // 9 questions, 3 per node (nhận biết → thông hiểu → vận dụng); boss = the two harder ones of each node
+    if (nodeId.endsWith('n01')) return allExercises.slice(0, 3);
+    if (nodeId.endsWith('n02')) return allExercises.slice(3, 6);
+    if (nodeId.endsWith('n03')) return allExercises.slice(6, 9);
+    if (nodeId.endsWith('boss')) return [1, 2, 4, 5, 7, 8].map((i) => allExercises[i]).filter(Boolean);
+  }
+
   if (lessonId === 'phy-g6-b04' && nodeId.endsWith('boss')) {
     // Composite checkpoint for Unit 0 (Đo lường): 6 questions across length, mass, time, temperature
     try {

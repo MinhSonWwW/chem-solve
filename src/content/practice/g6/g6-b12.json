@@ -1,0 +1,766 @@
+{
+  "lessonId": "g6-b12",
+  "units": [
+    {
+      "id": "vat-lieu",
+      "title": "Vật liệu quanh em",
+      "fromExercises": [
+        "g6-b12-mcq-001",
+        "g6-b12-sort-001",
+        "g6-b12-multi-001"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Cửa sổ cần cho ánh sáng đi qua thường được lắp bằng vật liệu nào?",
+          "difficulty": 1,
+          "explanation": "Thủy tinh trong suốt nên ánh sáng đi qua được.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Gỗ"
+              },
+              {
+                "id": "b",
+                "label": "Thủy tinh"
+              },
+              {
+                "id": "c",
+                "label": "Sắt"
+              },
+              {
+                "id": "d",
+                "label": "Gạch"
+              }
+            ],
+            "correctId": "b"
+          }
+        },
+        {
+          "id": "q2",
+          "prompt": "Lõi dây điện trong gia đình thường làm bằng vật liệu nào?",
+          "difficulty": 1,
+          "explanation": "Đồng là kim loại dẫn điện tốt.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Đồng (kim loại)"
+              },
+              {
+                "id": "b",
+                "label": "Cao su"
+              },
+              {
+                "id": "c",
+                "label": "Thủy tinh"
+              },
+              {
+                "id": "d",
+                "label": "Gỗ"
+              }
+            ],
+            "correctId": "a"
+          }
+        },
+        {
+          "id": "q3",
+          "prompt": "Các nhận định sau về vật liệu là đúng hay sai?",
+          "difficulty": 1,
+          "explanation": "Một đồ vật có thể làm từ nhiều vật liệu, ví dụ xe đạp.",
+          "answer": {
+            "kind": "true-false",
+            "statements": [
+              {
+                "id": "s1",
+                "text": "Nhựa, kim loại, gỗ, cao su đều là vật liệu.",
+                "correct": true
+              },
+              {
+                "id": "s2",
+                "text": "Mỗi đồ vật chỉ có thể làm từ đúng một vật liệu.",
+                "correct": false
+              },
+              {
+                "id": "s3",
+                "text": "Cùng một vật liệu có thể làm ra nhiều đồ vật khác nhau.",
+                "correct": true
+              }
+            ]
+          }
+        },
+        {
+          "id": "q4",
+          "prompt": "Xếp các đồ vật vào nhóm vật liệu chính làm nên chúng.",
+          "difficulty": 2,
+          "explanation": "Đinh, kéo cần cứng, bền; vỏ dây điện cần cách điện; dây chun, lốp xe cần đàn hồi.",
+          "answer": {
+            "kind": "sort",
+            "buckets": [
+              {
+                "id": "kl",
+                "label": "Kim loại"
+              },
+              {
+                "id": "nh",
+                "label": "Nhựa"
+              },
+              {
+                "id": "cs",
+                "label": "Cao su"
+              }
+            ],
+            "items": [
+              {
+                "id": "i1",
+                "label": "Đinh đóng tường",
+                "bucketId": "kl"
+              },
+              {
+                "id": "i2",
+                "label": "Lưỡi kéo",
+                "bucketId": "kl"
+              },
+              {
+                "id": "i3",
+                "label": "Vỏ bọc dây điện",
+                "bucketId": "nh"
+              },
+              {
+                "id": "i4",
+                "label": "Chai nước khoáng",
+                "bucketId": "nh"
+              },
+              {
+                "id": "i5",
+                "label": "Dây chun buộc tóc",
+                "bucketId": "cs"
+              },
+              {
+                "id": "i6",
+                "label": "Lốp xe máy",
+                "bucketId": "cs"
+              }
+            ]
+          }
+        },
+        {
+          "id": "q5",
+          "prompt": "Vì sao gạch xây và ngói lợp nhà thường làm từ gốm (đất sét nung)?",
+          "difficulty": 2,
+          "explanation": "Gốm cứng, bền với mưa nắng, chịu nhiệt nên hợp làm gạch, ngói.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Vì gốm đàn hồi rất tốt"
+              },
+              {
+                "id": "b",
+                "label": "Vì gốm dẫn điện tốt"
+              },
+              {
+                "id": "c",
+                "label": "Vì gốm cứng, bền, chịu nhiệt và không bị gỉ"
+              },
+              {
+                "id": "d",
+                "label": "Vì gốm trong suốt"
+              }
+            ],
+            "correctId": "c"
+          }
+        },
+        {
+          "id": "q6",
+          "prompt": "Những đồ vật nào thường được làm từ nhiều hơn một loại vật liệu?",
+          "difficulty": 2,
+          "explanation": "Xe đạp và bàn là ghép từ nhiều vật liệu; đinh sắt và gạch chỉ có một vật liệu chính.",
+          "answer": {
+            "kind": "mcq-multi",
+            "options": [
+              {
+                "id": "a",
+                "label": "Xe đạp"
+              },
+              {
+                "id": "b",
+                "label": "Bàn là điện (vỏ nhựa, đế kim loại)"
+              },
+              {
+                "id": "c",
+                "label": "Chiếc đinh sắt"
+              },
+              {
+                "id": "d",
+                "label": "Viên gạch nung"
+              }
+            ],
+            "correctIds": [
+              "a",
+              "b"
+            ]
+          }
+        },
+        {
+          "id": "q7",
+          "prompt": "Một ngôi nhà có móng bê tông cốt thép, tường gạch, cửa sổ kính, cửa ra vào bằng gỗ và mái ngói. Vật liệu nào KHÔNG có trong mô tả này?",
+          "difficulty": 3,
+          "explanation": "Kính là thủy tinh, gạch và ngói là gốm, cốt thép là kim loại; không có cao su.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Thủy tinh"
+              },
+              {
+                "id": "b",
+                "label": "Gốm"
+              },
+              {
+                "id": "c",
+                "label": "Kim loại"
+              },
+              {
+                "id": "d",
+                "label": "Cao su"
+              }
+            ],
+            "correctId": "d"
+          }
+        },
+        {
+          "id": "q8",
+          "prompt": "Đồ chơi cho trẻ nhỏ thường làm bằng nhựa hoặc gỗ thay vì thủy tinh. Lí do chính là gì?",
+          "difficulty": 3,
+          "explanation": "An toàn là ưu tiên: thủy tinh dễ vỡ thành mảnh sắc.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Thủy tinh dễ vỡ, mảnh vỡ sắc có thể gây đứt tay"
+              },
+              {
+                "id": "b",
+                "label": "Thủy tinh dẫn điện tốt"
+              },
+              {
+                "id": "c",
+                "label": "Thủy tinh tan trong nước"
+              },
+              {
+                "id": "d",
+                "label": "Thủy tinh không thể tạo hình"
+              }
+            ],
+            "correctId": "a"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tinh-chat",
+      "title": "Tính chất và ứng dụng vật liệu",
+      "fromExercises": [
+        "g6-b12-match-001",
+        "g6-b12-tf-001",
+        "g6-b12-mcq-002"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Tính chất nào giúp cao su được dùng làm lốp xe?",
+          "difficulty": 1,
+          "explanation": "Cao su đàn hồi giúp lốp xe êm và bám đường.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Dẫn điện tốt"
+              },
+              {
+                "id": "b",
+                "label": "Đàn hồi tốt"
+              },
+              {
+                "id": "c",
+                "label": "Trong suốt"
+              },
+              {
+                "id": "d",
+                "label": "Dễ vỡ"
+              }
+            ],
+            "correctId": "b"
+          }
+        },
+        {
+          "id": "q2",
+          "prompt": "Vật liệu nào dưới đây dẫn điện tốt?",
+          "difficulty": 1,
+          "explanation": "Nhôm là kim loại, dẫn điện tốt.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Nhựa"
+              },
+              {
+                "id": "b",
+                "label": "Gỗ khô"
+              },
+              {
+                "id": "c",
+                "label": "Nhôm"
+              },
+              {
+                "id": "d",
+                "label": "Sứ"
+              }
+            ],
+            "correctId": "c"
+          }
+        },
+        {
+          "id": "q3",
+          "prompt": "Các nhận định sau về kim loại là đúng hay sai?",
+          "difficulty": 1,
+          "explanation": "Kim loại dẫn điện tốt, không cách điện.",
+          "answer": {
+            "kind": "true-false",
+            "statements": [
+              {
+                "id": "s1",
+                "text": "Kim loại dẫn nhiệt tốt.",
+                "correct": true
+              },
+              {
+                "id": "s2",
+                "text": "Kim loại có ánh kim.",
+                "correct": true
+              },
+              {
+                "id": "s3",
+                "text": "Sắt để lâu trong không khí ẩm dễ bị gỉ.",
+                "correct": true
+              },
+              {
+                "id": "s4",
+                "text": "Mọi kim loại đều cách điện.",
+                "correct": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "q4",
+          "prompt": "Ghép mỗi đồ vật với tính chất của vật liệu làm nên nó.",
+          "difficulty": 2,
+          "explanation": "Mỗi đồ vật dùng vật liệu có tính chất phù hợp với công dụng.",
+          "answer": {
+            "kind": "match",
+            "pairs": [
+              {
+                "left": "Lõi dây điện bằng đồng",
+                "right": "Dẫn điện tốt"
+              },
+              {
+                "left": "Ủng cao su đi mưa",
+                "right": "Không thấm nước"
+              },
+              {
+                "left": "Ống nghiệm thủy tinh",
+                "right": "Trong suốt, dễ quan sát"
+              },
+              {
+                "left": "Bát sứ",
+                "right": "Cứng, chịu nhiệt"
+              }
+            ]
+          }
+        },
+        {
+          "id": "q5",
+          "prompt": "Vì sao nhiều dụng cụ thí nghiệm như ống nghiệm, cốc đong được làm bằng thủy tinh?",
+          "difficulty": 2,
+          "explanation": "Thủy tinh trong suốt giúp quan sát hiện tượng và bền với nhiều hóa chất.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Vì thủy tinh không bao giờ vỡ"
+              },
+              {
+                "id": "b",
+                "label": "Vì thủy tinh trong suốt, dễ quan sát và ít bị hóa chất ăn mòn"
+              },
+              {
+                "id": "c",
+                "label": "Vì thủy tinh dẫn điện tốt"
+              },
+              {
+                "id": "d",
+                "label": "Vì thủy tinh đàn hồi"
+              }
+            ],
+            "correctId": "b"
+          }
+        },
+        {
+          "id": "q6",
+          "prompt": "Các nhận định sau về gỗ là đúng hay sai?",
+          "difficulty": 2,
+          "explanation": "Gỗ dễ cháy nên đồ gỗ cần để xa lửa.",
+          "answer": {
+            "kind": "true-false",
+            "statements": [
+              {
+                "id": "s1",
+                "text": "Gỗ dễ cưa, đục, gia công.",
+                "correct": true
+              },
+              {
+                "id": "s2",
+                "text": "Gỗ để nơi ẩm thấp dễ bị mối mọt, ẩm mục.",
+                "correct": true
+              },
+              {
+                "id": "s3",
+                "text": "Gỗ không cháy được.",
+                "correct": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "q7",
+          "prompt": "Thợ điện đeo găng tay cao su khi sửa điện vì sao?",
+          "difficulty": 3,
+          "explanation": "Cao su không cho dòng điện đi qua nên bảo vệ người thợ.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Vì cao su dẫn điện tốt"
+              },
+              {
+                "id": "b",
+                "label": "Vì cao su giữ ấm tay"
+              },
+              {
+                "id": "c",
+                "label": "Vì cao su rất cứng"
+              },
+              {
+                "id": "d",
+                "label": "Vì cao su cách điện, giúp tránh bị điện giật"
+              }
+            ],
+            "correctId": "d"
+          }
+        },
+        {
+          "id": "q8",
+          "prompt": "Cần chọn vật liệu làm ống dẫn nước trong nhà: nhẹ, không gỉ, dễ lắp đặt, giá hợp lí. Vật liệu nào phù hợp nhất?",
+          "difficulty": 3,
+          "explanation": "Sắt dễ gỉ, thủy tinh dễ vỡ, gỗ thấm nước và mục; nhựa đáp ứng tốt các yêu cầu.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Sắt"
+              },
+              {
+                "id": "b",
+                "label": "Nhựa"
+              },
+              {
+                "id": "c",
+                "label": "Thủy tinh"
+              },
+              {
+                "id": "d",
+                "label": "Gỗ"
+              }
+            ],
+            "correctId": "b"
+          }
+        }
+      ]
+    },
+    {
+      "id": "su-dung",
+      "title": "Dùng vật liệu an toàn, bền vững",
+      "fromExercises": [
+        "g6-b12-mcq-003",
+        "g6-b12-multi-002",
+        "g6-b12-mcq-004"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Việc làm nào giúp giảm rác thải nhựa?",
+          "difficulty": 1,
+          "explanation": "Bình nước dùng nhiều lần thay được rất nhiều chai nhựa.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Mỗi ngày mua vài chai nước nhựa dùng một lần"
+              },
+              {
+                "id": "b",
+                "label": "Mang bình nước cá nhân khi đi học"
+              },
+              {
+                "id": "c",
+                "label": "Dùng thật nhiều ống hút nhựa"
+              },
+              {
+                "id": "d",
+                "label": "Vứt chai nhựa ở bất cứ đâu"
+              }
+            ],
+            "correctId": "b"
+          }
+        },
+        {
+          "id": "q2",
+          "prompt": "Các nhận định sau về rác thải và tái chế là đúng hay sai?",
+          "difficulty": 1,
+          "explanation": "Nhựa cần rất nhiều năm mới phân hủy, gây hại sinh vật biển.",
+          "answer": {
+            "kind": "true-false",
+            "statements": [
+              {
+                "id": "s1",
+                "text": "Phân loại rác giúp tái chế vật liệu dễ hơn.",
+                "correct": true
+              },
+              {
+                "id": "s2",
+                "text": "Tái chế giúp tiết kiệm tài nguyên.",
+                "correct": true
+              },
+              {
+                "id": "s3",
+                "text": "Nhựa vứt xuống biển sẽ tự phân hủy hết sau vài ngày.",
+                "correct": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "q3",
+          "prompt": "Loại rác nào sau đây có thể đem đi tái chế?",
+          "difficulty": 1,
+          "explanation": "Lon nhôm làm bằng kim loại, tái chế được nhiều lần.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Khăn giấy ướt đã dùng"
+              },
+              {
+                "id": "b",
+                "label": "Tã giấy đã dùng"
+              },
+              {
+                "id": "c",
+                "label": "Lon nhôm"
+              },
+              {
+                "id": "d",
+                "label": "Băng dính đã bóc"
+              }
+            ],
+            "correctId": "c"
+          }
+        },
+        {
+          "id": "q4",
+          "prompt": "Để dùng đồ nhựa an toàn, nên làm gì?",
+          "difficulty": 2,
+          "explanation": "Nhựa không chịu nhiệt có thể biến dạng khi gặp đồ nóng.",
+          "answer": {
+            "kind": "mcq-multi",
+            "options": [
+              {
+                "id": "a",
+                "label": "Chọn hộp nhựa có ghi dùng được cho thực phẩm"
+              },
+              {
+                "id": "b",
+                "label": "Chỉ cho hộp nhựa vào lò vi sóng khi có kí hiệu cho phép"
+              },
+              {
+                "id": "c",
+                "label": "Đựng dầu ăn đang sôi trong chai nhựa mỏng"
+              },
+              {
+                "id": "d",
+                "label": "Dùng chai nhựa mỏng để đựng nước sôi nhiều lần"
+              }
+            ],
+            "correctIds": [
+              "a",
+              "b"
+            ]
+          }
+        },
+        {
+          "id": "q5",
+          "prompt": "Vì sao khung cửa sắt thường được sơn?",
+          "difficulty": 2,
+          "explanation": "Lớp sơn ngăn hơi ẩm tiếp xúc với sắt.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Để ngăn sắt tiếp xúc với không khí ẩm, hạn chế gỉ"
+              },
+              {
+                "id": "b",
+                "label": "Để sắt dẫn điện tốt hơn"
+              },
+              {
+                "id": "c",
+                "label": "Để cửa nhẹ hơn"
+              },
+              {
+                "id": "d",
+                "label": "Để cửa trong suốt"
+              }
+            ],
+            "correctId": "a"
+          }
+        },
+        {
+          "id": "q6",
+          "prompt": "Xếp các loại rác sau vào nhóm phù hợp.",
+          "difficulty": 2,
+          "explanation": "Nhựa, kim loại, giấy tái chế được; rác từ thực vật, thức ăn ủ được thành phân.",
+          "answer": {
+            "kind": "sort",
+            "buckets": [
+              {
+                "id": "tc",
+                "label": "Có thể tái chế"
+              },
+              {
+                "id": "hc",
+                "label": "Rác hữu cơ (ủ làm phân)"
+              }
+            ],
+            "items": [
+              {
+                "id": "i1",
+                "label": "Chai nhựa",
+                "bucketId": "tc"
+              },
+              {
+                "id": "i2",
+                "label": "Lon nhôm",
+                "bucketId": "tc"
+              },
+              {
+                "id": "i3",
+                "label": "Giấy báo cũ",
+                "bucketId": "tc"
+              },
+              {
+                "id": "i4",
+                "label": "Vỏ rau",
+                "bucketId": "hc"
+              },
+              {
+                "id": "i5",
+                "label": "Bã chè",
+                "bucketId": "hc"
+              },
+              {
+                "id": "i6",
+                "label": "Thức ăn thừa",
+                "bucketId": "hc"
+              }
+            ]
+          }
+        },
+        {
+          "id": "q7",
+          "prompt": "Một bạn đề xuất thay cốc nhựa dùng một lần ở căng tin bằng cốc inox dùng nhiều lần. Nhận xét nào đúng nhất?",
+          "difficulty": 3,
+          "explanation": "Đồ dùng nhiều lần giảm rác thải; inox là thép không gỉ nên bền.",
+          "answer": {
+            "kind": "mcq-single",
+            "options": [
+              {
+                "id": "a",
+                "label": "Không có ích vì inox không dùng lại được"
+              },
+              {
+                "id": "b",
+                "label": "Giúp giảm rác nhựa, tiết kiệm vật liệu lâu dài; cần rửa sạch sau mỗi lần dùng"
+              },
+              {
+                "id": "c",
+                "label": "Làm tăng lượng rác thải"
+              },
+              {
+                "id": "d",
+                "label": "Không nên vì inox bị gỉ ngay khi gặp nước"
+              }
+            ],
+            "correctId": "b"
+          }
+        },
+        {
+          "id": "q8",
+          "prompt": "Bạn Minh muốn tận dụng vỏ chai nhựa cũ. Những cách nào hợp lí và an toàn?",
+          "difficulty": 3,
+          "explanation": "Không đựng hóa chất trong chai nước uống vì dễ uống nhầm.",
+          "answer": {
+            "kind": "mcq-multi",
+            "options": [
+              {
+                "id": "a",
+                "label": "Làm chậu trồng cây nhỏ"
+              },
+              {
+                "id": "b",
+                "label": "Làm hộp đựng bút"
+              },
+              {
+                "id": "c",
+                "label": "Đựng xăng, hóa chất rồi để lẫn với chai nước uống"
+              },
+              {
+                "id": "d",
+                "label": "Gom lại để bán phế liệu, đưa đi tái chế"
+              }
+            ],
+            "correctIds": [
+              "a",
+              "b",
+              "d"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

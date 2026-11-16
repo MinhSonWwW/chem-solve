@@ -1,0 +1,572 @@
+[
+  {
+    "id": "g6-b13-mcq-001",
+    "lessonId": "g6-b13",
+    "skillIds": [
+      "raw-materials-concept"
+    ],
+    "difficulty": 1,
+    "prompt": "Phát biểu nào nêu đúng khái niệm nguyên liệu?",
+    "answer": {
+      "kind": "mcq-single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Sản phẩm đã hoàn thiện, dùng được ngay"
+        },
+        {
+          "id": "b",
+          "label": "Chất cháy được và tỏa nhiều nhiệt"
+        },
+        {
+          "id": "c",
+          "label": "Vật liệu tự nhiên (vật liệu thô) chưa qua xử lí, cần chế biến để tạo thành sản phẩm"
+        },
+        {
+          "id": "d",
+          "label": "Thức ăn chứa nhiều tinh bột"
+        }
+      ],
+      "correctId": "c"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "text": "Nguyên liệu là \"đầu vào thô\" của quá trình sản xuất."
+      },
+      {
+        "level": 2,
+        "text": "Quặng sắt vừa đào lên, cây mía vừa thu hoạch là nguyên liệu."
+      }
+    ],
+    "steps": [
+      {
+        "kind": "identify",
+        "title": "Đề hỏi gì?",
+        "body": "Tìm khái niệm nguyên liệu."
+      },
+      {
+        "kind": "knowledge",
+        "title": "Phân biệt",
+        "body": "Nguyên liệu: vật liệu thô chưa xử lí. Nhiên liệu: chất cháy tỏa nhiệt. Lương thực: thức ăn giàu tinh bột."
+      },
+      {
+        "kind": "answer",
+        "title": "Kết luận",
+        "body": "Nguyên liệu là **vật liệu tự nhiên chưa qua xử lí**, cần chế biến để tạo thành sản phẩm."
+      }
+    ],
+    "finalSolution": "Nguyên liệu là vật liệu tự nhiên (vật liệu thô) chưa qua xử lí và cần được chế biến để tạo thành sản phẩm.",
+    "commonMistakes": [
+      {
+        "id": "nguyen-vs-nhien",
+        "message": "Nguyên liệu và nhiên liệu nghe gần giống nhau: nhiên liệu là chất để đốt lấy nhiệt."
+      }
+    ]
+  },
+  {
+    "id": "g6-b13-multi-001",
+    "lessonId": "g6-b13",
+    "skillIds": [
+      "raw-materials-concept"
+    ],
+    "difficulty": 2,
+    "prompt": "Trong các thứ sau, đâu là nguyên liệu (chưa qua chế biến)?",
+    "answer": {
+      "kind": "mcq-multi",
+      "options": [
+        {
+          "id": "a",
+          "label": "Quặng sắt vừa khai thác"
+        },
+        {
+          "id": "b",
+          "label": "Chiếc nồi inox"
+        },
+        {
+          "id": "c",
+          "label": "Đá vôi ở núi đá"
+        },
+        {
+          "id": "d",
+          "label": "Viên gạch nung"
+        },
+        {
+          "id": "e",
+          "label": "Cây mía vừa thu hoạch"
+        }
+      ],
+      "correctIds": [
+        "a",
+        "c",
+        "e"
+      ]
+    },
+    "hints": [
+      {
+        "level": 1,
+        "text": "Loại bỏ những thứ đã qua chế biến thành sản phẩm."
+      },
+      {
+        "level": 2,
+        "text": "Nồi inox và gạch nung đều đã được sản xuất từ nguyên liệu."
+      }
+    ],
+    "steps": [
+      {
+        "kind": "identify",
+        "title": "Phân loại",
+        "body": "Xét từng thứ: đã chế biến hay còn thô?"
+      },
+      {
+        "kind": "knowledge",
+        "title": "Dấu hiệu",
+        "body": "Nguyên liệu còn ở dạng tự nhiên; sản phẩm đã qua chế biến."
+      },
+      {
+        "kind": "answer",
+        "title": "Kết luận",
+        "body": "Nguyên liệu: quặng sắt, đá vôi, cây mía."
+      }
+    ],
+    "finalSolution": "Chọn quặng sắt, đá vôi, cây mía. Nồi inox và gạch nung là sản phẩm đã chế biến.",
+    "commonMistakes": []
+  },
+  {
+    "id": "g6-b13-mcq-002",
+    "lessonId": "g6-b13",
+    "skillIds": [
+      "raw-materials-concept"
+    ],
+    "difficulty": 3,
+    "prompt": "Đất sét (A) được nhào trộn, tạo hình, phơi khô rồi nung thành gạch (B); gạch được dùng xây tường. Nhận xét nào đúng?",
+    "answer": {
+      "kind": "mcq-single",
+      "options": [
+        {
+          "id": "a",
+          "label": "A là nhiên liệu, B là nguyên liệu"
+        },
+        {
+          "id": "b",
+          "label": "A là nguyên liệu, B là vật liệu xây dựng"
+        },
+        {
+          "id": "c",
+          "label": "A và B đều là lương thực"
+        },
+        {
+          "id": "d",
+          "label": "B là nguyên liệu thô chưa qua xử lí"
+        }
+      ],
+      "correctId": "b"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "text": "Thứ nào còn ở dạng tự nhiên, chưa xử lí?"
+      },
+      {
+        "level": 2,
+        "text": "Gạch đã qua chế biến và được dùng để xây nhà."
+      }
+    ],
+    "steps": [
+      {
+        "kind": "identify",
+        "title": "Phân tích quá trình",
+        "body": "Đất sét → chế biến → gạch → xây tường."
+      },
+      {
+        "kind": "knowledge",
+        "title": "Vai trò",
+        "body": "Đất sét chưa xử lí là nguyên liệu; gạch đã chế biến, dùng để xây là vật liệu."
+      },
+      {
+        "kind": "answer",
+        "title": "Kết luận",
+        "body": "A là nguyên liệu, B là vật liệu xây dựng."
+      }
+    ],
+    "finalSolution": "Đất sét là nguyên liệu; gạch là vật liệu xây dựng làm ra từ đất sét.",
+    "commonMistakes": []
+  },
+  {
+    "id": "g6-b13-mcq-003",
+    "lessonId": "g6-b13",
+    "skillIds": [
+      "limestone-and-ores"
+    ],
+    "difficulty": 1,
+    "prompt": "Thành phần chính của đá vôi là chất nào?",
+    "answer": {
+      "kind": "mcq-single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Sodium chloride ([[NaCl]])"
+        },
+        {
+          "id": "b",
+          "label": "Calcium carbonate ([[CaCO3]])"
+        },
+        {
+          "id": "c",
+          "label": "Carbon dioxide ([[CO2]])"
+        },
+        {
+          "id": "d",
+          "label": "Iron ([[Fe]])"
+        }
+      ],
+      "correctId": "b"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "text": "Tên chất có chữ \"calcium\"."
+      },
+      {
+        "level": 2,
+        "text": "Công thức gồm Ca, C và O."
+      }
+    ],
+    "steps": [
+      {
+        "kind": "identify",
+        "title": "Đề hỏi gì?",
+        "body": "Thành phần chính của đá vôi."
+      },
+      {
+        "kind": "knowledge",
+        "title": "Ghi nhớ",
+        "body": "Đá vôi có thành phần chính là calcium carbonate [[CaCO3]]."
+      },
+      {
+        "kind": "answer",
+        "title": "Kết luận",
+        "body": "Calcium carbonate ([[CaCO3]])."
+      }
+    ],
+    "finalSolution": "Thành phần chính của đá vôi là calcium carbonate, công thức [[CaCO3]].",
+    "commonMistakes": [
+      {
+        "id": "nacl",
+        "message": "[[NaCl]] là muối ăn, không phải thành phần của đá vôi."
+      }
+    ]
+  },
+  {
+    "id": "g6-b13-tf-001",
+    "lessonId": "g6-b13",
+    "skillIds": [
+      "limestone-and-ores"
+    ],
+    "difficulty": 2,
+    "prompt": "Các nhận định sau về tính chất của đá vôi là đúng hay sai?",
+    "answer": {
+      "kind": "true-false",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Đá vôi cứng và không tan trong nước.",
+          "correct": true
+        },
+        {
+          "id": "s2",
+          "text": "Khi nung ở nhiệt độ cao, đá vôi bị phân hủy tạo vôi sống và khí carbon dioxide.",
+          "correct": true
+        },
+        {
+          "id": "s3",
+          "text": "Nhỏ giấm lên đá vôi thấy sủi bọt khí.",
+          "correct": true
+        },
+        {
+          "id": "s4",
+          "text": "Ngâm đá vôi trong nước lã một lúc thì đá vôi tan hết.",
+          "correct": false
+        }
+      ]
+    },
+    "hints": [
+      {
+        "level": 1,
+        "text": "Núi đá vôi đứng vững qua mưa gió hàng nghìn năm."
+      },
+      {
+        "level": 2,
+        "text": "Giấm phản ứng với đá vôi tạo khí carbon dioxide."
+      }
+    ],
+    "steps": [
+      {
+        "kind": "identify",
+        "title": "Xét từng nhận định",
+        "body": "Có 4 nhận định về đá vôi."
+      },
+      {
+        "kind": "knowledge",
+        "title": "Tính chất",
+        "body": "Đá vôi cứng, không tan trong nước; bị nhiệt phân hủy tạo vôi sống và [[CO2]]; tác dụng với giấm sủi bọt khí."
+      },
+      {
+        "kind": "answer",
+        "title": "Kết quả",
+        "body": "Đúng – Đúng – Đúng – Sai."
+      }
+    ],
+    "finalSolution": "Ba nhận định đầu đúng. Nhận định cuối sai vì đá vôi không tan trong nước.",
+    "commonMistakes": []
+  },
+  {
+    "id": "g6-b13-mcq-004",
+    "lessonId": "g6-b13",
+    "skillIds": [
+      "limestone-and-ores"
+    ],
+    "difficulty": 3,
+    "prompt": "Một người muốn kiểm tra nhanh một hòn đá có thể là đá vôi hay không. Cách nào phù hợp?",
+    "answer": {
+      "kind": "mcq-single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Ngâm vào nước, nếu không tan thì chắc chắn là đá vôi"
+        },
+        {
+          "id": "b",
+          "label": "Đưa nam châm lại gần"
+        },
+        {
+          "id": "c",
+          "label": "Ngửi mùi hòn đá"
+        },
+        {
+          "id": "d",
+          "label": "Nhỏ vài giọt giấm lên đá, nếu sủi bọt khí thì có thể là đá vôi"
+        }
+      ],
+      "correctId": "d"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "text": "Nhiều loại đá khác cũng không tan trong nước, nên cách đó không phân biệt được."
+      },
+      {
+        "level": 2,
+        "text": "Tính chất riêng của đá vôi: tác dụng với giấm."
+      }
+    ],
+    "steps": [
+      {
+        "kind": "identify",
+        "title": "Mục tiêu",
+        "body": "Tìm dấu hiệu riêng của đá vôi."
+      },
+      {
+        "kind": "knowledge",
+        "title": "Tính chất",
+        "body": "Đá vôi tác dụng với giấm tạo khí carbon dioxide nên sủi bọt."
+      },
+      {
+        "kind": "answer",
+        "title": "Kết luận",
+        "body": "Nhỏ giấm lên đá, thấy sủi bọt khí thì có thể là đá vôi."
+      }
+    ],
+    "finalSolution": "Nhỏ giấm lên đá: đá vôi sủi bọt khí. \"Không tan trong nước\" là tính chất chung của nhiều loại đá nên không dùng để nhận ra đá vôi.",
+    "commonMistakes": [
+      {
+        "id": "not-unique",
+        "message": "Một tính chất mà nhiều chất cùng có thì không dùng để nhận biết riêng một chất."
+      }
+    ]
+  },
+  {
+    "id": "g6-b13-mcq-005",
+    "lessonId": "g6-b13",
+    "skillIds": [
+      "raw-materials-sustainable"
+    ],
+    "difficulty": 1,
+    "prompt": "Vì sao cần sử dụng tiết kiệm các nguyên liệu như quặng, đá vôi, dầu mỏ?",
+    "answer": {
+      "kind": "mcq-single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Vì chúng có hạn, cần rất lâu mới hình thành, khai thác quá mức sẽ cạn kiệt"
+        },
+        {
+          "id": "b",
+          "label": "Vì chúng có ở khắp nơi và không bao giờ hết"
+        },
+        {
+          "id": "c",
+          "label": "Vì chúng không có ích gì"
+        },
+        {
+          "id": "d",
+          "label": "Vì chúng tự sinh ra thêm mỗi năm"
+        }
+      ],
+      "correctId": "a"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "text": "Khoáng sản hình thành trong lòng đất qua thời gian rất dài."
+      },
+      {
+        "level": 2,
+        "text": "Dùng nhanh hơn tốc độ hình thành thì sẽ cạn."
+      }
+    ],
+    "steps": [
+      {
+        "kind": "identify",
+        "title": "Đề hỏi gì?",
+        "body": "Lí do cần tiết kiệm nguyên liệu khoáng sản."
+      },
+      {
+        "kind": "knowledge",
+        "title": "Ghi nhớ",
+        "body": "Khoáng sản cần hàng triệu năm để hình thành, trữ lượng có hạn."
+      },
+      {
+        "kind": "answer",
+        "title": "Kết luận",
+        "body": "Vì chúng có hạn và có thể cạn kiệt nếu khai thác quá mức."
+      }
+    ],
+    "finalSolution": "Quặng, đá vôi, dầu mỏ có trữ lượng giới hạn và hình thành rất chậm nên cần dùng tiết kiệm.",
+    "commonMistakes": []
+  },
+  {
+    "id": "g6-b13-multi-002",
+    "lessonId": "g6-b13",
+    "skillIds": [
+      "raw-materials-sustainable"
+    ],
+    "difficulty": 2,
+    "prompt": "Khai thác đá vôi, quặng bừa bãi có thể gây ra những hậu quả nào?",
+    "answer": {
+      "kind": "mcq-multi",
+      "options": [
+        {
+          "id": "a",
+          "label": "Ô nhiễm bụi và tiếng ồn"
+        },
+        {
+          "id": "b",
+          "label": "Sạt lở đất, phá hủy cảnh quan"
+        },
+        {
+          "id": "c",
+          "label": "Làm tăng thêm tài nguyên khoáng sản"
+        },
+        {
+          "id": "d",
+          "label": "Ô nhiễm nguồn nước"
+        }
+      ],
+      "correctIds": [
+        "a",
+        "b",
+        "d"
+      ]
+    },
+    "hints": [
+      {
+        "level": 1,
+        "text": "Nghĩ đến việc nổ mìn, nghiền đá, đào bới."
+      },
+      {
+        "level": 2,
+        "text": "Khai thác không làm khoáng sản nhiều lên."
+      }
+    ],
+    "steps": [
+      {
+        "kind": "identify",
+        "title": "Đề hỏi gì?",
+        "body": "Tác hại của khai thác bừa bãi."
+      },
+      {
+        "kind": "knowledge",
+        "title": "Hậu quả",
+        "body": "Bụi, ồn, sạt lở, mất cảnh quan, ô nhiễm nước và cạn kiệt tài nguyên."
+      },
+      {
+        "kind": "answer",
+        "title": "Kết luận",
+        "body": "Chọn: ô nhiễm bụi, ồn; sạt lở, phá cảnh quan; ô nhiễm nước."
+      }
+    ],
+    "finalSolution": "Hậu quả: ô nhiễm bụi, tiếng ồn, sạt lở, phá hủy cảnh quan, ô nhiễm nước. Khai thác không làm tăng tài nguyên.",
+    "commonMistakes": []
+  },
+  {
+    "id": "g6-b13-mcq-006",
+    "lessonId": "g6-b13",
+    "skillIds": [
+      "raw-materials-sustainable"
+    ],
+    "difficulty": 3,
+    "prompt": "Một địa phương có mỏ đá vôi. Phương án nào vừa phát triển kinh tế vừa bảo vệ môi trường?",
+    "answer": {
+      "kind": "mcq-single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Cho mọi người tự do khai thác"
+        },
+        {
+          "id": "b",
+          "label": "Khai thác theo quy hoạch, có giấy phép, giảm bụi và trồng cây phủ xanh khu đã khai thác"
+        },
+        {
+          "id": "c",
+          "label": "Nổ mìn gần khu dân cư bất kì lúc nào"
+        },
+        {
+          "id": "d",
+          "label": "Cấm hoàn toàn và không bao giờ dùng đá vôi nữa"
+        }
+      ],
+      "correctId": "b"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "text": "Cần cân bằng giữa lợi ích kinh tế và môi trường."
+      },
+      {
+        "level": 2,
+        "text": "Khai thác có kiểm soát và phục hồi môi trường sau khai thác."
+      }
+    ],
+    "steps": [
+      {
+        "kind": "identify",
+        "title": "Yêu cầu",
+        "body": "Vừa có lợi kinh tế, vừa bảo vệ môi trường."
+      },
+      {
+        "kind": "knowledge",
+        "title": "Khai thác bền vững",
+        "body": "Có quy hoạch, có giấy phép, giảm ô nhiễm, phục hồi đất sau khai thác."
+      },
+      {
+        "kind": "answer",
+        "title": "Kết luận",
+        "body": "Chọn khai thác theo quy hoạch, giảm bụi và trồng cây phủ xanh."
+      }
+    ],
+    "finalSolution": "Khai thác theo quy hoạch, có giấy phép, giảm bụi và phủ xanh khu đã khai thác giúp vừa dùng được nguyên liệu vừa bảo vệ môi trường.",
+    "commonMistakes": []
+  }
+]
