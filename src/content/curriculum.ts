@@ -701,6 +701,15 @@ export function getCurriculum(grade: Grade, subject?: SubjectId): GradeCurriculu
   return CURRICULUM[grade] ?? CURRICULUM[8];
 }
 
+/** Ready-lesson count and grade range of a subject, read from the curriculum so labels never go stale. */
+export function subjectCoverage(subject: SubjectId): { lessons: number; grades: string } {
+  const rec = subject === 'physics' ? PHYSICS_CURRICULUM : subject === 'bio' ? BIOLOGY_CURRICULUM : CURRICULUM;
+  const per = Object.values(rec).map((g) => ({ grade: g.grade, n: g.chapters.flatMap((c) => c.lessons).filter((l) => l.ready).length }));
+  const covered = per.filter((g) => g.n > 0).map((g) => g.grade);
+  const lessons = per.reduce((sum, g) => sum + g.n, 0);
+  return { lessons, grades: covered.length ? `${Math.min(...covered)}–${Math.max(...covered)}` : '' };
+}
+
 export function getAllLessons(grade?: Grade, subject?: SubjectId): Lesson[] {
   const currentSub = subject ?? getActiveSubject();
   const targetCurriculum =

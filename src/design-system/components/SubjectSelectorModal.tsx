@@ -2,6 +2,7 @@ import React from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { X, Check, Compass } from 'lucide-react';
 import { SUBJECTS, type SubjectId } from '@/content/subjects';
+import { subjectCoverage } from '@/content/curriculum';
 import { sound } from '@/lib/audio';
 import { HandDrawnIcon } from './HandDrawnIcon';
 import type { HandDrawnIconName } from './HandDrawnIcon';
@@ -135,7 +136,7 @@ export const SubjectSelectorModal: React.FC<SubjectSelectorModalProps> = ({
                               borderColor: `${sub.accentColor}50`,
                             }}
                           >
-                            {sub.badge}
+                            {subjectCoverage(sub.id).lessons} bài
                           </span>
                         </div>
 

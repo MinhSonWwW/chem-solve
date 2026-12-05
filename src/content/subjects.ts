@@ -8,12 +8,10 @@ export interface SubjectInfo {
   shortName: string;
   tagline: string;
   icon: string;
-  badge: string;
   accentColor: string;
   borderColor: string;
   mascotName: string;
   available: boolean;
-  statusText?: string;
   topics: string[];
 }
 
@@ -24,7 +22,6 @@ export const SUBJECTS: SubjectInfo[] = [
     shortName: 'Hóa',
     tagline: 'Phản ứng, nguyên tử, liên kết & tính toán hóa học THCS',
     icon: '🧪',
-    badge: 'Đang học',
     accentColor: '#1D64EC',
     borderColor: '#134DB8',
     mascotName: 'Atom',
@@ -37,12 +34,10 @@ export const SUBJECTS: SubjectInfo[] = [
     shortName: 'Lý',
     tagline: 'Cơ học, Nhiệt học, Điện từ học & Quang học THCS',
     icon: '⚡',
-    badge: '20 bài',
     accentColor: '#6D3FF2',
     borderColor: '#4E23CE',
     mascotName: 'Proton',
     available: true,
-    statusText: 'Đã hoàn thành trọn bộ 20 bài (Unit 0, 1, 2, 3) Vật lý Lớp 6 KNTT',
     topics: ['Lực & Chuyển động (Cơ học)', 'Nhiệt năng & Sự truyền nhiệt', 'Điện trở, Định luật Ohm & Mạch điện', 'Khúc xạ, Thấu kính & Ánh sáng'],
   },
   {
@@ -51,17 +46,16 @@ export const SUBJECTS: SubjectInfo[] = [
     shortName: 'Sinh',
     tagline: 'Tế bào, sinh lý, chuyển hóa năng lượng, cảm ứng & sinh sản THCS',
     icon: '🌿',
-    badge: '64 bài',
     accentColor: '#049F77',
     borderColor: '#037759',
     mascotName: 'Leafy',
     available: true,
-    statusText: 'Đã hoàn thành trọn bộ 64 bài: Lớp 6 (24 bài), Lớp 7 (22 bài) & Lớp 8 (18 bài) KNTT',
     topics: [
       'Tế bào & Đa dạng thế giới sống (Lớp 6 - 24 bài)',
       'Trao đổi chất, Cảm ứng, Sinh trưởng & Sinh sản (Lớp 7 - 22 bài)',
       'Cơ thể người: Vận động, Tuần hoàn, Hô hấp, Tiêu hóa, Thần kinh (Lớp 8 - Unit 1-3)',
       'Sinh thái học: Môi trường, Quần thể, Quần xã & Hệ sinh thái (Lớp 8 - Unit 4-5)',
+      'Di truyền, Nhiễm sắc thể, Công nghệ gen & Tiến hóa (Lớp 9)',
     ],
   },
 ];

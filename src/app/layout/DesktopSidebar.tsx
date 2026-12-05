@@ -22,6 +22,7 @@ import { useAuthStore } from '@/features/auth/useAuthStore';
 import { assetUrl } from '@/lib/utils';
 import { SubjectSelectorModal, ThemeToggle, SubjectIcon } from '@/design-system';
 import { useActiveSubject, useActiveGrade, SUBJECTS } from '@/content/subjects';
+import { subjectCoverage } from '@/content/curriculum';
 
 interface NavItem {
   to: string;
@@ -48,6 +49,7 @@ export const DesktopSidebar: React.FC = () => {
   const { subject: activeSubject, setSubject: setActiveSubjectState } = useActiveSubject();
   const { grade: activeGrade } = useActiveGrade();
   const currentSub = SUBJECTS.find((s) => s.id === activeSubject) || SUBJECTS[0];
+  const coverage = subjectCoverage(currentSub.id);
 
   return (
     <aside className="hidden lg:flex flex-col justify-between w-64 h-[100dvh] sticky top-0 border-r border-[var(--border)] bg-[var(--bg-surface)] px-4 py-6 select-none z-20">
@@ -81,11 +83,7 @@ export const DesktopSidebar: React.FC = () => {
               Sci<span className="text-[var(--subject-fg)]">-Solve</span>
             </span>
             <span className="text-[11px] font-bold text-[var(--text-tertiary)]  ">
-              {activeSubject === 'physics'
-                ? 'Vật lý Lớp 6-9 KNTT'
-                : activeSubject === 'bio'
-                ? 'Sinh học Lớp 6-8 KNTT'
-                : 'Hóa học THCS'}
+              {currentSub.name} Lớp {coverage.grades} KNTT
             </span>
           </div>
         </NavLink>
@@ -107,7 +105,7 @@ export const DesktopSidebar: React.FC = () => {
                 <span
                   className="text-[11px] font-black px-1 py-0.2 rounded border bg-[var(--subject-tint)] text-[var(--subject-fg)] border-[var(--subject-edge)]"
                 >
-                  {currentSub.badge}
+                  {coverage.lessons} bài
                 </span>
               </div>
               <div className="text-[11px] text-[var(--text-tertiary)] truncate">Nhấn để đổi môn</div>
