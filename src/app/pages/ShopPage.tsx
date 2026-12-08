@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { Check } from 'lucide-react';
 import { CurrencyIcon, Button } from '@/design-system';
-import { HandDrawnIcon, type HandDrawnIconName } from '@/design-system/components/HandDrawnIcon';
+import { ItemArt, type ItemArtName } from '@/design-system/components/ItemArt';
 import { useUserStore } from '@/features/gamification/useUserStore';
 import { GAMIFICATION } from '@/config/gamification';
 import { sound } from '@/lib/audio';
@@ -13,7 +13,9 @@ const CHEST_COST = 120;
 const MAX_SHIELDS = 2;
 
 interface ShopItemProps {
-  icon: HandDrawnIconName;
+  icon: ItemArtName;
+  /** Bumped after each purchase to replay the item's animation. */
+  play?: number;
   title: string;
   desc: string;
   price: number;
@@ -27,12 +29,12 @@ interface ShopItemProps {
 }
 
 /** One row of the price list: icon, name, and a price that is either a button or a savings meter. */
-const ShopItem: React.FC<ShopItemProps> = ({ icon, title, desc, price, gems, done, status, busy, onBuy }) => {
+const ShopItem: React.FC<ShopItemProps> = ({ icon, play, title, desc, price, gems, done, status, busy, onBuy }) => {
   const short = price - gems;
   return (
     <li className="flex items-center gap-3 py-4 first:pt-0 last:pb-0">
       <div className="w-11 h-11 shrink-0 rounded-2xl bg-[var(--bg-surface-2)] flex items-center justify-center">
-        <HandDrawnIcon name={icon} size={30} />
+        <ItemArt name={icon} size={34} play={play} active={Boolean(busy)} />
       </div>
       <div className="min-w-0 flex-1">
         <h3 className="text-sm font-extrabold text-[var(--text-primary)]">{title}</h3>
@@ -105,6 +107,8 @@ export const ShopPage: React.FC = () => {
   const [isOpeningChest, setIsOpeningChest] = useState(false);
   const [chestReward, setChestReward] = useState<string | null>(null);
   const [boostLeft, setBoostLeft] = useState(0);
+  const [played, setPlayed] = useState<Partial<Record<ItemArtName, number>>>({});
+  const replay = (art: ItemArtName) => setPlayed((p) => ({ ...p, [art]: (p[art] ?? 0) + 1 }));
 
   useEffect(() => {
     const tick = () => setBoostLeft(Math.max(0, Math.floor((xpBoostUntil - Date.now()) / 1000)));
@@ -118,8 +122,9 @@ export const ShopPage: React.FC = () => {
     setTimeout(() => setToast(null), 2500);
   };
 
-  const buy = (ok: boolean, message: string, big = false) => {
+  const buy = (art: ItemArtName, ok: boolean, message: string, big = false) => {
     if (!ok) return;
+    replay(art);
     if (big) sound.playLevelUp();
     else sound.playCorrect();
     notify(message);
@@ -146,6 +151,7 @@ export const ShopPage: React.FC = () => {
         setChestReward(copy.chest.xp);
       }
       setIsOpeningChest(false);
+      replay('chest');
     }, 1200);
   };
 
@@ -187,47 +193,52 @@ export const ShopPage: React.FC = () => {
 
       <Group title={copy.groups.hearts} note={copy.status.hearts(hearts, max, GAMIFICATION.hearts.recoveryMinutes)}>
         <ShopItem
-          icon="heart-flask"
+          icon="heart"
+          play={played.heart}
           title={copy.items.heartSingle.title}
           desc={copy.items.heartSingle.desc}
           price={prices.costPerHeart}
           gems={gems}
           done={heartsFull ? copy.status.fullHearts : undefined}
-          onBuy={() => buy(buyHeartWithGems(), copy.toast.heart)}
+          onBuy={() => buy('heart', buyHeartWithGems(), copy.toast.heart)}
         />
         <ShopItem
-          icon="heart-flask"
+          icon="heart"
+          play={played.heart}
           title={copy.items.heartFull.title}
           desc={copy.items.heartFull.desc(max, max * prices.costPerHeart - prices.costFullHearts)}
           price={prices.costFullHearts}
           gems={gems}
           done={heartsFull ? copy.status.fullHearts : undefined}
-          onBuy={() => buy(buyFullHeartsWithGems(), copy.toast.fullHearts, true)}
+          onBuy={() => buy('heart', buyFullHeartsWithGems(), copy.toast.fullHearts, true)}
         />
       </Group>
 
       <Group title={copy.groups.boosts}>
         <ShopItem
-          icon="ice-shield"
+          icon="shield"
+          play={played.shield}
           title={copy.items.streakFreeze.title}
           desc={copy.items.streakFreeze.desc}
           price={prices.costStreakFreeze}
           gems={gems}
           status={streakFreeze > 0 ? copy.status.shields(streakFreeze, MAX_SHIELDS) : undefined}
           done={streakFreeze >= MAX_SHIELDS ? copy.status.maxShield : undefined}
-          onBuy={() => buy(buyStreakFreeze(), copy.toast.shield)}
+          onBuy={() => buy('shield', buyStreakFreeze(), copy.toast.shield)}
         />
         <ShopItem
-          icon="xp-potion"
+          icon="potion"
+          play={played.potion}
           title={copy.items.xpBoost.title}
           desc={copy.items.xpBoost.desc}
           price={prices.costXpBoost}
           gems={gems}
           status={boostLeft > 0 ? copy.status.activeBoost(boostTime) : undefined}
-          onBuy={() => buy(buyXpBoost(), copy.toast.xp, true)}
+          onBuy={() => buy('potion', buyXpBoost(), copy.toast.xp, true)}
         />
         <ShopItem
-          icon="treasure-chest"
+          icon="chest"
+          play={played.chest}
           title={copy.items.chest.title}
           desc={copy.items.chest.desc}
           price={CHEST_COST}

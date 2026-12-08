@@ -10,6 +10,7 @@ import { render } from '@testing-library/react';
 import { describe, it, expect } from 'vitest';
 import { HandDrawnIcon, type HandDrawnIconName } from './HandDrawnIcon';
 import { DoodleOrnament, type DoodleOrnamentName } from './DoodleOrnament';
+import { ItemArt } from './ItemArt';
 
 /* ──────────────────────────────────────────────
    HandDrawnIcon
@@ -136,5 +137,26 @@ describe('DoodleOrnament', () => {
     const { container } = render(<DoodleOrnament name="wavy-underline" />);
     const svg = container.querySelector('svg');
     expect(svg?.getAttribute('viewBox')).toBe('0 0 80 10');
+  });
+});
+
+describe('ItemArt', () => {
+  it.each(['heart', 'shield', 'potion', 'chest'] as const)('renders "%s" still and while playing', (name) => {
+    for (const play of [0, 1]) {
+      const { container, unmount } = render(<ItemArt name={name} play={play} active={play > 0} />);
+      expect(container.querySelector('svg')?.getAttribute('aria-hidden')).toBe('true');
+      unmount();
+    }
+  });
+
+  it('gives each instance its own gradient ids', () => {
+    const { container } = render(
+      <>
+        <ItemArt name="heart" />
+        <ItemArt name="heart" />
+      </>
+    );
+    const ids = [...container.querySelectorAll('linearGradient')].map((g) => g.id);
+    expect(new Set(ids).size).toBe(ids.length);
   });
 });

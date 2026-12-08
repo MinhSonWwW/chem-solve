@@ -4,6 +4,7 @@
  * KHÔNG dùng icon Lucide hoặc emoji hệ thống tại các vị trí trọng tâm.
  */
 import React from 'react';
+import { ItemArt, type ItemArtName } from './ItemArt';
 
 export type HandDrawnIconName =
   | 'flask'
@@ -181,135 +182,6 @@ function DnaIcon({ size, className, fillColor = 'var(--bio, #0A8272)' }: HandDra
 }
 
 /* ─────────────────────────────────────────────────────────────────
-   HEART-FLASK — Bình tim năng lượng dạng thủy tinh
-   ───────────────────────────────────────────────────────────────── */
-function HeartFlaskIcon({ size, className, fillColor = 'var(--err, #D23636)' }: HandDrawnIconProps & { size: number }) {
-  return (
-    <IconSVG size={size} className={className}>
-      {/* Thân tim */}
-      <path
-        d="M24 40 C24 40 6 27 6 17 C6 11 11 6 17 8 C20 9 22 11 24 14 C26 11 28 9 31 8 C37 6 42 11 42 17 C42 27 24 40 24 40 Z"
-        fill={fillColor}
-        fillOpacity={0.92}
-        stroke={INK}
-        strokeWidth={STROKE_W}
-        strokeLinejoin="round"
-      />
-      {/* Bóng đổ đáy tim / Liquid shadow */}
-      <path
-        d="M10 25 Q14 22 18 25 Q22 28 26 25 Q30 22 34 25 Q38 28 40 27 C39 31 36 35 30 39 L24 40 C18 37 14 33 10 28 Z"
-        fill="rgba(0, 0, 0, 0.15)"
-      />
-      {/* Phản quang */}
-      <path d="M12 15 Q14 11 18 12" stroke="#ffffff" strokeWidth={2.2} strokeLinecap="round" strokeOpacity={0.8} />
-      {/* Bọt khí */}
-      <circle cx="20" cy="28" r="2" fill="#ffffff" fillOpacity={0.65} stroke={INK} strokeWidth={1} />
-      <circle cx="28" cy="24" r="1.3" fill="#ffffff" fillOpacity={0.55} stroke={INK} strokeWidth={0.8} />
-    </IconSVG>
-  );
-}
-
-/* ─────────────────────────────────────────────────────────────────
-   ICE-SHIELD — Khiên băng pha lê có bông tuyết vẽ tay
-   ───────────────────────────────────────────────────────────────── */
-function IceShieldIcon({ size, className, fillColor = 'var(--chem, #2A6FDB)' }: HandDrawnIconProps & { size: number }) {
-  return (
-    <IconSVG size={size} className={className}>
-      {/* Thân khiên */}
-      <path
-        d="M24 4 L42 12 L42 26 Q42 38 24 45 Q6 38 6 26 L6 12 Z"
-        fill={fillColor}
-        fillOpacity={0.85}
-        stroke={INK}
-        strokeWidth={STROKE_W}
-        strokeLinejoin="round"
-      />
-      {/* Lớp băng phủ */}
-      <path
-        d="M24 8 L38 14 L38 26 Q38 35 24 41 Q10 35 10 26 L10 14 Z"
-        fill="rgba(255, 255, 255, 0.3)"
-      />
-      {/* Bông tuyết trung tâm (trắng tuyết phản quang nổi bật) */}
-      <line x1="24" y1="16" x2="24" y2="34" stroke="#ffffff" strokeWidth={2.2} strokeLinecap="round" />
-      <line x1="15" y1="21" x2="33" y2="29" stroke="#ffffff" strokeWidth={2.2} strokeLinecap="round" />
-      <line x1="15" y1="29" x2="33" y2="21" stroke="#ffffff" strokeWidth={2.2} strokeLinecap="round" />
-      {/* Nhánh nhỏ bông tuyết */}
-      <line x1="24" y1="16" x2="21" y2="13" stroke="#ffffff" strokeWidth={1.5} strokeLinecap="round" />
-      <line x1="24" y1="16" x2="27" y2="13" stroke="#ffffff" strokeWidth={1.5} strokeLinecap="round" />
-      <line x1="24" y1="34" x2="21" y2="37" stroke="#ffffff" strokeWidth={1.5} strokeLinecap="round" />
-      <line x1="24" y1="34" x2="27" y2="37" stroke="#ffffff" strokeWidth={1.5} strokeLinecap="round" />
-    </IconSVG>
-  );
-}
-
-/* ─────────────────────────────────────────────────────────────────
-   XP-POTION — Bình thuốc phát sáng có nút bần gỗ
-   ───────────────────────────────────────────────────────────────── */
-function XpPotionIcon({ size, className, fillColor = 'var(--gold, #F2B705)' }: HandDrawnIconProps & { size: number }) {
-  return (
-    <IconSVG size={size} className={className}>
-      {/* Thân bình tròn */}
-      <circle cx="24" cy="30" r="15"
-        fill={fillColor} fillOpacity={0.95} stroke={INK} strokeWidth={STROKE_W} />
-      {/* Tia sáng phát ra */}
-      <line x1="24" y1="10" x2="24" y2="6" stroke={fillColor} strokeWidth={2.5} strokeLinecap="round" />
-      <line x1="35" y1="14" x2="38" y2="11" stroke={fillColor} strokeWidth={2.5} strokeLinecap="round" />
-      <line x1="13" y1="14" x2="10" y2="11" stroke={fillColor} strokeWidth={2.5} strokeLinecap="round" />
-      {/* Cổ bình */}
-      <rect x="19" y="14" width="10" height="6" rx="2"
-        fill="var(--gold-soft, rgba(242, 183, 5, 0.2))" stroke={INK} strokeWidth={STROKE_W} />
-      {/* Nút bần gỗ */}
-      <rect x="18" y="11" width="12" height="5" rx="2.5"
-        fill="var(--gold-shade, #B88A00)" stroke={INK} strokeWidth={STROKE_W} />
-      {/* Chữ XP trong bình */}
-      <text x="24" y="35" textAnchor="middle" fontSize="10" fontWeight="900"
-        fill="var(--on-ink, #1A1205)" fontFamily="system-ui, sans-serif">XP</text>
-      {/* Phản quang */}
-      <path d="M14 24 Q15 20 19 22" stroke="#ffffff" strokeWidth={2} strokeLinecap="round" strokeOpacity={0.75} />
-      {/* Bọt khí */}
-      <circle cx="30" cy="28" r="2" fill="#ffffff" fillOpacity={0.6} stroke={INK} strokeWidth={0.8} />
-    </IconSVG>
-  );
-}
-
-/* ─────────────────────────────────────────────────────────────────
-   TREASURE-CHEST — Rương kho báu mở nắp có tia sáng
-   ───────────────────────────────────────────────────────────────── */
-function TreasureChestIcon({ size, className, fillColor = 'var(--gold, #F2B705)' }: HandDrawnIconProps & { size: number }) {
-  return (
-    <IconSVG size={size} className={className}>
-      {/* Nắp rương mở */}
-      <path
-        d="M6 22 L6 12 Q6 8 10 8 L38 8 Q42 8 42 12 L42 22 Q36 16 24 16 Q12 16 6 22 Z"
-        fill="var(--gold-shade, #B88A00)"
-        stroke={INK}
-        strokeWidth={STROKE_W}
-        strokeLinejoin="round"
-      />
-      {/* Viền kim loại nắp */}
-      <rect x="6" y="17" width="36" height="5" rx="1"
-        fill={fillColor} stroke={INK} strokeWidth={1.5} />
-      {/* Thân rương */}
-      <rect x="6" y="22" width="36" height="20" rx="3"
-        fill="var(--gold-shade, #B88A00)" stroke={INK} strokeWidth={STROKE_W} />
-      {/* Viền kim loại thân */}
-      <rect x="6" y="28" width="36" height="4" rx="0"
-        fill={fillColor} stroke={INK} strokeWidth={1.2} />
-      {/* Khóa rương */}
-      <rect x="20" y="24" width="8" height="6" rx="2"
-        fill={fillColor} stroke={INK} strokeWidth={1.5} />
-      <circle cx="24" cy="27" r="1.5" fill={INK} />
-      {/* Tia sáng bên trên */}
-      <line x1="24" y1="6" x2="24" y2="2" stroke={fillColor} strokeWidth={2.5} strokeLinecap="round" />
-      <line x1="32" y1="9" x2="35" y2="6" stroke={fillColor} strokeWidth={2} strokeLinecap="round" />
-      <line x1="16" y1="9" x2="13" y2="6" stroke={fillColor} strokeWidth={2} strokeLinecap="round" />
-      <line x1="28" y1="5" x2="30" y2="2" stroke={fillColor} strokeWidth={1.5} strokeLinecap="round" />
-      <line x1="20" y1="5" x2="18" y2="2" stroke={fillColor} strokeWidth={1.5} strokeLinecap="round" />
-    </IconSVG>
-  );
-}
-
-/* ─────────────────────────────────────────────────────────────────
    MICROSCOPE — Kính hiển vi quang học cách điệu
    ───────────────────────────────────────────────────────────────── */
 function MicroscopeIcon({ size, className, fillColor = 'var(--chem, #2A6FDB)' }: HandDrawnIconProps & { size: number }) {
@@ -379,6 +251,12 @@ function FlameIcon({ size, className, fillColor = 'var(--warn, #E8710A)' }: Hand
 /* ─────────────────────────────────────────────────────────────────
    MAIN EXPORT — Dispatcher component
    ───────────────────────────────────────────────────────────────── */
+/** Shop items share the newer shaded art (see ItemArt). */
+const itemIcon = (art: ItemArtName): React.FC<HandDrawnIconProps & { size: number }> =>
+  function ItemIcon({ size, className }) {
+    return <ItemArt name={art} size={size} className={className} />;
+  };
+
 const iconMap: Record<
   HandDrawnIconName,
   React.FC<HandDrawnIconProps & { size: number }>
@@ -387,10 +265,10 @@ const iconMap: Record<
   'test-tube': TestTubeIcon,
   atom: AtomIcon,
   dna: DnaIcon,
-  'heart-flask': HeartFlaskIcon,
-  'ice-shield': IceShieldIcon,
-  'xp-potion': XpPotionIcon,
-  'treasure-chest': TreasureChestIcon,
+  'heart-flask': itemIcon('heart'),
+  'ice-shield': itemIcon('shield'),
+  'xp-potion': itemIcon('potion'),
+  'treasure-chest': itemIcon('chest'),
   microscope: MicroscopeIcon,
   flame: FlameIcon,
 };
