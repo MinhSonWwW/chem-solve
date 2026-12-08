@@ -11,6 +11,7 @@ import {
   Leaf,
 } from 'lucide-react';
 import { ChemistryLab } from './components/ChemistryLab';
+import { EquationBalancer } from './components/EquationBalancer';
 import { CircuitLab } from './components/CircuitLab';
 import { MicroscopeLab } from './components/MicroscopeLab';
 import { PhetSimLibrary } from './components/PhetSimLibrary';
@@ -242,6 +243,7 @@ export const LabPage: React.FC = () => {
             >
               <div className="space-y-4">
                 <ChemistryLab onAchieve={onChemAchieve} />
+                <EquationBalancer />
                 <PhetSimLibrary subject="chem" />
               </div>
             </motion.div>

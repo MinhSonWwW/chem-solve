@@ -4,3 +4,4 @@ export * from './molarMass';
 export * from './parseEquation';
 export * from './checkBalance';
 export * from './formula';
+export * from './autoBalance';

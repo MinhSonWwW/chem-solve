@@ -70,7 +70,7 @@ export const PhetSimLibrary: React.FC<{ subject: PhetSim['subject'] }> = ({ subj
       <div className="space-y-1">
         <h2 className="text-base font-black text-[var(--text-primary)]">Mô phỏng PhET</h2>
         <p className="text-xs text-[var(--text-secondary)]">
-          Mô phỏng tương tác bằng tiếng Việt, chọn theo bài trong SGK. Cần kết nối mạng.
+          Mô phỏng tương tác bằng tiếng Việt, chọn theo bài trong SGK. Mở web một lần khi có mạng là dùng được cả lúc mất mạng.
         </p>
       </div>
 

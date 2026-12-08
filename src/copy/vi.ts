@@ -97,6 +97,20 @@ export const copyVi = {
     },
     reactionFound: 'Phát hiện hiện tượng phản ứng!',
     noVisibleChange: 'Không thấy hiện tượng đặc trưng',
+    balancer: {
+      title: 'Tự cân bằng phương trình',
+      hint: 'Gõ công thức hai vế, không cần hệ số. Ví dụ: Al + O2 -> Al2O3',
+      button: 'Cân bằng',
+      how: 'Xem cách tìm hệ số',
+      unknowns: 'Đặt ẩn cho hệ số:',
+      solve: 'Mỗi nguyên tố có số nguyên tử hai vế bằng nhau. Giải hệ này bằng cách khử dần từng ẩn (Gauss-Jordan), rồi chọn bộ số nguyên nhỏ nhất.',
+      errors: {
+        syntax: 'Mình chưa đọc được phương trình. Viết hoa đúng kí hiệu (Fe, không phải fe) và có dấu -> ở giữa nhé.',
+        element: 'Có nguyên tố chỉ xuất hiện ở một vế. Em kiểm tra lại các chất nhé.',
+        none: 'Không có bộ hệ số nào cân bằng được. Em xem lại công thức các chất.',
+        many: 'Phương trình này có nhiều cách cân bằng, có thể đang gộp hai phản ứng. Em tách ra nhé.',
+      },
+    },
   },
 
   review: {
