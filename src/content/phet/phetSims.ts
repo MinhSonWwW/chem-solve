@@ -548,14 +548,14 @@ export function getPhetSimsForLesson(lessonId: string): PhetSim[] {
   );
 }
 
-/** Official Vietnamese build of the sim (exists only when PhET has a vi translation). */
+/** Official Vietnamese build of the sim, self-hosted by scripts/fetch-phet.mjs so it works offline. */
 export function phetEmbedUrl(id: string): string {
-  return `https://phet.colorado.edu/sims/html/${id}/latest/${id}_vi.html`;
+  return `${import.meta.env.BASE_URL}phet/${id}_vi.html`;
 }
 
-/** Small screenshot PhET publishes for every HTML5 sim. */
+/** Small screenshot PhET publishes for every HTML5 sim (self-hosted next to the sim). */
 export function phetThumbnailUrl(id: string): string {
-  return `https://phet.colorado.edu/sims/html/${id}/latest/${id}-128.png`;
+  return `${import.meta.env.BASE_URL}phet/${id}-128.png`;
 }
 
 export function phetPageUrl(id: string): string {

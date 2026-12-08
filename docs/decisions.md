@@ -43,3 +43,9 @@ File này ghi lại các quyết định kỹ thuật quan trọng của CHEM-SO
 - **Hồi tim**: chỉ khi đúng ≥ 75 % và mỗi mục một lần/ngày, chống "cày" một lượt dễ.
 - **Ngày**: 2026-11-14.
 
+
+## ADR 008: Tự host mô phỏng PhET để dùng khi mất mạng
+- **Quyết định**: `scripts/fetch-phet.mjs` (chạy trước `dev`/`build`) tải bản tiếng Việt của 36 mô phỏng PhET và ảnh thu nhỏ vào `public/phet/` (không đưa vào git, ~110 MB). Sau khi service worker sẵn sàng, `src/features/lab/phetOffline.ts` tải lần lượt từng tệp vào cache `phet-sims`; route CacheFirst trong `vite.config.ts` phục vụ lại khi offline.
+- **Lý do**: Service worker không cache được iframe khác nguồn (phet.colorado.edu). Không đưa PhET vào precache: chỉ một tệp lỗi là cả app không cài offline được; tải riêng thì tệp hỏng được thử lại lần sau.
+- **Chi phí**: Mỗi máy tải ~30 MB (nén khi truyền) lần đầu vào trang, lưu ~110 MB trong bộ nhớ trình duyệt. Giấy phép CC BY 4.0, ghi công hiển thị cạnh mỗi mô phỏng.
+- **Ngày**: 2026-12-08.

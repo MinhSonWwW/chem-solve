@@ -7,7 +7,16 @@ import { startClassroomSync } from './features/classroom/outbox';
 import './index.css';
 
 // autoUpdate: when a new deployment's service worker activates, reload once to show it.
-registerSW({ immediate: true });
+registerSW({
+  immediate: true,
+  // Then download every PhET sim in the background so they work offline too.
+  onRegisteredSW: () => {
+    navigator.serviceWorker.ready
+      .then(() => import('./features/lab/phetOffline'))
+      .then((m) => m.cachePhetSimsForOffline())
+      .catch(console.error);
+  },
+});
 // Send class reports queued while offline, now and whenever the device reconnects.
 startClassroomSync();
 

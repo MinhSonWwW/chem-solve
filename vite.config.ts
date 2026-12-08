@@ -35,7 +35,18 @@ export default defineConfig(() => {
             'assets/animations/*.mp4',
             'assets/{mascot,icons,roadmap,ui,vfx}/*.webp',
           ],
+          // PhET sims (~110 MB) stay out of the precache so one failed download cannot block the
+          // app's own offline install; src/features/lab/phetOffline.ts fills their cache instead.
+          globIgnores: ['phet/**'],
+          // Iframe navigations to a sim must reach the file, not the SPA fallback page.
+          navigateFallbackDenylist: [/\/phet\//],
           runtimeCaching: [
+            {
+              // Serialized into sw.js, so it cannot use variables from this file (e.g. `base`).
+              urlPattern: ({ url, sameOrigin }) => sameOrigin && url.pathname.includes('/phet/'),
+              handler: 'CacheFirst',
+              options: { cacheName: 'phet-sims' /* same name in phetOffline.ts */,cacheableResponse: { statuses: [200] } },
+            },
             {
               // Safety net for any other same-origin image (e.g. art added later and not yet
               // in globPatterns): cache it the first time it is shown so it works offline.

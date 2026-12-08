@@ -39,5 +39,8 @@ playwright-report/
 *.docx
 *.xlsx
 
+# PhET sims, downloaded at build time by scripts/fetch-phet.mjs
+public/phet/
+
 # Cloudflare local state (wrangler dev / local D1)
 .wrangler/

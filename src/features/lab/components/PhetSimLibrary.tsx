@@ -9,6 +9,7 @@ import {
   type PhetSim,
 } from '@/content/phet/phetSims';
 import { useActiveGrade } from '@/content/subjects';
+import { isPhetSimAvailable } from '../phetOffline';
 import { sound } from '@/lib/audio';
 
 const ALL_GRADES = [6, 7, 8, 9] as const;
@@ -21,19 +22,22 @@ const EMPTY_HINT: Record<PhetSim['subject'], string> = {
 
 export const PHET_ATTRIBUTION = 'Mô phỏng PhET · Đại học Colorado Boulder · giấy phép CC BY 4.0';
 
-function useOnline() {
-  const [online, setOnline] = useState(() => (typeof navigator === 'undefined' ? true : navigator.onLine));
+/** Can this sim be shown now? Online, or saved in the offline cache. Re-checked on network changes. */
+function useSimAvailable(id: string) {
+  const [available, setAvailable] = useState(true);
   useEffect(() => {
-    const on = () => setOnline(true);
-    const off = () => setOnline(false);
-    window.addEventListener('online', on);
-    window.addEventListener('offline', off);
+    let alive = true;
+    const check = () => isPhetSimAvailable(id).then((ok) => alive && setAvailable(ok));
+    check();
+    window.addEventListener('online', check);
+    window.addEventListener('offline', check);
     return () => {
-      window.removeEventListener('online', on);
-      window.removeEventListener('offline', off);
+      alive = false;
+      window.removeEventListener('online', check);
+      window.removeEventListener('offline', check);
     };
-  }, []);
-  return online;
+  }, [id]);
+  return available;
 }
 
 /** Cards of PhET simulations for one subject + full-screen player (opened via `?sim=<id>`). */
@@ -160,7 +164,7 @@ export const PhetPlayer: React.FC<{
 }> = ({ sim, siblings = [], contextLabel }) => {
   const navigate = useNavigate();
   const [searchParams, setSearchParams] = useSearchParams();
-  const online = useOnline();
+  const online = useSimAvailable(sim.id);
   const [loaded, setLoaded] = useState(false);
   const [showGuide, setShowGuide] = useState(true);
   const openedAt = useRef(window.history.length);
@@ -303,8 +307,8 @@ export const PhetPlayer: React.FC<{
             <WifiOff className="w-8 h-8 text-[var(--text-tertiary)]" />
             <p className="text-sm font-black text-[var(--text-primary)]">Bạn đang không có mạng</p>
             <p className="text-xs text-[var(--text-secondary)] max-w-xs">
-              Mô phỏng PhET được tải trực tiếp từ trang của PhET nên cần internet. Các bài học và thí
-              nghiệm khác trong app vẫn dùng được khi mất mạng.
+              Mô phỏng này chưa kịp tải về máy. Khi có mạng, app sẽ tự tải để lần sau dùng được cả
+              khi mất mạng. Các bài học và thí nghiệm khác vẫn dùng bình thường.
             </p>
           </div>
         )}

@@ -29,12 +29,10 @@ describe('PhET simulation catalogue', () => {
     expect(getPhetSimsForLesson('phy-g7-b09').map((s) => s.id)).toEqual(['bending-light']);
   });
 
-  it('lists chemistry sims ordered by grade and builds the Vietnamese embed URL', () => {
+  it('lists chemistry sims ordered by grade and builds the self-hosted Vietnamese embed URL', () => {
     const chem = getPhetSims('chem');
     expect(chem.length).toBeGreaterThanOrEqual(10);
     expect(chem.map((s) => s.grade)).toEqual([...chem.map((s) => s.grade)].sort((a, b) => a - b));
-    expect(phetEmbedUrl('build-an-atom')).toBe(
-      'https://phet.colorado.edu/sims/html/build-an-atom/latest/build-an-atom_vi.html'
-    );
+    expect(phetEmbedUrl('build-an-atom')).toBe('/phet/build-an-atom_vi.html');
   });
 });
