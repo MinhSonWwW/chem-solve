@@ -1,5 +1,6 @@
-import React, { useState } from 'react';
+import React, { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { NavLink, useLocation } from 'react-router-dom';
+import { motion } from 'motion/react';
 import {
   BookOpen,
   FlaskConical,
@@ -50,6 +51,16 @@ export const DesktopSidebar: React.FC = () => {
   const { grade: activeGrade } = useActiveGrade();
   const currentSub = SUBJECTS.find((s) => s.id === activeSubject) || SUBJECTS[0];
   const coverage = subjectCoverage(currentSub.id);
+  // The selection lens slides to the active item; items have equal height, so only its top is measured.
+  const navRef = useRef<HTMLElement>(null);
+  const [lens, setLens] = useState<{ y: number; h: number } | null>(null);
+  // The clicked item lights up at once; the route itself commits a moment later (lazy pages).
+  const [tapped, setTapped] = useState<string | null>(null);
+  useEffect(() => setTapped(null), [location.pathname]);
+  useLayoutEffect(() => {
+    const el = navRef.current?.querySelector<HTMLElement>('[data-active]');
+    setLens(el ? { y: el.offsetTop, h: el.offsetHeight } : null);
+  }, [location.pathname, tapped]);
 
   return (
     <aside className="hidden lg:flex flex-col justify-between w-64 h-[100dvh] sticky top-0 border-r border-[var(--border)] bg-[var(--bg-surface)] px-4 py-6 select-none z-20">
@@ -115,7 +126,17 @@ export const DesktopSidebar: React.FC = () => {
         </button>
 
         {/* 2. Navigation List */}
-        <nav className="space-y-1.5">
+        <nav ref={navRef} className="relative space-y-1.5">
+          {lens && (
+            <motion.span
+              aria-hidden
+              className="absolute inset-x-0 top-0 rounded-2xl bg-[var(--subject-tint)] shadow-[inset_0_0_0_2px_var(--subject-fill)]"
+              style={{ height: lens.h }}
+              initial={false}
+              animate={{ y: lens.y }}
+              transition={{ type: 'spring', stiffness: 170, damping: 26 }}
+            />
+          )}
           {NAV_ITEMS.map((item) => {
             const Icon =
               item.to === '/practice' && activeSubject === 'physics'
@@ -124,27 +145,33 @@ export const DesktopSidebar: React.FC = () => {
                 ? Dna
                 : item.icon;
             const to = item.matchPrefix === '/learn' ? `/learn/${activeGrade}` : item.to;
-            const isActive = item.matchPrefix
-              ? location.pathname.startsWith(item.matchPrefix)
-              : location.pathname === item.to;
+            const isActive = tapped
+              ? tapped === item.to
+              : item.matchPrefix
+                ? location.pathname.startsWith(item.matchPrefix)
+                : location.pathname === item.to;
 
             return (
               <NavLink
                 key={item.to}
                 to={to}
-                onClick={() => sound.playClick()}
-                className={`sidebar-nav-item flex items-center gap-3.5 px-4 py-3 rounded-2xl text-xs font-black transition-all duration-150 cursor-pointer border ${
+                data-active={isActive || undefined}
+                onClick={() => {
+                  sound.playClick();
+                  setTapped(item.to);
+                }}
+                className={`sidebar-nav-item relative flex items-center gap-3.5 px-4 py-3 rounded-2xl text-xs font-black transition-colors duration-150 cursor-pointer ${
                   isActive
-                    ? 'border-2 border-[var(--subject-fill)] bg-[var(--subject-tint)] text-[var(--subject-fg)]'
-                    : 'border-transparent text-[var(--text-secondary)] hover:text-[var(--text-primary)] hover:bg-[var(--bg-surface-2)]'
+                    ? 'text-[var(--subject-fg)]'
+                    : 'text-[var(--text-secondary)] hover:text-[var(--text-primary)] hover:bg-[var(--bg-surface-2)]'
                 }`}
               >
                 <Icon
-                  className={`w-5 h-5 transition-transform ${
+                  className={`relative w-5 h-5 transition-transform ${
                     isActive ? 'text-[var(--subject-fg)] scale-110' : 'text-[var(--text-tertiary)]'
                   }`}
                 />
-                <span>{item.label}</span>
+                <span className="relative">{item.label}</span>
               </NavLink>
             );
           })}

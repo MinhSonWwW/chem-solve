@@ -1,6 +1,7 @@
 import React, { Suspense, useEffect } from 'react';
+import { motion, AnimatePresence } from 'motion/react';
 import { Loader2 } from 'lucide-react';
-import { Outlet, useLocation } from 'react-router-dom';
+import { Outlet, useLocation, useOutlet } from 'react-router-dom';
 import { TopHeader } from './TopHeader';
 import { BottomNav } from './BottomNav';
 import { DesktopSidebar } from './DesktopSidebar';
@@ -16,8 +17,13 @@ export const PageLoadingFallback: React.FC = () => (
   </div>
 );
 
+const EASE = [0.22, 1, 0.36, 1] as const;
+
 export const AppLayout: React.FC = () => {
   const location = useLocation();
+  const outlet = useOutlet();
+  // Only a change of top-level tab (/learn, /practice, /shop...) plays the page transition.
+  const section = location.pathname.split('/')[1] || 'home';
   const { subject: activeSubject } = useActiveSubject();
   const isExerciseMode = location.pathname.startsWith('/play');
   const isLabMode = location.pathname.startsWith('/lab');
@@ -64,9 +70,18 @@ export const AppLayout: React.FC = () => {
             isLabMode ? 'max-w-5xl' : 'max-w-[640px]'
           }`}
         >
-          <Suspense fallback={<PageLoadingFallback />}>
-            <Outlet />
-          </Suspense>
+          {/* Tab switch: old page fades out fast, new one settles in (Apple Music-style).
+              Scroll resets while nothing is visible, so the new tab always opens at its top. */}
+          <AnimatePresence mode="wait" initial={false} onExitComplete={() => window.scrollTo(0, 0)}>
+            <motion.div
+              key={section}
+              initial={{ opacity: 0, y: 8, scale: 0.985 }}
+              animate={{ opacity: 1, y: 0, scale: 1, transition: { duration: 0.35, ease: EASE } }}
+              exit={{ opacity: 0, transition: { duration: 0.12, ease: EASE } }}
+            >
+              <Suspense fallback={<PageLoadingFallback />}>{outlet}</Suspense>
+            </motion.div>
+          </AnimatePresence>
         </main>
 
         {/* Right Column: Motivation Widgets (Quests, League, Streak) */}

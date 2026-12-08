@@ -131,12 +131,7 @@ html.light,
   border-bottom-color: var(--border) !important;
 }
 
-/* Chỉ nav cố định ở đáy (mobile). Không đụng tab/breadcrumb trong nội dung.
-   Nếu thanh nav của bạn dùng class khác, sửa selector này. */
-:is(html.light, [data-theme="light"]) nav:is(.fixed, [class*="bottom-0"]) {
-  background-color: rgb(255 255 255 / 0.98) !important;
-  border-top-color: var(--border) !important;
-}
+/* Thanh tab đáy (mobile) tự lấy màu kính từ --glass-* (tokens.css), không đè nền ở đây. */
 
 :is(html.light, [data-theme="light"]) .sidebar-nav-item {
   color: var(--text-2) !important;
@@ -145,14 +140,13 @@ html.light,
 :is(html.light, [data-theme="light"]) .sidebar-nav-item svg {
   color: var(--text-3) !important;
 }
-:is(html.light, [data-theme="light"]) .sidebar-nav-item:hover {
+:is(html.light, [data-theme="light"]) .sidebar-nav-item:not([data-active]):hover {
   background-color: var(--bg-surface-2) !important;
   color: var(--text-1) !important;
 }
 /* Mục đang chọn phải nhìn ra ngay, không chỉ khác hover */
-:is(html.light, [data-theme="light"]) .sidebar-nav-item[aria-current="page"] {
-  color: var(--text-1) !important;
-  background-color: var(--bg-surface-2) !important;
+:is(html.light, [data-theme="light"]) .sidebar-nav-item[data-active] {
+  color: var(--text-1) !important;   /* nền do viên chọn trượt trong DesktopSidebar vẽ */
 }
 
 /* ─── Chữ ─────────────────────────────────────────────────────────────── */

@@ -31,6 +31,9 @@ html.light {
   --slate-fill:#5E6470;  --slate-edge:#454A54;  --slate-fg:#454A54;  --slate-tint:rgb(94 100 112 / 0.09);
 
   --shadow-modal: 0 8px 24px rgb(28 27 24 / 0.10);
+  /* Glass chrome (floating tab bar): translucent surface, hairline edge, selection lens */
+  --glass-bg: rgb(255 255 255 / 0.72);  --glass-edge: rgb(28 27 24 / 0.08);  --glass-lens: rgb(28 27 24 / 0.07);
+  --glass-shadow: 0 8px 28px rgb(28 27 24 / 0.12);
 
   /* Lab Namespace (Phòng thí nghiệm ảo - mô phỏng hiện tượng, không dùng cho UI) */
   --lab-acid-red: #EF4444;
@@ -171,6 +174,8 @@ body.dark {
   --slate-fill:#6B7079;  --slate-edge:#4D525A;  --slate-fg:#B4B8BF;  --slate-tint:rgb(107 112 121 / 0.16);
 
   --shadow-modal: 0 12px 36px rgb(0 0 0 / 0.55);
+  --glass-bg: rgb(29 29 26 / 0.72);  --glass-edge: rgb(255 255 255 / 0.09);  --glass-lens: rgb(255 255 255 / 0.09);
+  --glass-shadow: 0 10px 32px rgb(0 0 0 / 0.45);
   --sub-shadow: 0 8px 24px rgb(0 0 0 / 0.45);
   --sub-icon-shadow: 0 2px 8px rgb(0 0 0 / 0.35);
 
