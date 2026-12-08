@@ -40,6 +40,8 @@ import {
   MinigameIllustration,
   GeneratorBadge,
   MathText,
+  SegmentIndicator,
+  SlideSwap,
 } from '@/design-system';
 
 interface LockModalInfo {
@@ -1152,19 +1154,24 @@ export const PracticePage: React.FC = () => {
             {unlockedLessonsCount} bài đã mở khóa
           </span>
         </div>
-        <div className="grid grid-cols-4 gap-1.5">
+        <div className="relative grid grid-cols-4 gap-1.5">
+          <SegmentIndicator
+            activeKey={selectedGrade}
+            className="rounded-2xl bg-[var(--subject-fill)] shadow-[0_4px_0_0_var(--subject-edge)]"
+          />
           {([6, 7, 8, 9] as Grade[]).map((g) => (
             <button
               key={g}
+              data-active={selectedGrade === g || undefined}
               onClick={() => {
                 sound.playClick();
                 setSelectedGrade(g);
                 setSelectedChapterId('all');
               }}
-              className={`py-2.5 text-xs font-black rounded-2xl transition-all cursor-pointer border ${
+              className={`relative py-2.5 text-xs font-black rounded-2xl transition-colors duration-200 cursor-pointer border ${
                 selectedGrade === g
-                  ? 'bg-[var(--subject-fill)] text-white shadow-[0_4px_0_0_var(--subject-edge)] border-[var(--subject-edge)] scale-[1.02]'
-                  : 'bg-[var(--bg-surface-2)] border-[var(--border)] text-[var(--text-tertiary)] hover:text-[var(--text-primary)]'
+                  ? 'text-white border-transparent'
+                  : 'border-[var(--border)] text-[var(--text-tertiary)] hover:text-[var(--text-primary)]'
               }`}
             >
               Lớp {g}
@@ -1173,7 +1180,8 @@ export const PracticePage: React.FC = () => {
         </div>
       </div>
 
-      {/* ── SECTION 1: BÀI TẬP THEO TỪNG BÀI SGK LỚP X ── */}
+      {/* ── SECTION 1: BÀI TẬP THEO TỪNG BÀI SGK LỚP X ── (slides in from the chosen grade's side) */}
+      <SlideSwap swapKey={selectedGrade} className="space-y-6">
       <div className="space-y-3 pt-2">
         <div className="flex items-center justify-between px-1">
           <div className="flex items-center gap-2">
@@ -1355,6 +1363,8 @@ export const PracticePage: React.FC = () => {
           })}
         </div>
       </div>
+
+      </SlideSwap>
 
       {/* ── SECTION 2: ĐỀ TÍNH TOÁN VẬT LÝ TỰ ĐỘNG (Dành cho Vật lý) ── */}
       {isPhysics && (

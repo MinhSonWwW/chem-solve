@@ -1,7 +1,7 @@
 import React, { useState, useMemo, useEffect } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
 import { Compass, ChevronRight, BookOpen } from 'lucide-react';
-import { SnakePath, type PathNode, NodePreviewDrawer, ChapterGuideModal, SubjectSelectorModal, HandDrawnIcon, SubjectIcon } from '@/design-system';
+import { SnakePath, type PathNode, NodePreviewDrawer, ChapterGuideModal, SubjectSelectorModal, HandDrawnIcon, SubjectIcon, SegmentIndicator, SlideSwap } from '@/design-system';
 import { sound } from '@/lib/audio';
 import { assetUrl } from '@/lib/utils';
 import { getCurriculum, type Grade, type Lesson, type NodeInfo, type Chapter } from '@/content/curriculum';
@@ -292,18 +292,21 @@ export const LearnPage: React.FC = () => {
       {activeSubject === 'physics' && chaptersWithNodes.every((c) => c.pathNodes.length === 0) && (
         <div className="space-y-6">
           {/* Grade Selector for Physics */}
-          <div className="flex bg-[var(--bg-surface)] border border-[var(--border)] p-1.5 rounded-2xl">
+          <div className="relative flex bg-[var(--bg-surface)] border border-[var(--border)] p-1.5 rounded-2xl">
+            <SegmentIndicator
+              activeKey={currentGrade}
+              className="rounded-xl bg-[var(--phy-fill)] shadow-[0_3px_0_0_var(--phy-edge)]"
+            />
             {([6, 7, 8, 9] as Grade[]).map((g) => (
               <button
                 key={g}
+                data-active={currentGrade === g || undefined}
                 onClick={() => {
                   sound.playClick();
                   navigate(`/learn/${g}`);
                 }}
-                className={`flex-1 py-2 text-xs font-black rounded-xl transition-all cursor-pointer ${
-                  currentGrade === g
-                    ? 'bg-[var(--phy-fill)] text-white shadow-[0_3px_0_0_var(--phy-edge)]'
-                    : 'text-[var(--text-tertiary)] hover:text-[var(--text-primary)]'
+                className={`relative flex-1 py-2 text-xs font-black rounded-xl transition-colors duration-200 cursor-pointer ${
+                  currentGrade === g ? 'text-white' : 'text-[var(--text-tertiary)] hover:text-[var(--text-primary)]'
                 }`}
               >
                 Lớp {g}
@@ -364,18 +367,21 @@ export const LearnPage: React.FC = () => {
       {(activeSubject === 'chem' || activeSubject === 'bio' || (activeSubject === 'physics' && chaptersWithNodes.some((c) => c.pathNodes.length > 0))) && (
         <>
           {/* 1. Grade Selector (3D chunky tabs) */}
-          <div className="learn-grade-selector flex bg-[var(--bg-surface)] border border-[var(--border)] p-1.5 rounded-2xl">
+          <div className="learn-grade-selector relative flex bg-[var(--bg-surface)] border border-[var(--border)] p-1.5 rounded-2xl">
+            <SegmentIndicator
+              activeKey={currentGrade}
+              className="rounded-xl bg-[var(--subject-fill)] shadow-[0_3px_0_0_var(--subject-edge)]"
+            />
             {([6, 7, 8, 9] as Grade[]).map((g) => (
               <button
                 key={g}
+                data-active={currentGrade === g || undefined}
                 onClick={() => {
                   sound.playClick();
                   navigate(`/learn/${g}`);
                 }}
-                className={`flex-1 py-2 text-xs font-black rounded-xl transition-all cursor-pointer ${
-                  currentGrade === g
-                    ? 'bg-[var(--subject-fill)] text-white shadow-[0_3px_0_0_var(--subject-edge)]'
-                    : 'text-[var(--text-tertiary)] hover:text-[var(--text-primary)]'
+                className={`relative flex-1 py-2 text-xs font-black rounded-xl transition-colors duration-200 cursor-pointer ${
+                  currentGrade === g ? 'text-white' : 'text-[var(--text-tertiary)] hover:text-[var(--text-primary)]'
                 }`}
               >
                 Lớp {g}
@@ -383,7 +389,8 @@ export const LearnPage: React.FC = () => {
             ))}
           </div>
 
-          {/* 2. Chapters & Snake Paths */}
+          {/* 2. Chapters & Snake Paths — slide in from the side of the chosen grade */}
+          <SlideSwap swapKey={currentGrade} className="space-y-6">
           {chaptersWithNodes.map(({ chapter, pathNodes, nodeLessonMap }) => (
             <div key={chapter.id} className="space-y-3">
               {/* ─── Chapter Banner — Sổ tay phòng thí nghiệm ─── */}
@@ -461,6 +468,7 @@ export const LearnPage: React.FC = () => {
               </p>
             </div>
           )}
+          </SlideSwap>
         </>
       )}
 

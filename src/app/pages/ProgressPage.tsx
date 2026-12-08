@@ -32,7 +32,7 @@ import {
   type LeitnerCard,
 } from '@/engine/review/leitner';
 import { detectWeakTopics, type WeakTopicReport } from '@/engine/review/weakTopics';
-import { Button } from '@/design-system';
+import { Button, SegmentIndicator, SlideSwap } from '@/design-system';
 import { sound } from '@/lib/audio';
 import { assetUrl } from '@/lib/utils';
 import { getCurriculum, type Grade } from '@/content/curriculum';
@@ -320,23 +320,34 @@ export const ProgressPage: React.FC = () => {
           </span>
         </div>
 
-        <div className="flex bg-[var(--bg-surface)] border border-[var(--border)] p-1.5 rounded-2xl">
+        <div className="relative flex bg-[var(--bg-surface)] border border-[var(--border)] p-1.5 rounded-2xl">
+          <SegmentIndicator
+            activeKey={selectedGrade}
+            className={`rounded-xl ${
+              isPhysics
+                ? 'bg-[var(--phy)] shadow-[0_3px_0_0_var(--phy-shade)]'
+                : isBio
+                ? 'bg-[var(--bio)] shadow-[0_3px_0_0_var(--bio-shade)]'
+                : 'bg-[var(--chem)] shadow-[0_3px_0_0_var(--chem-shade)]'
+            }`}
+          />
           {([6, 7, 8, 9] as Grade[]).map((g) => {
             const isSelected = selectedGrade === g;
             return (
               <button
                 key={g}
+                data-active={isSelected || undefined}
                 onClick={() => {
                   sound.playClick();
                   setSelectedGrade(g);
                 }}
-                className={`flex-1 py-2.5 text-xs font-black rounded-xl transition-all cursor-pointer flex items-center justify-center gap-1.5 sm:gap-2 ${
+                className={`relative flex-1 py-2.5 text-xs font-black rounded-xl transition-colors duration-200 cursor-pointer flex items-center justify-center gap-1.5 sm:gap-2 ${
                   isSelected
                     ? isPhysics
-                      ? 'bg-[var(--phy)] text-[var(--on-phy)] shadow-[0_3px_0_0_var(--phy-shade)]'
+                      ? 'text-[var(--on-phy)]'
                       : isBio
-                      ? 'bg-[var(--bio)] text-[var(--on-bio)] shadow-[0_3px_0_0_var(--bio-shade)]'
-                      : 'bg-[var(--chem)] text-[var(--on-chem)] shadow-[0_3px_0_0_var(--chem-shade)]'
+                      ? 'text-[var(--on-bio)]'
+                      : 'text-[var(--on-chem)]'
                     : 'text-[var(--fg-muted)] hover:text-[var(--fg-default)] hover:bg-[var(--bg-muted)]'
                 }`}
               >
@@ -350,6 +361,8 @@ export const ProgressPage: React.FC = () => {
         </div>
       </div>
 
+      {/* 3–5 belong to the selected grade: slide in from its side */}
+      <SlideSwap swapKey={selectedGrade} className="space-y-6">
       {/* 3. Grade Overview Card (Thông số riêng của khối lớp được chọn) */}
       <div className="p-5 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border)] space-y-4 relative overflow-hidden">
         <div className="flex items-start justify-between relative z-10">
@@ -617,6 +630,8 @@ export const ProgressPage: React.FC = () => {
           })}
         </div>
       </div>
+
+      </SlideSwap>
 
       {/* 6. Spaced Repetition (Leitner 5-Box Distribution) */}
       <div className="p-4 bg-[var(--bg-surface)] border border-[var(--border)] rounded-3xl space-y-3">
