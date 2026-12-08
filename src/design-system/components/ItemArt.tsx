@@ -17,20 +17,22 @@ export interface ItemArtProps {
   play?: number;
   /** Long-running state, e.g. the chest being opened. */
   active?: boolean;
+  /** Heart only: drawn full of liquid (e.g. "refill all hearts"). */
+  full?: boolean;
 }
 
-type ArtProps = { id: string; play: number; active: boolean };
+type ArtProps = { id: string; play: number; active: boolean; full: boolean };
 
+/** Shared curve for every item animation: fast start, long soft settle, no overshoot. */
+const EASE = [0.22, 1, 0.36, 1] as const;
 const fillBox = { transformBox: 'fill-box', transformOrigin: 'center' } as const;
-const once = (play: number, keyframes: Record<string, number[]>, duration = 0.6) =>
-  play
-    ? { initial: false as const, animate: keyframes, transition: { duration, ease: 'easeOut' as const } }
-    : {};
+const once = (play: number, keyframes: Record<string, number[]>, duration = 0.45) =>
+  play ? { initial: false as const, animate: keyframes, transition: { duration, ease: EASE } } : {};
 
 const Shadow = () => <ellipse cx="24" cy="44.2" rx="11" ry="1.8" fill="#000" opacity="0.18" />;
 
 /* Heart: a glass heart half full of red liquid; the liquid rises and the heart beats once. */
-const HeartArt: React.FC<ArtProps> = ({ id, play }) => {
+const HeartArt: React.FC<ArtProps> = ({ id, play, full }) => {
   const shape =
     'M24 41C22.4 40 7.5 30.3 7.5 18.8 7.5 13 11.8 8.8 17 8.8c3.2 0 5.7 1.6 7 4.1 1.3-2.5 3.8-4.1 7-4.1 5.2 0 9.5 4.2 9.5 10C40.5 30.3 25.6 40 24 41Z';
   return (
@@ -53,15 +55,17 @@ const HeartArt: React.FC<ArtProps> = ({ id, play }) => {
         </clipPath>
       </defs>
       <Shadow />
-      <motion.g key={play} style={fillBox} {...once(play, { scale: [1, 1.18, 0.95, 1.05, 1] })}>
+      <motion.g key={play} style={fillBox} {...once(play, { scale: [1, 1.08, 1] })}>
         <path d={shape} fill={`url(#${id}b)`} />
         <g clipPath={`url(#${id}c)`}>
-          <motion.path
-            key={play}
-            d="M0 26c6-2.6 11-2.6 17 0s11 2.6 17 0 11-2.6 17 0V48H0Z"
-            fill={`url(#${id}l)`}
-            {...once(play, { y: [8, 0], x: [-6, 0] }, 0.8)}
-          />
+          <g transform={full ? 'translate(0 -12)' : undefined}>
+            <motion.path
+              key={play}
+              d="M0 26c6-2.6 11-2.6 17 0s11 2.6 17 0 11-2.6 17 0V60H0Z"
+              fill={`url(#${id}l)`}
+              {...once(play, { y: [8, 0], x: [-6, 0] })}
+            />
+          </g>
           <circle cx="19" cy="31" r="1.4" fill="#fff" opacity="0.55" />
           <circle cx="28.5" cy="29" r="0.9" fill="#fff" opacity="0.45" />
         </g>
@@ -95,7 +99,7 @@ const ShieldArt: React.FC<ArtProps> = ({ id, play }) => {
         </clipPath>
       </defs>
       <Shadow />
-      <motion.g key={play} style={fillBox} {...once(play, { scale: [1, 1.1, 0.97, 1] })}>
+      <motion.g key={play} style={fillBox} {...once(play, { scale: [1, 1.08, 1] })}>
         <path d={shape} fill={`url(#${id}b)`} />
         <g clipPath={`url(#${id}c)`}>
           {/* right facet in shade */}
@@ -109,7 +113,7 @@ const ShieldArt: React.FC<ArtProps> = ({ id, play }) => {
             fill="#fff"
             opacity={play ? 0.55 : 0}
             transform="rotate(18 24 24)"
-            {...once(play, { x: [0, 64] }, 0.7)}
+            {...once(play, { x: [0, 64] }, 0.5)}
           />
         </g>
         <path
@@ -135,8 +139,8 @@ const PotionArt: React.FC<ArtProps> = ({ id, play }) => {
   const flask = 'M20.5 10.5h7v7.1a13 13 0 1 1-7 0Z';
   const bubbles = [
     { cx: 19.5, cy: 35, r: 1.4, d: 0 },
-    { cx: 28.5, cy: 33, r: 1, d: 0.12 },
-    { cx: 25, cy: 39, r: 0.9, d: 0.24 },
+    { cx: 28.5, cy: 33, r: 1, d: 0.06 },
+    { cx: 25, cy: 39, r: 0.9, d: 0.12 },
   ];
   return (
     <>
@@ -155,13 +159,14 @@ const PotionArt: React.FC<ArtProps> = ({ id, play }) => {
         </clipPath>
       </defs>
       <Shadow />
-      <path d={flask} fill="#DCE7F2" fillOpacity="0.38" />
+      {/* clear glass: a faint tint plus a brighter rim reads as glass on both light and dark surfaces */}
+      <path d={flask} fill="#EAF3FC" fillOpacity="0.16" />
       <g clipPath={`url(#${id}c)`}>
         <motion.path
           key={play}
           d="M0 25.5c6-2.4 11-2.4 17 0s11 2.4 17 0 11-2.4 17 0V48H0Z"
           fill={`url(#${id}l)`}
-          {...once(play, { y: [4, 0], x: [-5, 0] }, 0.7)}
+          {...once(play, { y: [4, 0], x: [-5, 0] })}
         />
         <motion.path
           key={`s${play}`}
@@ -169,7 +174,7 @@ const PotionArt: React.FC<ArtProps> = ({ id, play }) => {
           fill="#fff"
           opacity="0.9"
           style={fillBox}
-          {...once(play, { scale: [0.6, 1.35, 1] })}
+          {...once(play, { scale: [0.6, 1.2, 1] })}
         />
         {bubbles.map((b, i) => (
           <motion.circle
@@ -183,13 +188,13 @@ const PotionArt: React.FC<ArtProps> = ({ id, play }) => {
               ? {
                   initial: false as const,
                   animate: { y: [0, -12], opacity: [0.6, 0.9, 0] },
-                  transition: { duration: 0.8, delay: b.d, ease: 'easeOut' as const },
+                  transition: { duration: 0.5, delay: b.d, ease: EASE },
                 }
               : {})}
           />
         ))}
       </g>
-      <path d={flask} stroke="#B7C4D2" strokeWidth="1.5" />
+      <path d={flask} stroke="#D3DEEA" strokeOpacity="0.9" strokeWidth="1.5" />
       <rect x="19.5" y="9.6" width="9" height="2.2" rx="1.1" fill="#B7C4D2" />
       <rect x="20" y="4.6" width="8" height="5.4" rx="1.6" fill={`url(#${id}k)`} />
       <path d="M14.8 28a9.5 9.5 0 0 1 4.4-6.4" stroke="#fff" strokeWidth="2" strokeLinecap="round" opacity="0.75" />
@@ -225,7 +230,7 @@ const ChestArt: React.FC<ArtProps> = ({ id, play, active }) => (
       rx="17"
       ry="9"
       fill={`url(#${id}glow)`}
-      style={{ opacity: active ? 1 : 0, transition: 'opacity 0.3s ease-out' }}
+      style={{ opacity: active ? 1 : 0, transition: 'opacity 0.3s cubic-bezier(0.22, 1, 0.36, 1)' }}
     />
     <rect x="7" y="23" width="34" height="18" rx="3.5" fill={`url(#${id}w)`} />
     <path d="M9 32.5h30" stroke="#6E3818" strokeOpacity="0.45" />
@@ -235,7 +240,7 @@ const ChestArt: React.FC<ArtProps> = ({ id, play, active }) => (
       style={{ transformBox: 'fill-box', transformOrigin: '0% 100%' }}
       initial={false}
       animate={active ? { y: -4, rotate: -12 } : { y: 0, rotate: 0 }}
-      transition={{ type: 'spring', stiffness: 260, damping: 16 }}
+      transition={{ type: 'spring', stiffness: 170, damping: 26 }}
     >
       <path d="M7 23v-4.5C7 14.4 10.4 11 14.5 11h19c4.1 0 7.5 3.4 7.5 7.5V23Z" fill={`url(#${id}t)`} />
       <rect x="12" y="11" width="3.5" height="12" fill={`url(#${id}g)`} />
@@ -249,16 +254,16 @@ const ChestArt: React.FC<ArtProps> = ({ id, play, active }) => (
     {play > 0 &&
       [
         { x: 15, d: 0 },
-        { x: 24, d: 0.08 },
-        { x: 33, d: 0.16 },
+        { x: 24, d: 0.06 },
+        { x: 33, d: 0.12 },
       ].map((s, i) => (
         <motion.path
           key={`${i}-${play}`}
           d={`m${s.x} 14 1.6 2.4-1.6 2.4-1.6-2.4Z`}
-          fill="#7FD8FF"
+          fill="var(--gem-fill)"
           initial={{ y: 4, opacity: 0 }}
           animate={{ y: [4, -6], opacity: [0, 1, 0] }}
-          transition={{ duration: 0.8, delay: s.d, ease: 'easeOut' }}
+          transition={{ duration: 0.5, delay: s.d, ease: EASE }}
         />
       ))}
   </>
@@ -271,7 +276,14 @@ const ART: Record<ItemArtName, React.FC<ArtProps>> = {
   chest: ChestArt,
 };
 
-export const ItemArt: React.FC<ItemArtProps> = ({ name, size = 48, className, play = 0, active = false }) => {
+export const ItemArt: React.FC<ItemArtProps> = ({
+  name,
+  size = 48,
+  className,
+  play = 0,
+  active = false,
+  full = false,
+}) => {
   const id = `ia${useId().replace(/[^a-zA-Z0-9]/g, '')}`;
   const Art = ART[name];
   return (
@@ -284,7 +296,7 @@ export const ItemArt: React.FC<ItemArtProps> = ({ name, size = 48, className, pl
       aria-hidden="true"
       style={{ display: 'block', flexShrink: 0, overflow: 'visible' }}
     >
-      <Art id={id} play={play} active={active} />
+      <Art id={id} play={play} active={active} full={full} />
     </svg>
   );
 };

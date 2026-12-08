@@ -14,6 +14,8 @@ const MAX_SHIELDS = 2;
 
 interface ShopItemProps {
   icon: ItemArtName;
+  /** Heart drawn full, so "Đầy tim" reads differently from "1 tim". */
+  full?: boolean;
   /** Bumped after each purchase to replay the item's animation. */
   play?: number;
   title: string;
@@ -29,19 +31,19 @@ interface ShopItemProps {
 }
 
 /** One row of the price list: icon, name, and a price that is either a button or a savings meter. */
-const ShopItem: React.FC<ShopItemProps> = ({ icon, play, title, desc, price, gems, done, status, busy, onBuy }) => {
+const ShopItem: React.FC<ShopItemProps> = ({ icon, full, play, title, desc, price, gems, done, status, busy, onBuy }) => {
   const short = price - gems;
   return (
     <li className="flex items-center gap-3 py-4 first:pt-0 last:pb-0">
       <div className="w-11 h-11 shrink-0 rounded-2xl bg-[var(--bg-surface-2)] flex items-center justify-center">
-        <ItemArt name={icon} size={34} play={play} active={Boolean(busy)} />
+        <ItemArt name={icon} size={34} full={full} play={play} active={Boolean(busy)} />
       </div>
       <div className="min-w-0 flex-1">
         <h3 className="text-sm font-extrabold text-[var(--text-primary)]">{title}</h3>
         <p className="text-xs leading-relaxed text-[var(--text-secondary)]">{desc}</p>
         {status && <p className="mt-0.5 text-xs font-bold text-[var(--ok-fg)]">{status}</p>}
       </div>
-      <div className="w-[84px] shrink-0 flex flex-col items-stretch gap-1.5">
+      <div className="w-[92px] shrink-0 flex flex-col items-stretch gap-1.5">
         {done ? (
           <span className="flex items-center justify-end gap-1 text-xs font-bold text-[var(--text-tertiary)]">
             <Check className="w-3.5 h-3.5" aria-hidden />
@@ -49,9 +51,11 @@ const ShopItem: React.FC<ShopItemProps> = ({ icon, play, title, desc, price, gem
           </span>
         ) : (
           <>
+            {/* md = 44px tall, the minimum touch target on phones */}
             <Button
               variant="gem"
-              size="sm"
+              size="md"
+              className="px-3"
               disabled={short > 0 || Boolean(busy)}
               onClick={onBuy}
               aria-label={copy.buy(title, price)}
@@ -64,7 +68,7 @@ const ShopItem: React.FC<ShopItemProps> = ({ icon, play, title, desc, price, gem
                 <div className="h-1 rounded-full bg-[var(--bg-surface-2)] overflow-hidden" aria-hidden>
                   <div className="h-full rounded-full bg-[var(--gem-fill)]" style={{ width: `${(gems / price) * 100}%` }} />
                 </div>
-                <span className="text-[11px] font-bold text-center text-[var(--text-tertiary)]">
+                <span className="text-xs font-bold text-center text-[var(--text-tertiary)]">
                   {copy.status.needMoreGems(short)}
                 </span>
               </>
@@ -107,8 +111,9 @@ export const ShopPage: React.FC = () => {
   const [isOpeningChest, setIsOpeningChest] = useState(false);
   const [chestReward, setChestReward] = useState<string | null>(null);
   const [boostLeft, setBoostLeft] = useState(0);
-  const [played, setPlayed] = useState<Partial<Record<ItemArtName, number>>>({});
-  const replay = (art: ItemArtName) => setPlayed((p) => ({ ...p, [art]: (p[art] ?? 0) + 1 }));
+  // Keyed per row (not per art) so buying "1 tim" does not also animate "Đầy tim".
+  const [played, setPlayed] = useState<Record<string, number>>({});
+  const replay = (row: string) => setPlayed((p) => ({ ...p, [row]: (p[row] ?? 0) + 1 }));
 
   useEffect(() => {
     const tick = () => setBoostLeft(Math.max(0, Math.floor((xpBoostUntil - Date.now()) / 1000)));
@@ -122,9 +127,9 @@ export const ShopPage: React.FC = () => {
     setTimeout(() => setToast(null), 2500);
   };
 
-  const buy = (art: ItemArtName, ok: boolean, message: string, big = false) => {
+  const buy = (row: string, ok: boolean, message: string, big = false) => {
     if (!ok) return;
-    replay(art);
+    replay(row);
     if (big) sound.playLevelUp();
     else sound.playCorrect();
     notify(message);
@@ -169,7 +174,9 @@ export const ShopPage: React.FC = () => {
             initial={{ opacity: 0, y: -12 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -12 }}
-            className="fixed top-5 left-1/2 -translate-x-1/2 z-50 px-4 py-2.5 rounded-2xl border border-[var(--border)] bg-[var(--bg-surface)] text-xs font-bold text-[var(--text-primary)] flex items-center gap-2"
+            transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
+            // top-20 clears the mobile top bar; x centring lives in the wrapper so motion's transform cannot drop it
+            className="fixed top-20 inset-x-0 mx-auto w-fit z-50 px-4 py-2.5 rounded-2xl border border-[var(--border)] bg-[var(--bg-surface)] shadow-[var(--shadow-modal)] text-xs font-bold text-[var(--text-primary)] flex items-center gap-2"
           >
             <Check className="w-4 h-4 text-[var(--ok-fg)]" aria-hidden />
             {toast}
@@ -184,7 +191,7 @@ export const ShopPage: React.FC = () => {
         </div>
         <div className="text-right shrink-0">
           <span className="block text-xs text-[var(--text-tertiary)]">{copy.balance}</span>
-          <span className="flex items-center gap-1.5 text-2xl font-black text-[var(--gem-fg)]">
+          <span className="flex items-center gap-1.5 text-xl font-black text-[var(--gem-fg)]">
             <CurrencyIcon type="gem" size="sm" />
             {gems}
           </span>
@@ -204,13 +211,14 @@ export const ShopPage: React.FC = () => {
         />
         <ShopItem
           icon="heart"
-          play={played.heart}
+          full
+          play={played.heartFull}
           title={copy.items.heartFull.title}
           desc={copy.items.heartFull.desc(max, max * prices.costPerHeart - prices.costFullHearts)}
           price={prices.costFullHearts}
           gems={gems}
           done={heartsFull ? copy.status.fullHearts : undefined}
-          onBuy={() => buy('heart', buyFullHeartsWithGems(), copy.toast.fullHearts, true)}
+          onBuy={() => buy('heartFull', buyFullHeartsWithGems(), copy.toast.fullHearts, true)}
         />
       </Group>
 
