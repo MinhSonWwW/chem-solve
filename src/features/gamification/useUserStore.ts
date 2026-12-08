@@ -1,5 +1,12 @@
 import { create } from 'zustand';
 import { buildReport, queueReport } from '@/features/classroom/outbox';
+import {
+  firstTryByExercise,
+  loadStoredLeitnerCards,
+  recordAnswers,
+  REVIEW_LESSON_ID,
+  saveStoredLeitnerCards,
+} from '@/engine/review/leitner';
 import { decidePracticeHeart, loadPracticeHeartLog, savePracticeHeartLog } from '@/engine/progress/practiceHearts';
 import { sound } from '@/lib/audio';
 import { GAMIFICATION } from '@/config/gamification';
@@ -475,6 +482,14 @@ export const useUserStore = create<UserState>((set, get) => ({
       })
     );
 
+    // Mistakes notebook: missed questions go in, reviewed ones move between Leitner boxes.
+    const baseLessonId = sessionInfo.lessonId.replace(/:practice$/, '');
+    if (baseLessonId === REVIEW_LESSON_ID || /^(phy-|bio-)?g[6-9]-b\d{2}$/.test(baseLessonId)) {
+      saveStoredLeitnerCards(
+        recordAnswers(loadStoredLeitnerCards(), baseLessonId, firstTryByExercise(sessionState.questions), Date.now())
+      );
+    }
+
     // Save user progress
     try {
       const progress = await loadUserProgress();
@@ -500,10 +515,12 @@ export const useUserStore = create<UserState>((set, get) => ({
 
         const cleanLessonId = sessionInfo.lessonId.replace(':practice', '');
         progress.practiceCompletedLessons = progress.practiceCompletedLessons ?? {};
-        progress.practiceCompletedLessons[cleanLessonId] = {
-          accuracy,
-          completedAt: Date.now(),
-        };
+        if (cleanLessonId !== REVIEW_LESSON_ID) {
+          progress.practiceCompletedLessons[cleanLessonId] = {
+            accuracy,
+            completedAt: Date.now(),
+          };
+        }
         set({ practiceCompletedLessons: progress.practiceCompletedLessons });
       } else {
         // Official curriculum session in Learn mode

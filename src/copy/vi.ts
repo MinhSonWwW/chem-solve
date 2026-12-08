@@ -99,6 +99,15 @@ export const copyVi = {
     noVisibleChange: 'Không thấy hiện tượng đặc trưng',
   },
 
+  review: {
+    title: 'Ôn tập câu sai',
+    emptyNothing: 'Chưa có câu sai nào để ôn. Câu nào em làm sai sẽ được lưu vào đây để ôn lại.',
+    emptyNotDue: (count: number) =>
+      `Em đã ôn hết các câu đến hạn. Còn ${count} câu đang chờ tới ngày ôn tiếp theo.`,
+    dueCount: (count: number) => (count > 0 ? `${count} câu cần ôn` : 'Chưa có câu cần ôn'),
+    widgetText: 'Câu nào em làm sai sẽ được lưu lại và nhắc ôn theo lịch: ôn đúng thì lâu sau mới hỏi lại, sai thì hỏi lại sớm.',
+  },
+
   theory: {
     quickCheckCorrect: 'Chính xác!',
     quickCheckWrong: 'Chưa đúng. Đáp án đúng được tô xanh.',

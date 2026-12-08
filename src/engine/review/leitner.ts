@@ -1,3 +1,5 @@
+import type { Exercise } from '../../content/schema/exercise';
+
 export type LeitnerBox = 1 | 2 | 3 | 4 | 5;
 
 export interface LeitnerCard {
@@ -8,7 +10,14 @@ export interface LeitnerCard {
   nextReviewDate: number; // timestamp in ms
   consecutiveCorrect: number;
   totalAttempts: number;
+  /** Snapshot of the question as the student saw it, so review shows exactly that question. */
+  exercise?: Exercise;
 }
+
+/** Lesson id of the "review my mistakes" session (/play/review/due). */
+export const REVIEW_LESSON_ID = 'review';
+/** Keeps localStorage small: beyond this, the best-known cards are dropped first. */
+export const MAX_LEITNER_CARDS = 150;
 
 // Spaced repetition intervals in milliseconds for boxes 1 to 5 (1, 2, 4, 7, 14 days)
 export const LEITNER_INTERVALS_MS: Record<LeitnerBox, number> = {
@@ -100,13 +109,63 @@ export function getLeitnerBoxStats(cards: LeitnerCard[]): Record<LeitnerBox, num
   return stats;
 }
 
+/** Minimal shape of a finished session question. */
+export interface AnsweredQuestion {
+  exercise: Exercise;
+  status: string;
+  attemptsCount: number;
+  isReview?: boolean;
+}
+
+/** One entry per exercise: right on the first try only if no attempt (or review copy) was wrong. */
+export function firstTryByExercise(questions: AnsweredQuestion[]): { exercise: Exercise; correctFirstTry: boolean }[] {
+  const byId = new Map<string, { exercise: Exercise; correctFirstTry: boolean }>();
+  for (const q of questions) {
+    const ok = !q.isReview && q.status === 'correct' && q.attemptsCount <= 1;
+    const prev = byId.get(q.exercise.id);
+    if (prev) prev.correctFirstTry = prev.correctFirstTry && ok;
+    else byId.set(q.exercise.id, { exercise: q.exercise, correctFirstTry: ok });
+  }
+  return [...byId.values()];
+}
+
+/**
+ * Updates the deck after a session:
+ * - wrong (or needed hints/solution) → new card, or back to Box 1; due right away so it can be reviewed now
+ * - right on the first try → an existing card moves up a box; nothing is added for questions never missed
+ */
+export function recordAnswers(
+  cards: LeitnerCard[],
+  lessonId: string,
+  answers: { exercise: Exercise; correctFirstTry: boolean }[],
+  now = Date.now()
+): LeitnerCard[] {
+  const byId = new Map(cards.map((c) => [c.exerciseId, c]));
+  for (const { exercise, correctFirstTry } of answers) {
+    const existing = byId.get(exercise.id);
+    if (existing) {
+      const next = updateLeitnerCard(existing, correctFirstTry, now);
+      byId.set(exercise.id, { ...next, exercise, nextReviewDate: correctFirstTry ? next.nextReviewDate : now });
+    } else if (!correctFirstTry) {
+      byId.set(exercise.id, { ...createLeitnerCard(exercise.id, lessonId, now), exercise, nextReviewDate: now });
+    }
+  }
+  const all = [...byId.values()];
+  if (all.length <= MAX_LEITNER_CARDS) return all;
+  // Drop what the student knows best (highest box, then least recently seen).
+  return all
+    .sort((a, b) => a.box - b.box || b.lastReviewed - a.lastReviewed)
+    .slice(0, MAX_LEITNER_CARDS);
+}
+
 // Local storage repository helpers for client-side persistence
 const LEITNER_STORAGE_KEY = 'chem_leitner_cards';
 
 export function loadStoredLeitnerCards(): LeitnerCard[] {
   try {
     const raw = localStorage.getItem(LEITNER_STORAGE_KEY);
-    return raw ? JSON.parse(raw) : [];
+    // Older versions seeded sample cards without a question; they cannot be reviewed, so drop them.
+    return raw ? (JSON.parse(raw) as LeitnerCard[]).filter((c) => !!c.exercise) : [];
   } catch {
     return [];
   }
@@ -118,4 +177,14 @@ export function saveStoredLeitnerCards(cards: LeitnerCard[]): void {
   } catch {
     // ignore
   }
+}
+
+/** Subject of a curriculum lesson id ('phy-…' physics, 'bio-…' biology, otherwise chemistry). */
+export function subjectOfLesson(lessonId: string): 'chem' | 'physics' | 'bio' {
+  return lessonId.startsWith('phy-') ? 'physics' : lessonId.startsWith('bio-') ? 'bio' : 'chem';
+}
+
+/** Cards of one subject that are due now (oldest first). */
+export function dueCardsForSubject(cards: LeitnerCard[], subject: string, now = Date.now(), maxLimit = 10): LeitnerCard[] {
+  return getDueReviewCards(cards.filter((c) => subjectOfLesson(c.lessonId) === subject), now, maxLimit);
 }

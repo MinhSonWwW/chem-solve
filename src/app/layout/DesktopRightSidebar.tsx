@@ -1,15 +1,25 @@
 import React, { useState, useMemo } from 'react';
-import { Link, useNavigate } from 'react-router-dom';
+import { Link, useNavigate, useLocation } from 'react-router-dom';
 import { Search, BookOpen, ArrowRight } from 'lucide-react';
 import { Heart, Streak, XPBadge, GemBadge, HeartRefillModal, CurrencyIcon, ThemeToggle } from '@/design-system';
 import { useUserStore } from '@/features/gamification/useUserStore';
 import { GAMIFICATION } from '@/config/gamification';
 import { sound } from '@/lib/audio';
+import { copyVi } from '@/copy/vi';
+import { useActiveSubject } from '@/content/subjects';
+import { dueCardsForSubject, loadStoredLeitnerCards, MAX_LEITNER_CARDS } from '@/engine/review/leitner';
 
 export const DesktopRightSidebar: React.FC = () => {
   const { xp, streak, hearts, gems, completedNodes, dailyGoal, buyHeartWithGems } = useUserStore();
   const [showHeartModal, setShowHeartModal] = useState(false);
   const navigate = useNavigate();
+  const { pathname } = useLocation();
+  const { subject } = useActiveSubject();
+  // Re-read on navigation so the count updates after a lesson or a review round.
+  const dueCount = useMemo(
+    () => dueCardsForSubject(loadStoredLeitnerCards(), subject, Date.now(), MAX_LEITNER_CARDS).length,
+    [subject, pathname]
+  );
 
   const todayStr = useMemo(() => new Date().toISOString().slice(0, 10), []);
   const todayDateString = useMemo(() => new Date().toDateString(), []);
@@ -184,16 +194,16 @@ export const DesktopRightSidebar: React.FC = () => {
             <span>Sổ tay ôn tập</span>
           </div>
           <p className="text-xs text-[var(--text-secondary)] leading-tight">
-            Hệ thống Leitner tự động nhắc nhở ôn lại các câu bạn đã từng làm sai.
+            {copyVi.review.widgetText}
           </p>
           <button
             onClick={() => {
               sound.playClick();
-              navigate('/practice');
+              navigate('/play/review/due');
             }}
             className="w-full py-2.5 px-3 rounded-xl bg-[var(--slate-fill)] hover:opacity-95 text-white font-black text-xs flex items-center justify-center gap-2 shadow-[0_4px_0_0_var(--slate-edge)] active:translate-y-1 active:shadow-none transition-all cursor-pointer"
           >
-            <span>Ôn tập câu sai</span>
+            <span>{copyVi.review.dueCount(dueCount)}</span>
             <ArrowRight className="w-3.5 h-3.5" />
           </button>
         </div>

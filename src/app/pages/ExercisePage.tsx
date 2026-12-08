@@ -44,7 +44,9 @@ import { PhetLessonSims } from '@/features/lab/components/PhetLessonSims';
 import { loadSession, clearSession } from '@/engine/progress';
 import { assetUrl } from '@/lib/utils';
 import { GAMIFICATION } from '@/config/gamification';
-import { setActiveSubject, setActiveGrade, parseLessonSubjectAndGrade } from '@/content/subjects';
+import { setActiveSubject, setActiveGrade, parseLessonSubjectAndGrade, getActiveSubject, getActiveGrade } from '@/content/subjects';
+import { dueCardsForSubject, loadStoredLeitnerCards, REVIEW_LESSON_ID, subjectOfLesson } from '@/engine/review/leitner';
+import { copyVi } from '@/copy/vi';
 import type { Exercise } from '@/content/schema/exercise';
 import { questionToExercise, setIdFromLessonId } from '@/content/schema/teacherSet';
 import { getCachedSet, isAssignedLesson, loadPlayableSet } from '@/features/classroom/api';
@@ -179,7 +181,9 @@ export const ExercisePage: React.FC = () => {
   const [searchParams] = useSearchParams();
   // Practice unit rounds (/play/:lessonId/practice-<unit>) are always practice.
   const practiceUnitId = unitIdFromNodeId(nodeId);
-  const isPracticeMode = searchParams.get('mode') === 'practice' || !!practiceUnitId;
+  // "Ôn tập câu sai": the student's own missed questions that are due (/play/review/due).
+  const isReviewSession = lessonId === REVIEW_LESSON_ID;
+  const isPracticeMode = searchParams.get('mode') === 'practice' || !!practiceUnitId || isReviewSession;
   const [practiceTitle, setPracticeTitle] = useState<string | null>(null);
   // Teacher question set ("set-<id>") or a lesson assigned to the student's class.
   const setId = setIdFromLessonId(lessonId);
@@ -190,7 +194,9 @@ export const ExercisePage: React.FC = () => {
   const noHeartLoss = !isPracticeMode && (!!setId || isAssignedLesson(lessonId));
   const { subject, grade } = setMeta
     ? { subject: setMeta.subject, grade: setMeta.grade as ReturnType<typeof parseLessonSubjectAndGrade>['grade'] }
-    : parseLessonSubjectAndGrade(lessonId);
+    : isReviewSession
+      ? { subject: getActiveSubject(), grade: getActiveGrade() }
+      : parseLessonSubjectAndGrade(lessonId);
   const exitPath = isPracticeMode && !setId ? '/practice' : `/learn/${grade}`;
   const isPhysics = subject === 'physics';
   const isBio = subject === 'bio';
@@ -233,6 +239,7 @@ export const ExercisePage: React.FC = () => {
   // ── Load exercises & resume ──
   useEffect(() => {
     let cancelled = false;
+    setSessionResult(null); // the page is reused across routes; drop the last round's result screen
     setActiveSubject(subject);
     setActiveGrade(grade);
 
@@ -279,6 +286,17 @@ export const ExercisePage: React.FC = () => {
               : ex;
           });
           startSession(sessionKey, nodeId, setExercises, undefined, false, true);
+          if (!cancelled) setLoadingState('ready');
+          return;
+        }
+
+        if (isReviewSession) {
+          const cards = loadStoredLeitnerCards().filter((c) => subjectOfLesson(c.lessonId) === subject);
+          const due = dueCardsForSubject(cards, subject);
+          if (due.length === 0) {
+            throw new Error(cards.length === 0 ? copyVi.review.emptyNothing : copyVi.review.emptyNotDue(cards.length));
+          }
+          startSession(sessionKey, nodeId, due.map((c) => c.exercise!), undefined, true, false);
           if (!cancelled) setLoadingState('ready');
           return;
         }
@@ -926,8 +944,8 @@ export const ExercisePage: React.FC = () => {
     return (
       <div className="flex flex-col items-center justify-center min-h-[80dvh] gap-4 text-center">
         <FlaskConical className="w-10 h-10 text-[var(--text-tertiary)]" />
-        <h2 className="text-lg font-black text-slate-200">Có lỗi xảy ra</h2>
-        <p className="text-sm text-slate-400">{errorMsg}</p>
+        <h2 className="text-lg font-black text-slate-200">{isReviewSession ? copyVi.review.title : 'Có lỗi xảy ra'}</h2>
+        <p className="text-sm text-slate-400 max-w-sm px-4">{errorMsg}</p>
         <Button variant="primary" onClick={() => navigate(-1)}>
           Quay lại
         </Button>
@@ -1079,7 +1097,7 @@ export const ExercisePage: React.FC = () => {
             className="min-w-0 truncate text-xs font-bold text-[var(--text-secondary)] flex items-center gap-1"
           >
                         <span>
-              {setMeta?.title ?? practiceTitle ?? findLesson(lessonId)?.title ?? 'Bài tập'} · Câu {sessionState.currentIndex + 1}/{sessionState.questions.length}
+              {isReviewSession ? copyVi.review.title : (setMeta?.title ?? (practiceUnitId ? practiceTitle : null) ?? findLesson(lessonId)?.title ?? 'Bài tập')} · Câu {sessionState.currentIndex + 1}/{sessionState.questions.length}
             </span>
           </div>
           <div className="flex items-center gap-2 shrink-0">

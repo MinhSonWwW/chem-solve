@@ -334,11 +334,11 @@ const CHEMISTRY_MINIGAMES = [
   },
   {
     id: 'review',
-    title: 'Hộp ghi nhớ Leitner (5 cấp)',
-    desc: 'Ôn tập lặp lại ngắt quãng củng cố kiến thức hóa học dài hạn!',
+    title: 'Ôn tập câu sai (Leitner 5 cấp)',
+    desc: 'Làm lại đúng những câu em từng làm sai, theo lịch ôn ngắt quãng để nhớ lâu.',
     icon: Layers,
     badge: 'Spaced Repetition',
-    route: '/games/review',
+    route: '/play/review/due',
     colorKey: 'cyan',
   },
   {
@@ -499,11 +499,11 @@ const PHYSICS_MINIGAMES = [
   },
   {
     id: 'review',
-    title: 'Hộp ghi nhớ Leitner (5 cấp)',
-    desc: 'Ôn tập lặp lại ngắt quãng củng cố công thức và định luật vật lý!',
+    title: 'Ôn tập câu sai (Leitner 5 cấp)',
+    desc: 'Làm lại đúng những câu em từng làm sai, theo lịch ôn ngắt quãng để nhớ lâu.',
     icon: Layers,
     badge: 'Spaced Repetition',
-    route: '/games/review',
+    route: '/play/review/due',
     colorKey: 'cyan',
   },
   {
@@ -682,11 +682,11 @@ const BIOLOGY_MINIGAMES = [
   },
   {
     id: 'review',
-    title: 'Hộp ghi nhớ Leitner (5 cấp)',
-    desc: 'Ôn tập lặp lại ngắt quãng củng cố kiến thức sinh học dài hạn chống quên!',
+    title: 'Ôn tập câu sai (Leitner 5 cấp)',
+    desc: 'Làm lại đúng những câu em từng làm sai, theo lịch ôn ngắt quãng để nhớ lâu.',
     icon: Layers,
     badge: 'Spaced Repetition',
-    route: '/games/review',
+    route: '/play/review/due',
     colorKey: 'cyan',
   },
   {

@@ -7,7 +7,6 @@ import {
   SortGame,
   TrueFalseGame,
   SpeedChallengeGame,
-  ReviewGame,
   ReactionBuilderGame,
   BloodTransfusionGame,
   TitrationLabGame,
@@ -77,7 +76,7 @@ export const GamesPage: React.FC = () => {
     return <SpeedChallengeGame onExit={handleExitGame} />;
   }
   if (gameId === 'review') {
-    return <ReviewGame onExit={handleExitGame} />;
+    return <Navigate to="/play/review/due" replace />;
   }
 
   // 2. Check 21 new scientific interactive minigames in catalog
