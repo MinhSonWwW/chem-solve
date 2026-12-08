@@ -174,39 +174,40 @@ export const copyVi = {
     },
   },
   shop: {
-    hero: {
-      badge: 'Cửa hàng',
-      title: 'Đổi đá quý',
-      desc: 'Dùng đá quý kiếm được khi học để mua tim, khiên giữ chuỗi hoặc nhân đôi XP.',
-    },
+    title: 'Cửa hàng',
+    desc: 'Đổi đá quý kiếm được khi học lấy tim, khiên và XP.',
+    balance: 'Đá quý',
+    groups: { hearts: 'Tim', boosts: 'Hỗ trợ học' },
     items: {
-      heartSingle: {
-        title: '1 tim',
-        desc: 'Thêm 1 tim để làm tiếp bài đang dở.',
-      },
+      heartSingle: { title: '1 tim', desc: 'Thêm 1 tim để làm tiếp bài đang dở.' },
       heartFull: {
-        title: 'Đầy 10 tim',
-        desc: 'Nạp đầy tim một lần.',
-        badge: 'Tiết kiệm hơn',
+        title: 'Đầy tim',
+        desc: (max: number, saving: number) => `Nạp đủ ${max} tim một lần, rẻ hơn mua lẻ ${saving} đá quý.`,
       },
-      streakFreeze: {
-        title: 'Khiên giữ chuỗi',
-        desc: 'Giữ chuỗi ngày học nếu bạn nghỉ 1 ngày.',
-      },
-      xpBoost: {
-        title: 'Nhân đôi XP',
-        desc: 'Mọi bài làm trong 15 phút được gấp đôi XP.',
-      },
-      chest: {
-        title: 'Rương ngẫu nhiên',
-        desc: 'Có thể ra đá quý (tối đa 300), đầy tim hoặc XP.',
-      },
+      streakFreeze: { title: 'Khiên giữ chuỗi', desc: 'Giữ chuỗi ngày học khi em nghỉ 1 ngày. Có tối đa 2 khiên.' },
+      xpBoost: { title: 'Nhân đôi XP', desc: 'Mọi bài làm trong 15 phút được gấp đôi XP.' },
+      chest: { title: 'Rương ngẫu nhiên', desc: 'Ra một trong ba: 150–300 đá quý, 2 tim hoặc 60 XP.' },
     },
     status: {
-      fullHearts: 'Đã đầy tim (10/10)',
-      maxShield: 'Đã có tối đa (2/2)',
-      activeBoost: (timeStr: string) => `Đang bật: còn ${timeStr}`,
-      needMoreGems: (amount: number) => `Cần thêm ${amount} đá quý`,
+      hearts: (hearts: number, max: number, minutes: number) => `${hearts}/${max}, tự hồi 1 tim mỗi ${minutes} phút`,
+      fullHearts: 'Đã đầy',
+      maxShield: 'Đã đủ',
+      shields: (count: number, max: number) => `Đang có ${count}/${max} khiên`,
+      activeBoost: (time: string) => `Đang bật, còn ${time}`,
+      needMoreGems: (amount: number) => `Thiếu ${amount}`,
+      opening: 'Đang mở',
+    },
+    buy: (item: string, price: number) => `Mua ${item} với ${price} đá quý`,
+    toast: {
+      heart: 'Đã thêm 1 tim.',
+      fullHearts: 'Đã nạp đầy tim.',
+      shield: 'Đã thêm 1 khiên giữ chuỗi.',
+      xp: 'Đã bật nhân đôi XP trong 15 phút.',
+    },
+    chest: {
+      gems: (amount: number) => `Rương ra ${amount} đá quý.`,
+      hearts: 'Rương ra 2 tim.',
+      xp: 'Rương ra 60 XP.',
     },
   },
   sessionComplete: {
