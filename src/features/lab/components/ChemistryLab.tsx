@@ -11,7 +11,7 @@ import {
   Flame,
 } from 'lucide-react';
 import { REAGENTS, evaluateReaction } from '../chemEngine';
-import type { ReagentId, ChemistryReactionResult, LabTemperature } from '../types';
+import type { ReagentId, ChemistryReactionResult, LabTemperature, ReagentGroup } from '../types';
 import { sound } from '@/lib/audio';
 import { Formula } from '@/design-system/components/Formula';
 import { useReducedMotion } from '@/design-system/motion/useReducedMotion';
@@ -19,6 +19,10 @@ import { copyVi } from '@/copy/vi';
 
 const TEMPERATURES: LabTemperature[] = ['cold', 'room', 'hot'];
 const TEMPERATURE_ICON = { cold: Snowflake, room: Thermometer, hot: Flame } as const;
+type RackFilter = keyof typeof copyVi.lab.reagentGroups;
+const RACK_FILTERS = Object.keys(copyVi.lab.reagentGroups) as RackFilter[];
+const inFilter = (group: ReagentGroup, filter: RackFilter) =>
+  filter === 'all' || group === filter || (filter === 'other' && (group === 'neutral' || group === 'organic'));
 
 export interface ChemistryLabProps {
   /** Fired once the Zn + HCl → H2↑ mission experiment has actually been performed. */
@@ -30,6 +34,7 @@ export const ChemistryLab: React.FC<ChemistryLabProps> = ({ onAchieve }) => {
   const [activePipette, setActivePipette] = useState<ReagentId | null>(null);
   const [isDropping, setIsDropping] = useState(false);
   const [temperature, setTemperature] = useState<LabTemperature>('room');
+  const [rackFilter, setRackFilter] = useState<RackFilter>('all');
   const reduceMotion = useReducedMotion();
 
   // Evaluate reaction based on current reagents in test tube
@@ -116,8 +121,26 @@ export const ChemistryLab: React.FC<ChemistryLabProps> = ({ onAchieve }) => {
             <span className="text-[11px] font-bold text-slate-400">Chạm để nhỏ</span>
           </div>
 
+          <div className="flex flex-wrap gap-1.5" role="group" aria-label="Nhóm hóa chất">
+            {RACK_FILTERS.map((g) => (
+              <button
+                key={g}
+                type="button"
+                aria-pressed={rackFilter === g}
+                onClick={() => setRackFilter(g)}
+                className={`min-h-9 px-2.5 rounded-lg text-[11px] font-black border transition-colors cursor-pointer ${
+                  rackFilter === g
+                    ? 'bg-[var(--chem-tint)] text-[var(--chem-fg)] border-[var(--chem-fill)]'
+                    : 'bg-[var(--bg-surface-2)] text-[var(--text-secondary)] border-[var(--border)]'
+                }`}
+              >
+                {copyVi.lab.reagentGroups[g]}
+              </button>
+            ))}
+          </div>
+
           <div className="grid grid-cols-2 gap-2">
-            {(Object.keys(REAGENTS) as ReagentId[]).map((id) => {
+            {(Object.keys(REAGENTS) as ReagentId[]).filter((id) => inFilter(REAGENTS[id].type, rackFilter)).map((id) => {
               const r = REAGENTS[id];
               const isAdded = selectedReagents.includes(id);
 
@@ -302,19 +325,27 @@ export const ChemistryLab: React.FC<ChemistryLabProps> = ({ onAchieve }) => {
             <motion.div
               initial={{ scale: 0.95, opacity: 0 }}
               animate={{ scale: 1, opacity: 1 }}
-              className="p-3.5 rounded-2xl border-2 border-emerald-500/50 shadow-[0_3px_0_0_var(--bio-edge)] space-y-2 bg-[var(--bg-surface)]"
+              className={`p-3.5 rounded-2xl border-2 space-y-2 bg-[var(--bg-surface)] ${
+                reactionResult.noReaction ? 'border-[var(--border)]' : 'border-emerald-500/50 shadow-[0_3px_0_0_var(--bio-edge)]'
+              }`}
             >
               <div className="flex items-center gap-2">
-                <CheckCircle2 className="w-4 h-4 text-[var(--ok-fg)] shrink-0" />
-                <span className="text-xs font-black text-[var(--ok-fg)] tracking-wide">
-                  Phát hiện hiện tượng phản ứng!
+                {reactionResult.noReaction ? (
+                  <Info className="w-4 h-4 text-[var(--text-tertiary)] shrink-0" />
+                ) : (
+                  <CheckCircle2 className="w-4 h-4 text-[var(--ok-fg)] shrink-0" />
+                )}
+                <span className={`text-xs font-black tracking-wide ${reactionResult.noReaction ? 'text-[var(--text-secondary)]' : 'text-[var(--ok-fg)]'}`}>
+                  {reactionResult.noReaction ? copyVi.lab.noVisibleChange : copyVi.lab.reactionFound}
                 </span>
               </div>
 
-              {/* Equation */}
-              <div className="p-2 rounded-xl bg-black/40 border border-emerald-500/30 text-center font-mono font-black text-sm text-emerald-300">
-                <Formula code={reactionResult.equation} />
-              </div>
+              {/* Equation (the generic "nothing seen" result has none) */}
+              {reactionResult.equation !== copyVi.lab.noVisibleChange && (
+                <div className="p-2 rounded-xl bg-black/40 border border-emerald-500/30 text-center font-mono font-black text-sm text-emerald-300">
+                  <Formula code={reactionResult.equation} />
+                </div>
+              )}
 
               {/* Phenomenon description */}
               <p className="text-xs text-slate-200 font-semibold leading-relaxed">

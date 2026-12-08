@@ -85,6 +85,18 @@ export const copyVi = {
       hot: 'Hơ trên đèn cồn, khoảng 70 °C. Nhớ hướng miệng ống ra xa người.',
     },
     temperatureEffect: 'Ảnh hưởng của nhiệt độ:',
+    reagentGroups: {
+      all: 'Tất cả',
+      acid: 'Acid',
+      base: 'Base',
+      salt: 'Muối',
+      metal: 'Kim loại',
+      oxide: 'Oxide',
+      indicator: 'Chỉ thị',
+      other: 'Khác',
+    },
+    reactionFound: 'Phát hiện hiện tượng phản ứng!',
+    noVisibleChange: 'Không thấy hiện tượng đặc trưng',
   },
 
   theory: {

@@ -3,24 +3,45 @@ export type LabSubject = 'chem' | 'physics' | 'bio';
 // ── Chemistry Virtual Lab Types ──
 export type ReagentId =
   | 'hcl'
-  | 'naoh'
   | 'h2so4'
+  | 'ch3cooh'
+  | 'naoh'
+  | 'caoh2'
   | 'water'
   | 'litmus'
   | 'phenol'
+  | 'iodine'
   | 'zinc'
   | 'iron'
   | 'copper'
+  | 'mg'
+  | 'al'
   | 'bacl2'
-  | 'caco3';
+  | 'caco3'
+  | 'cuso4'
+  | 'na2co3'
+  | 'nacl'
+  | 'agno3'
+  | 'na2so4'
+  | 'cao'
+  | 'cuo'
+  | 'co2'
+  | 'h2o2'
+  | 'mno2'
+  | 'ethanol'
+  | 'starch'
+  | 'eggwhite'
+  | 'oil';
+
+export type ReagentGroup = 'acid' | 'base' | 'metal' | 'salt' | 'oxide' | 'indicator' | 'neutral' | 'organic';
 
 export interface ChemicalReagent {
   id: ReagentId;
   name: string;
   formula: string;
-  type: 'acid' | 'base' | 'metal' | 'salt' | 'indicator' | 'neutral';
+  type: ReagentGroup;
   color: string; // CSS color of liquid/solid
-  state: 'liquid' | 'solid';
+  state: 'liquid' | 'solid' | 'gas';
   description: string;
 }
 
@@ -41,6 +62,8 @@ export interface ChemistryReactionResult {
   temperatureNote?: string;
   /** Gas bubbling speed relative to room temperature (1 = normal). */
   bubbleRate?: number;
+  /** Nothing characteristic is seen (no colour change, gas or precipitate). */
+  noReaction?: boolean;
 }
 
 // ── Physics Circuit Lab Types ──

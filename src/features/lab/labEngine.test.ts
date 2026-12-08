@@ -1,8 +1,8 @@
 import { describe, it, expect } from 'vitest';
-import { evaluateReaction } from './chemEngine';
+import { evaluateReaction, REACTION_RULES, REAGENTS } from './chemEngine';
 import { solveCircuit } from './circuitEngine';
 import { calculateFocusClarity, SPECIMENS } from './microscopeEngine';
-import type { CircuitComponent } from './types';
+import type { CircuitComponent, ReagentId } from './types';
 
 describe('Milestone M10: Virtual Lab Simulation Engines', () => {
   // ── Chemistry Reaction Engine Tests ──
@@ -81,9 +81,78 @@ describe('Milestone M10: Virtual Lab Simulation Engines', () => {
         expect(res?.equation).toBe(room?.equation);
       });
 
-      it('still returns null when nothing reacts', () => {
+      it('a single reagent shows nothing unless heating changes it', () => {
         expect(evaluateReaction(['hcl'], 'hot')).toBeNull();
-        expect(evaluateReaction(['zinc', 'copper'], 'cold')).toBeNull();
+        expect(evaluateReaction(['eggwhite'])).toBeNull();
+        expect(evaluateReaction(['eggwhite'], 'cold')).toBeNull();
+        expect(evaluateReaction(['eggwhite'], 'hot')?.precipitateName).toBe('protein đông tụ');
+      });
+
+      it.each([
+        // reagents, temperature, expected field, value
+        [['naoh', 'cuso4'], 'hot', 'precipitateName', 'CuO màu đen'],
+        [['starch', 'iodine'], 'hot', 'phenomenon', 'Khi đun nóng, màu xanh tím biến mất; để nguội, màu xanh tím xuất hiện trở lại.'],
+        [['oil', 'naoh'], 'hot', 'equation', '(RCOO)3C3H5 + 3NaOH → 3RCOONa + C3H5(OH)3'],
+        [['mg', 'water'], 'hot', 'gasReleased', 'H2'],
+        [['mg', 'water'], 'room', 'gasBubbles', undefined],
+        [['h2o2'], 'hot', 'gasReleased', 'O2'],
+      ] as const)('%j at %s sets %s', (reagents, temp, field, value) => {
+        expect(evaluateReaction([...reagents], temp)?.[field]).toBe(value);
+      });
+    });
+
+    describe('reaction table', () => {
+      it.each([
+        // reagents, equation contains, check
+        [['cuso4', 'naoh'], 'Cu(OH)2↓', { precipitateName: 'Cu(OH)2 xanh lam' }],
+        [['cuso4', 'iron'], 'Fe + CuSO4 → FeSO4 + Cu', { precipitateName: 'Cu màu đỏ' }],
+        [['copper', 'agno3'], 'Cu + 2AgNO3 → Cu(NO3)2 + 2Ag', { precipitateName: 'Ag màu xám bạc' }],
+        [['co2', 'caoh2'], 'CaCO3↓', { precipitateName: 'CaCO3' }],
+        [['co2', 'naoh'], 'Na2CO3', { precipitateName: undefined }],
+        [['cao', 'water'], 'CaO + H2O → Ca(OH)2', {}],
+        [['na2co3', 'hcl'], 'CO2↑', { gasReleased: 'CO2' }],
+        [['nacl', 'agno3'], 'AgCl↓', { precipitateName: 'AgCl' }],
+        [['hcl', 'agno3'], 'AgCl↓', { precipitateName: 'AgCl' }],
+        [['bacl2', 'na2so4'], 'BaSO4↓', { precipitateName: 'BaSO4' }],
+        [['cuo', 'h2so4'], 'CuO + H2SO4 → CuSO4 + H2O', {}],
+        [['mg', 'hcl'], 'Mg + 2HCl → MgCl2 + H2↑', { gasReleased: 'H2' }],
+        [['al', 'naoh'], '3H2↑', { gasReleased: 'H2' }],
+        [['h2o2', 'mno2'], 'O2↑', { gasReleased: 'O2' }],
+        [['ch3cooh', 'caco3'], 'CO2↑', { gasReleased: 'CO2' }],
+        [['ch3cooh', 'litmus'], 'Màu đỏ', { solutionColor: '#ef4444' }],
+        [['na2co3', 'phenol'], 'Màu hồng', { solutionColor: '#f43f5e' }],
+        [['co2', 'litmus'], 'H2CO3', {}],
+        [['h2so4', 'naoh'], 'H2SO4 + 2NaOH → Na2SO4 + 2H2O', {}],
+        [['starch', 'iodine'], 'xanh tím', {}],
+        [['eggwhite', 'ethanol'], 'đông tụ', { precipitateName: 'protein đông tụ' }],
+        [['oil', 'water'], 'Tách lớp', {}],
+      ] as const)('%j → %s', (reagents, equation, fields) => {
+        const res = evaluateReaction([...reagents]);
+        expect(res?.equation).toContain(equation);
+        expect(res?.noReaction).toBeUndefined();
+        for (const [k, v] of Object.entries(fields)) expect(res?.[k as keyof typeof res]).toBe(v);
+      });
+
+      it('reports "no visible change" for pairs with nothing to see', () => {
+        for (const pair of [['zinc', 'copper'], ['naoh', 'bacl2'], ['nacl', 'cuso4'], ['copper', 'cuso4']] as const) {
+          const res = evaluateReaction([...pair]);
+          expect(res?.noReaction).toBe(true);
+          expect(res?.gasBubbles).toBeUndefined();
+        }
+      });
+
+      it('every rule uses known reagents and every pair evaluates', () => {
+        const ids = Object.keys(REAGENTS) as ReagentId[];
+        for (const rule of REACTION_RULES) for (const id of rule.needs) expect(ids).toContain(id);
+        for (const a of ids) for (const b of ids) {
+          if (a === b) continue;
+          for (const t of ['cold', 'room', 'hot'] as const) {
+            const res = evaluateReaction([a, b], t);
+            expect(res).not.toBeNull();
+            expect(res!.equation.length).toBeGreaterThan(0);
+            if (t !== 'room' && !res!.noReaction) expect(res!.temperatureNote).toBeTruthy();
+          }
+        }
       });
     });
 
