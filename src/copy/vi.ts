@@ -72,6 +72,21 @@ export const copyVi = {
     },
   },
 
+  lab: {
+    temperatureTitle: 'Nhiệt độ ống nghiệm',
+    temperature: {
+      cold: 'Lạnh',
+      room: 'Phòng',
+      hot: 'Nóng',
+    },
+    temperatureHint: {
+      cold: 'Ngâm trong cốc nước đá, khoảng 5 °C',
+      room: 'Để trên giá, khoảng 25 °C',
+      hot: 'Hơ trên đèn cồn, khoảng 70 °C. Nhớ hướng miệng ống ra xa người.',
+    },
+    temperatureEffect: 'Ảnh hưởng của nhiệt độ:',
+  },
+
   theory: {
     quickCheckCorrect: 'Chính xác!',
     quickCheckWrong: 'Chưa đúng. Đáp án đúng được tô xanh.',

@@ -6,11 +6,19 @@ import {
   Info,
   Droplets,
   CheckCircle2,
+  Snowflake,
+  Thermometer,
+  Flame,
 } from 'lucide-react';
 import { REAGENTS, evaluateReaction } from '../chemEngine';
-import type { ReagentId, ChemistryReactionResult } from '../types';
+import type { ReagentId, ChemistryReactionResult, LabTemperature } from '../types';
 import { sound } from '@/lib/audio';
 import { Formula } from '@/design-system/components/Formula';
+import { useReducedMotion } from '@/design-system/motion/useReducedMotion';
+import { copyVi } from '@/copy/vi';
+
+const TEMPERATURES: LabTemperature[] = ['cold', 'room', 'hot'];
+const TEMPERATURE_ICON = { cold: Snowflake, room: Thermometer, hot: Flame } as const;
 
 export interface ChemistryLabProps {
   /** Fired once the Zn + HCl → H2↑ mission experiment has actually been performed. */
@@ -21,11 +29,14 @@ export const ChemistryLab: React.FC<ChemistryLabProps> = ({ onAchieve }) => {
   const [selectedReagents, setSelectedReagents] = useState<ReagentId[]>([]);
   const [activePipette, setActivePipette] = useState<ReagentId | null>(null);
   const [isDropping, setIsDropping] = useState(false);
+  const [temperature, setTemperature] = useState<LabTemperature>('room');
+  const reduceMotion = useReducedMotion();
 
   // Evaluate reaction based on current reagents in test tube
   const reactionResult: ChemistryReactionResult | null = useMemo(() => {
-    return evaluateReaction(selectedReagents);
-  }, [selectedReagents]);
+    return evaluateReaction(selectedReagents, temperature);
+  }, [selectedReagents, temperature]);
+  const bubbleRate = reactionResult?.bubbleRate ?? 1;
 
   const missionDone =
     selectedReagents.includes('zinc') &&
@@ -137,6 +148,37 @@ export const ChemistryLab: React.FC<ChemistryLabProps> = ({ onAchieve }) => {
 
         {/* Right Column: Active Reaction Vessel & Phenomena */}
         <div className="md:col-span-7 flex flex-col gap-3">
+          {/* Temperature condition */}
+          <div className="p-3 rounded-2xl bg-[var(--bg-surface)] border-2 border-[var(--border)] space-y-2">
+            <span className="text-xs font-black text-[var(--text-primary)] block">{copyVi.lab.temperatureTitle}</span>
+            <div className="grid grid-cols-3 gap-2" role="group" aria-label={copyVi.lab.temperatureTitle}>
+              {TEMPERATURES.map((t) => {
+                const Icon = TEMPERATURE_ICON[t];
+                const active = temperature === t;
+                return (
+                  <button
+                    key={t}
+                    type="button"
+                    aria-pressed={active}
+                    onClick={() => {
+                      sound.playClick();
+                      setTemperature(t);
+                    }}
+                    className={`min-h-11 py-2 rounded-xl font-black text-xs border-2 flex items-center justify-center gap-1.5 transition-colors cursor-pointer ${
+                      active
+                        ? 'bg-[var(--chem-tint)] text-[var(--chem-fg)] border-[var(--chem-fill)]'
+                        : 'bg-[var(--bg-surface-2)] text-[var(--text-secondary)] border-[var(--border)]'
+                    }`}
+                  >
+                    <Icon className="w-4 h-4" />
+                    {copyVi.lab.temperature[t]}
+                  </button>
+                );
+              })}
+            </div>
+            <p className="text-[11px] text-[var(--text-tertiary)] font-medium">{copyVi.lab.temperatureHint[temperature]}</p>
+          </div>
+
           {/* Reaction Vessel Visualizer */}
           <div className="p-4 rounded-3xl bg-[var(--bg-canvas)] border-2 border-[var(--border)] shadow-[0_4px_0_0_var(--edge-neutral)] flex flex-col items-center justify-center relative min-h-[260px] overflow-hidden">
             {/* Background Lab Grid */}
@@ -170,7 +212,10 @@ export const ChemistryLab: React.FC<ChemistryLabProps> = ({ onAchieve }) => {
             </AnimatePresence>
 
             {/* Test Tube Container */}
-            <div className="relative w-20 h-48 border-4 border-slate-400/60 rounded-b-full bg-slate-900/40 backdrop-blur-sm overflow-hidden flex flex-col justify-end shadow-2xl">
+            {temperature === 'cold' && (
+              <Snowflake aria-hidden className="absolute top-4 right-4 w-6 h-6 text-sky-300/70" />
+            )}
+            <div className={`relative w-20 h-48 ${temperature === 'cold' ? 'ring-4 ring-sky-300/30' : ''} border-4 border-slate-400/60 rounded-b-full bg-slate-900/40 backdrop-blur-sm overflow-hidden flex flex-col justify-end shadow-2xl`}>
               {/* Test Tube Neck Lip */}
               <div className="absolute top-0 left-0 right-0 h-2 bg-slate-300/40 border-b border-slate-400" />
 
@@ -199,7 +244,7 @@ export const ChemistryLab: React.FC<ChemistryLabProps> = ({ onAchieve }) => {
                 {/* Rising Gas Bubbles */}
                 {reactionResult?.gasBubbles && (
                   <div className="absolute inset-0 overflow-hidden pointer-events-none">
-                    {[1, 2, 3, 4, 5, 6, 7].map((b) => (
+                    {[1, 2, 3, 4, 5, 6, 7].slice(0, bubbleRate < 1 ? 3 : 7).map((b) => (
                       <motion.div
                         key={b}
                         className="absolute w-2 h-2 rounded-full bg-white/70 border border-white"
@@ -210,7 +255,7 @@ export const ChemistryLab: React.FC<ChemistryLabProps> = ({ onAchieve }) => {
                           opacity: [0.8, 0],
                         }}
                         transition={{
-                          duration: 0.9 + (b % 3) * 0.2,
+                          duration: (0.9 + (b % 3) * 0.2) / bubbleRate,
                           repeat: Infinity,
                           delay: b * 0.15,
                         }}
@@ -220,6 +265,18 @@ export const ChemistryLab: React.FC<ChemistryLabProps> = ({ onAchieve }) => {
                 )}
               </motion.div>
             </div>
+
+            {/* Spirit-lamp flame under the tube when heating */}
+            {temperature === 'hot' && (
+              <motion.div
+                aria-hidden
+                className="-mt-1 text-orange-400"
+                animate={reduceMotion ? undefined : { scale: [1, 1.12, 1], opacity: [0.85, 1, 0.85] }}
+                transition={{ duration: 0.8, repeat: Infinity }}
+              >
+                <Flame className="w-7 h-7 fill-orange-400/60" />
+              </motion.div>
+            )}
 
             {/* Solid Reagents sitting at bottom of tube */}
             <div className="mt-2 text-center">
@@ -263,6 +320,12 @@ export const ChemistryLab: React.FC<ChemistryLabProps> = ({ onAchieve }) => {
               <p className="text-xs text-slate-200 font-semibold leading-relaxed">
                 {reactionResult.phenomenon}
               </p>
+
+              {reactionResult.temperatureNote && (
+                <p className="text-xs text-[var(--text-primary)] font-semibold leading-relaxed rounded-xl bg-[var(--chem-tint)] border border-[var(--chem-edge)] p-2">
+                  <span className="font-black text-[var(--chem-fg)]">{copyVi.lab.temperatureEffect}</span> {reactionResult.temperatureNote}
+                </p>
+              )}
 
               {/* Scientific explanation */}
               <p className="text-xs text-slate-400 font-medium leading-relaxed border-t border-[var(--border)] pt-1.5"> <span className="font-bold text-slate-300">Bản chất:</span> {reactionResult.explanation}

@@ -49,6 +49,44 @@ describe('Milestone M10: Virtual Lab Simulation Engines', () => {
       expect(res?.precipitateColor).toBe('#ffffff');
       expect(res?.equation).toContain('BaSO4↓');
     });
+    it('uses the sulfate equations for H2SO4 with Fe and CaCO3', () => {
+      expect(evaluateReaction(['h2so4', 'iron'])?.equation).toBe('Fe + H2SO4 → FeSO4 + H2↑');
+      expect(evaluateReaction(['h2so4', 'caco3'])?.equation).toBe('CaCO3 + H2SO4 → CaSO4 + H2O + CO2↑');
+    });
+
+    describe('temperature', () => {
+      it('room temperature is the default and adds no note', () => {
+        expect(evaluateReaction(['hcl', 'zinc'], 'room')).toEqual(evaluateReaction(['hcl', 'zinc']));
+        expect(evaluateReaction(['hcl', 'zinc'])?.temperatureNote).toBeUndefined();
+      });
+
+      it.each([
+        // reagents, temperature, bubbleRate, note contains
+        [['hcl', 'zinc'], 'hot', 2, 'nhanh hơn'],
+        [['hcl', 'zinc'], 'cold', 0.5, 'chậm hơn'],
+        [['h2so4', 'iron'], 'hot', 2, 'nhanh hơn'],
+        [['hcl', 'caco3'], 'cold', 0.5, 'chậm hơn'],
+        [['hcl', 'copper'], 'hot', undefined, 'không làm Cu tan'],
+        [['h2so4', 'copper'], 'cold', undefined, 'vẫn không phản ứng'],
+        [['bacl2', 'h2so4'], 'hot', undefined, 'không tan khi đun nóng'],
+        [['naoh', 'phenol'], 'hot', undefined, 'không phụ thuộc'],
+        [['water', 'litmus'], 'cold', undefined, 'không phụ thuộc'],
+        [['hcl', 'naoh'], 'hot', undefined, 'muối và nước'],
+      ] as const)('%j at %s', (reagents, temp, rate, note) => {
+        const room = evaluateReaction([...reagents]);
+        const res = evaluateReaction([...reagents], temp);
+        expect(res?.bubbleRate).toBe(rate);
+        expect(res?.temperatureNote).toContain(note);
+        // Temperature changes rate and notes, never the products.
+        expect(res?.equation).toBe(room?.equation);
+      });
+
+      it('still returns null when nothing reacts', () => {
+        expect(evaluateReaction(['hcl'], 'hot')).toBeNull();
+        expect(evaluateReaction(['zinc', 'copper'], 'cold')).toBeNull();
+      });
+    });
+
     it('evaluates CaCO3 + HCl releasing CO2 gas effervescence', () => {
       const res = evaluateReaction(['caco3', 'hcl']);
       expect(res).not.toBeNull();

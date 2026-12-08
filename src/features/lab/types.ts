@@ -24,6 +24,9 @@ export interface ChemicalReagent {
   description: string;
 }
 
+/** Temperature the test tube is kept at (cold ≈ ice bath, hot ≈ warmed over a spirit lamp). */
+export type LabTemperature = 'cold' | 'room' | 'hot';
+
 export interface ChemistryReactionResult {
   equation: string;
   wordEquation: string;
@@ -34,6 +37,10 @@ export interface ChemistryReactionResult {
   precipitateName?: string;
   phenomenon: string; // Description of phenomenon
   explanation: string;
+  /** How the chosen temperature changes what is seen (absent at room temperature). */
+  temperatureNote?: string;
+  /** Gas bubbling speed relative to room temperature (1 = normal). */
+  bubbleRate?: number;
 }
 
 // ── Physics Circuit Lab Types ──

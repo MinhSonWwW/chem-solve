@@ -1,4 +1,4 @@
-import type { ChemicalReagent, ReagentId, ChemistryReactionResult } from './types';
+import type { ChemicalReagent, ReagentId, ChemistryReactionResult, LabTemperature } from './types';
 
 export const REAGENTS: Record<ReagentId, ChemicalReagent> = {
   hcl: {
@@ -102,7 +102,34 @@ export const REAGENTS: Record<ReagentId, ChemicalReagent> = {
   },
 };
 
-export function evaluateReaction(reagents: ReagentId[]): ChemistryReactionResult | null {
+/** Reaction at the chosen temperature: same products, but rate and notes follow the temperature. */
+export function evaluateReaction(reagents: ReagentId[], temperature: LabTemperature = 'room'): ChemistryReactionResult | null {
+  const base = roomTemperatureReaction(reagents);
+  if (!base || temperature === 'room') return base;
+  const hot = temperature === 'hot';
+  const set = new Set(reagents);
+  let temperatureNote: string;
+  if (base.gasBubbles) {
+    temperatureNote = hot
+      ? 'Khi đun nóng, phản ứng xảy ra nhanh hơn: bọt khí thoát ra nhiều và mạnh hơn. Nhiệt độ càng cao, phản ứng càng nhanh.'
+      : 'Khi làm lạnh, phản ứng xảy ra chậm hơn: bọt khí ít và thưa hơn. Nhiệt độ càng thấp, phản ứng càng chậm.';
+  } else if (base.precipitateColor) {
+    temperatureNote = hot
+      ? 'Kết tủa BaSO4 trắng vẫn tạo thành và không tan khi đun nóng.'
+      : 'Kết tủa BaSO4 trắng vẫn tạo thành ngay cả khi làm lạnh.';
+  } else if (set.has('copper')) {
+    temperatureNote = hot
+      ? 'Đun nóng cũng không làm Cu tan trong acid loãng, vì Cu đứng sau H trong dãy hoạt động hóa học.'
+      : 'Khi làm lạnh, Cu vẫn không phản ứng với acid loãng.';
+  } else if (set.has('litmus') || set.has('phenol')) {
+    temperatureNote = 'Màu chất chỉ thị không phụ thuộc vào việc ống nghiệm nóng hay lạnh, mà phụ thuộc môi trường acid, base hay trung tính.';
+  } else {
+    temperatureNote = 'Phản ứng trung hòa vẫn xảy ra ngay lập tức dù ống nghiệm nóng hay lạnh; sản phẩm vẫn là muối và nước.';
+  }
+  return { ...base, temperatureNote, bubbleRate: base.gasBubbles ? (hot ? 2 : 0.5) : undefined };
+}
+
+function roomTemperatureReaction(reagents: ReagentId[]): ChemistryReactionResult | null {
   if (reagents.length < 2) return null;
   const set = new Set(reagents);
 
@@ -165,7 +192,18 @@ export function evaluateReaction(reagents: ReagentId[]): ChemistryReactionResult
   }
 
   // 5. Acid + Metal Fe
-  if ((set.has('hcl') || set.has('h2so4')) && set.has('iron')) {
+  if (set.has('h2so4') && set.has('iron') && !set.has('hcl')) {
+    return {
+      equation: 'Fe + H2SO4 → FeSO4 + H2↑',
+      wordEquation: 'Sắt + Sulfuric acid → Iron(II) sulfate + Hydrogen',
+      solutionColor: 'rgba(187, 247, 208, 0.5)', // Pale green FeSO4
+      gasReleased: 'H2',
+      gasBubbles: true,
+      phenomenon: 'Đinh sắt tan chậm, có bọt khí thoát ra, dung dịch dần chuyển sang màu xanh lục nhạt.',
+      explanation: 'Sắt đứng trước hydrogen trong dãy hoạt động hóa học nên tác dụng với sulfuric acid loãng, giải phóng khí H2 và tạo muối iron(II) sulfate.',
+    };
+  }
+  if (set.has('hcl') && set.has('iron')) {
     return {
       equation: 'Fe + 2HCl → FeCl2 + H2↑',
       wordEquation: 'Sắt + Hydrochloric acid → Iron(II) chloride + Hydrogen',
@@ -202,7 +240,18 @@ export function evaluateReaction(reagents: ReagentId[]): ChemistryReactionResult
   }
 
   // 8. Acid + Calcium Carbonate (Limestone CaCO3)
-  if ((set.has('hcl') || set.has('h2so4')) && set.has('caco3')) {
+  if (set.has('h2so4') && set.has('caco3') && !set.has('hcl')) {
+    return {
+      equation: 'CaCO3 + H2SO4 → CaSO4 + H2O + CO2↑',
+      wordEquation: 'Calcium carbonate + Sulfuric acid → Calcium sulfate + Nước + Carbon dioxide',
+      solutionColor: 'rgba(241, 245, 249, 0.5)',
+      gasReleased: 'CO2',
+      gasBubbles: true,
+      phenomenon: 'Đá vôi sủi bọt khí CO2, nhưng sau một lúc bọt khí yếu dần.',
+      explanation: 'Calcium sulfate ít tan, bám lên bề mặt đá vôi và ngăn acid tiếp xúc, nên phản ứng chậm dần rồi gần như dừng lại.',
+    };
+  }
+  if (set.has('hcl') && set.has('caco3')) {
     return {
       equation: 'CaCO3 + 2HCl → CaCl2 + H2O + CO2↑',
       wordEquation: 'Calcium carbonate + Hydrochloric acid → Calcium chloride + Nước + Carbon dioxide',
