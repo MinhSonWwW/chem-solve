@@ -7,6 +7,7 @@ import { BottomNav } from './BottomNav';
 import { DesktopSidebar } from './DesktopSidebar';
 import { DesktopRightSidebar } from './DesktopRightSidebar';
 import { useActiveSubject } from '@/content/subjects';
+import { scrollToTopNow } from '@/lib/smoothScroll';
 
 export const PageLoadingFallback: React.FC = () => (
   <div className="flex flex-col items-center justify-center min-h-[50vh] py-16 text-center select-none ">
@@ -72,7 +73,7 @@ export const AppLayout: React.FC = () => {
         >
           {/* Tab switch: old page fades out fast, new one settles in (Apple Music-style).
               Scroll resets while nothing is visible, so the new tab always opens at its top. */}
-          <AnimatePresence mode="wait" initial={false} onExitComplete={() => window.scrollTo(0, 0)}>
+          <AnimatePresence mode="wait" initial={false} onExitComplete={scrollToTopNow}>
             <motion.div
               key={section}
               initial={{ opacity: 0, y: 8, scale: 0.985 }}
