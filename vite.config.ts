@@ -45,7 +45,7 @@ export default defineConfig(() => {
               // Serialized into sw.js, so it cannot use variables from this file (e.g. `base`).
               urlPattern: ({ url, sameOrigin }) => sameOrigin && url.pathname.includes('/phet/'),
               handler: 'CacheFirst',
-              options: { cacheName: 'phet-sims' /* same name in phetOffline.ts */,cacheableResponse: { statuses: [200] } },
+              options: { cacheName: 'phet-sims-v2' /* same name in phetOffline.ts */,cacheableResponse: { statuses: [200] } },
             },
             {
               // Safety net for any other same-origin image (e.g. art added later and not yet
