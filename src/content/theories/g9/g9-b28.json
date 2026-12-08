@@ -55,6 +55,6 @@
       { "id": "opt-3", "text": "Khí [[CO2]] và nước", "correct": false },
       { "id": "opt-4", "text": "Polyethylene và xà phòng", "correct": false }
     ],
-    "explanation": "Chính xác! Thủy phân chất béo trong dung dịch kiềm (NaOH) luôn thu được Glycerol và muối sodium của acid béo (thành phần chính của xà phòng)."
+    "explanation": "Thủy phân chất béo trong dung dịch kiềm (NaOH) luôn thu được Glycerol và muối sodium của acid béo (thành phần chính của xà phòng)."
   }
 }

@@ -19,6 +19,7 @@ import { loadTheory, type TheoryContent } from '@/content/contentLoader';
 import { useUserStore } from '@/features/gamification/useUserStore';
 import { Mascot, Button, MathText } from '@/design-system';
 import { sound } from '@/lib/audio';
+import { copyVi } from '@/copy/vi';
 import { setActiveSubject, setActiveGrade, parseLessonSubjectAndGrade } from '@/content/subjects';
 
 // Helper to render text with Math ($...$), Formula ([[...]]), and Bold (**)
@@ -120,6 +121,8 @@ export const TheoryPage: React.FC = () => {
       setCurrentSlide((prev) => prev - 1);
     }
   };
+
+  const quickCheckCorrect = !!theory.quickCheck?.options.find((o) => o.id === selectedOption)?.correct;
 
   const handleCheckAnswer = () => {
     if (!selectedOption || !theory.quickCheck) return;
@@ -310,6 +313,11 @@ export const TheoryPage: React.FC = () => {
                     animate={{ opacity: 1, y: 0 }}
                     className="p-3.5 rounded-2xl border border-[var(--border)] bg-[var(--bg-surface-2)] text-xs leading-relaxed text-[var(--text-secondary)]"
                   >
+                    <span
+                      className={`block mb-1 font-black text-sm ${quickCheckCorrect ? 'text-[var(--ok-fg)]' : 'text-[var(--err-fg)]'}`}
+                    >
+                      {quickCheckCorrect ? copyVi.theory.quickCheckCorrect : copyVi.theory.quickCheckWrong}
+                    </span>
                     {renderFormulaText(theory.quickCheck.explanation)}
                   </motion.div>
                 )}

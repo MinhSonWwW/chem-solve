@@ -55,6 +55,6 @@
       { "id": "opt-3", "text": "Khí Carbon dioxide ([[CO2]])", "correct": true },
       { "id": "opt-4", "text": "Đường Glucose ([[C6H12O6]])", "correct": false }
     ],
-    "explanation": "Chính xác! Mặc dù chứa nguyên tố Carbon nhưng [[CO2]], CO, [[H2CO3]] và các muối carbonate (như [[CaCO3]], [[Na2CO3]]) được xếp vào nhóm các hợp chất vô cơ."
+    "explanation": "Mặc dù chứa nguyên tố Carbon nhưng [[CO2]], CO, [[H2CO3]] và các muối carbonate (như [[CaCO3]], [[Na2CO3]]) được xếp vào nhóm các hợp chất vô cơ."
   }
 }

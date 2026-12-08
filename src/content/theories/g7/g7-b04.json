@@ -54,6 +54,6 @@
       { "id": "opt-3", "text": "Chu kì 3, nhóm VIIIA", "correct": false },
       { "id": "opt-4", "text": "Chu kì 2, nhóm IIA", "correct": false }
     ],
-    "explanation": "Chính xác! Số lớp electron = Số thứ tự chu kì (3 lớp electron -> Chu kì 3). Số electron lớp ngoài cùng = Số thứ tự nhóm A (2 electron lớp ngoài cùng -> Nhóm IIA). Nguyên tố X chính là Magnesium (Mg)!"
+    "explanation": "Số lớp electron = Số thứ tự chu kì (3 lớp electron -> Chu kì 3). Số electron lớp ngoài cùng = Số thứ tự nhóm A (2 electron lớp ngoài cùng -> Nhóm IIA). Nguyên tố X chính là Magnesium (Mg)!"
   }
 }

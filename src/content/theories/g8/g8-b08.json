@@ -53,6 +53,6 @@
       { "id": "opt-3", "text": "Kim loại bạc (Ag)", "correct": false },
       { "id": "opt-4", "text": "Kim loại vàng (Au)", "correct": false }
     ],
-    "explanation": "Chính xác! Kẽm (Zn) đứng trước H trong dãy hoạt động nên tác dụng được với HCl loãng: Zn + 2HCl -> [[ZnCl2]] + [[H2]]. Các kim loại Cu, Ag, Au đứng sau H nên không phản ứng."
+    "explanation": "Kẽm (Zn) đứng trước H trong dãy hoạt động nên tác dụng được với HCl loãng: Zn + 2HCl -> [[ZnCl2]] + [[H2]]. Các kim loại Cu, Ag, Au đứng sau H nên không phản ứng."
   }
 }

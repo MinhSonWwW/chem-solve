@@ -53,6 +53,6 @@
       { "id": "opt-3", "text": "[[CaSO4]] (Thạch cao)", "correct": false },
       { "id": "opt-4", "text": "Ca (Kim loại calcium)", "correct": false }
     ],
-    "explanation": "Chính xác! Nung đá vôi: [[CaCO3]] -(900-1000°C)-> CaO + [[CO2]]↑. Chất rắn thu được là vôi sống (CaO)."
+    "explanation": "Nung đá vôi: [[CaCO3]] -(900-1000°C)-> CaO + [[CO2]]↑. Chất rắn thu được là vôi sống (CaO)."
   }
 }

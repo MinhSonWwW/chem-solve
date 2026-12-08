@@ -53,6 +53,6 @@
       { "id": "opt-3", "text": "Chỉ có đồng (Cu)", "correct": false },
       { "id": "opt-4", "text": "Không có kim loại nào", "correct": false }
     ],
-    "explanation": "Chính xác! Thứ tự trong dãy: Zn > Fe > (H) > Cu > Ag. Do Zn và Fe đứng trước Cu nên cả hai đều đẩy được Cu ra khỏi dung dịch muối [[CuSO4]]!"
+    "explanation": "Thứ tự trong dãy: Zn > Fe > (H) > Cu > Ag. Do Zn và Fe đứng trước Cu nên cả hai đều đẩy được Cu ra khỏi dung dịch muối [[CuSO4]]!"
   }
 }

@@ -53,6 +53,6 @@
       { "id": "opt-3", "text": "Sợi gai (chứa cellulose)", "correct": false },
       { "id": "opt-4", "text": "Sợi nilon tổng hợp", "correct": false }
     ],
-    "explanation": "Chính xác! Tơ tằm và len lông cừu được cấu tạo từ protein, khi cháy sẽ phân hủy sinh ra các hợp chất chứa N và S có mùi khét đặc trưng như mùi tóc cháy."
+    "explanation": "Tơ tằm và len lông cừu được cấu tạo từ protein, khi cháy sẽ phân hủy sinh ra các hợp chất chứa N và S có mùi khét đặc trưng như mùi tóc cháy."
   }
 }

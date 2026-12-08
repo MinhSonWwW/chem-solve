@@ -54,6 +54,6 @@
       { "id": "opt-3", "text": "24,79 lít", "correct": false },
       { "id": "opt-4", "text": "49,58 lít", "correct": false }
     ],
-    "explanation": "Chính xác! Áp dụng công thức V = n * 24,79 = 0,5 * 24,79 = 12,395 lít."
+    "explanation": "Áp dụng công thức V = n * 24,79 = 0,5 * 24,79 = 12,395 lít."
   }
 }

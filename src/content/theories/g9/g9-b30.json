@@ -53,6 +53,6 @@
       { "id": "opt-3", "text": "Có khí sủi bọt thoát ra", "correct": false },
       { "id": "opt-4", "text": "Không có hiện tượng gì", "correct": false }
     ],
-    "explanation": "Chính xác! Khoai tây chứa hàm lượng tinh bột cao, khi gặp Iodine sẽ tạo ra hợp chất hấp phụ có màu xanh tím đặc trưng."
+    "explanation": "Khoai tây chứa hàm lượng tinh bột cao, khi gặp Iodine sẽ tạo ra hợp chất hấp phụ có màu xanh tím đặc trưng."
   }
 }

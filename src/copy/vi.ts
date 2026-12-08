@@ -72,6 +72,11 @@ export const copyVi = {
     },
   },
 
+  theory: {
+    quickCheckCorrect: 'Chính xác!',
+    quickCheckWrong: 'Chưa đúng. Đáp án đúng được tô xanh.',
+  },
+
   exercise: {
     correctHeadings: [
       'Đúng rồi!',

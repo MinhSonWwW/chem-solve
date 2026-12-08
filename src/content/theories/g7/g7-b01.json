@@ -56,6 +56,6 @@
       { "id": "opt-3", "text": "Viết báo cáo kết luận", "correct": false },
       { "id": "opt-4", "text": "Đề xuất giả thuyết khi chưa quan sát", "correct": false }
     ],
-    "explanation": "Chính xác! Bước khởi đầu của phương pháp nghiên cứu khoa học luôn là quan sát hiện tượng tự nhiên và đặt ra câu hỏi cần giải đáp."
+    "explanation": "Bước khởi đầu của phương pháp nghiên cứu khoa học luôn là quan sát hiện tượng tự nhiên và đặt ra câu hỏi cần giải đáp."
   }
 }

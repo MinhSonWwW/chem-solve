@@ -56,6 +56,6 @@
       { "id": "opt-3", "text": "Nước lọc", "correct": false },
       { "id": "opt-4", "text": "Dung dịch Bromine", "correct": false }
     ],
-    "explanation": "Chính xác! Acetic acid là acid nên làm quỳ tím hóa đỏ, còn Ethylic alcohol là hợp chất trung tính không làm đổi màu quỳ tím."
+    "explanation": "Acetic acid là acid nên làm quỳ tím hóa đỏ, còn Ethylic alcohol là hợp chất trung tính không làm đổi màu quỳ tím."
   }
 }

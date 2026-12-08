@@ -53,6 +53,6 @@
       { "id": "opt-3", "text": "9%", "correct": false },
       { "id": "opt-4", "text": "90%", "correct": false }
     ],
-    "explanation": "Chính xác! Khối lượng dung dịch = 10 + 90 = 100 g. Nồng độ C% = (10 / 100) * 100% = 10%."
+    "explanation": "Khối lượng dung dịch = 10 + 90 = 100 g. Nồng độ C% = (10 / 100) * 100% = 10%."
   }
 }

@@ -53,6 +53,6 @@
       { "id": "opt-3", "text": "Phản ứng trùng hợp", "correct": false },
       { "id": "opt-4", "text": "Phản ứng làm mất màu dung dịch Bromine", "correct": false }
     ],
-    "explanation": "Chính xác! Do chỉ chứa các liên kết đơn bền vững trong phân tử, phản ứng đặc trưng của Methane là phản ứng thế (khi có ánh sáng kích hoạt)."
+    "explanation": "Do chỉ chứa các liên kết đơn bền vững trong phân tử, phản ứng đặc trưng của Methane là phản ứng thế (khi có ánh sáng kích hoạt)."
   }
 }

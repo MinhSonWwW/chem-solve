@@ -54,6 +54,6 @@
       { "id": "opt-3", "text": "Có chất khí sủi bọt thoát ra mãnh liệt", "correct": false },
       { "id": "opt-4", "text": "Dung dịch chuyển sang màu đỏ tím", "correct": false }
     ],
-    "explanation": "Chính xác! Phản ứng tạo thành Barium sulfate ([[BaSO4]]) là chất kết tủa màu trắng: [[BaCl2]] + [[Na2SO4]] -> BaSO4(kết tủa trắng) + 2NaCl."
+    "explanation": "Phản ứng tạo thành Barium sulfate ([[BaSO4]]) là chất kết tủa màu trắng: [[BaCl2]] + [[Na2SO4]] -> BaSO4(kết tủa trắng) + 2NaCl."
   }
 }

@@ -53,6 +53,6 @@
       { "id": "opt-3", "text": "Thép cứng và giòn hơn gang rất nhiều", "correct": false },
       { "id": "opt-4", "text": "Gang không chứa nguyên tố sắt", "correct": false }
     ],
-    "explanation": "Chính xác! Cả gang và thép đều là hợp kim của Fe với C, nhưng gang có hàm lượng C từ 2-5% (giòn hơn), còn thép có hàm lượng C dưới 2% (dẻo và bền hơn)."
+    "explanation": "Cả gang và thép đều là hợp kim của Fe với C, nhưng gang có hàm lượng C từ 2-5% (giòn hơn), còn thép có hàm lượng C dưới 2% (dẻo và bền hơn)."
   }
 }

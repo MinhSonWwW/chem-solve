@@ -54,6 +54,6 @@
       { "id": "opt-3", "text": "23 electron", "correct": false },
       { "id": "opt-4", "text": "1 electron", "correct": false }
     ],
-    "explanation": "Chính xác! Vì nguyên tử luôn trung hòa về điện nên số hạt proton (mang điện tích dương) luôn bằng số hạt electron (mang điện tích âm). Với 11 proton thì vỏ cũng có 11 electron."
+    "explanation": "Vì nguyên tử luôn trung hòa về điện nên số hạt proton (mang điện tích dương) luôn bằng số hạt electron (mang điện tích âm). Với 11 proton thì vỏ cũng có 11 electron."
   }
 }

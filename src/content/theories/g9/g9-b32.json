@@ -55,6 +55,6 @@
       { "id": "opt-3", "text": "Nhựa Polyvinyl chloride (nhựa PVC)", "correct": false },
       { "id": "opt-4", "text": "Tơ nilon-6", "correct": false }
     ],
-    "explanation": "Chính xác! Cellulose có sẵn trong cây xanh, bông, gỗ là polymer thiên nhiên. Các chất PE, PVC, nilon-6 là polymer do con người tổng hợp nhân tạo."
+    "explanation": "Cellulose có sẵn trong cây xanh, bông, gỗ là polymer thiên nhiên. Các chất PE, PVC, nilon-6 là polymer do con người tổng hợp nhân tạo."
   }
 }
