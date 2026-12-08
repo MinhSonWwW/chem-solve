@@ -42,6 +42,27 @@ describe('fillCache', () => {
     expect(await stored.text()).toBe('page /phet/x_vi.html');
   });
 
+  it('downloads in parallel, saves every file once and reports each saved file', async () => {
+    const cache = fakeCache(['/f0']);
+    const urls = Array.from({ length: 10 }, (_, i) => `/f${i}`);
+    let inFlight = 0;
+    let peak = 0;
+    const slowFetch = async (url: string) => {
+      inFlight++;
+      peak = Math.max(peak, inFlight);
+      await new Promise((r) => setTimeout(r, 5));
+      inFlight--;
+      if (url === '/f3') throw new TypeError('Failed to fetch');
+      return new Response(url);
+    };
+    const saved: string[] = [];
+    const added = await fillCache(cache, urls, slowFetch, (u) => saved.push(u), 3);
+    expect(added).toBe(8); // 10 - already cached /f0 - failed /f3
+    expect(peak).toBe(3);
+    expect(saved.sort()).toEqual(urls.filter((u) => u !== '/f3').sort());
+    expect(cache.store.size).toBe(9);
+  });
+
   it('does nothing when everything is cached', async () => {
     expect(await fillCache(fakeCache(['/x']), ['/x'], fakeFetch())).toBe(0);
   });

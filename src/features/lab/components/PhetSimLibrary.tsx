@@ -1,6 +1,6 @@
-import React, { useEffect, useMemo, useRef, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react';
 import { useNavigate, useSearchParams } from 'react-router-dom';
-import { ChevronLeft, ExternalLink, Lightbulb, Loader2, WifiOff, X } from 'lucide-react';
+import { Check, ChevronLeft, ExternalLink, Lightbulb, Loader2, WifiOff, X } from 'lucide-react';
 import {
   getPhetSims,
   phetEmbedUrl,
@@ -9,7 +9,8 @@ import {
   type PhetSim,
 } from '@/content/phet/phetSims';
 import { useActiveGrade } from '@/content/subjects';
-import { isPhetSimAvailable } from '../phetOffline';
+import { getPhetOfflineProgress, isPhetSimAvailable, subscribePhetOfflineProgress } from '../phetOffline';
+import { copyVi } from '@/copy/vi';
 import { sound } from '@/lib/audio';
 
 const ALL_GRADES = [6, 7, 8, 9] as const;
@@ -39,6 +40,42 @@ function useSimAvailable(id: string) {
   }, [id]);
   return available;
 }
+
+/** How many sims are saved for offline use; hidden until the first download run starts. */
+const PhetOfflineStatus: React.FC = () => {
+  const { done, total, running, started } = useSyncExternalStore(subscribePhetOfflineProgress, getPhetOfflineProgress);
+  if (!started) return null;
+  const copy = copyVi.lab.phetOffline;
+  if (done >= total) {
+    return (
+      <p className="flex items-center gap-1.5 text-xs font-bold text-[var(--ok-fg)]">
+        <Check className="w-3.5 h-3.5 shrink-0" aria-hidden />
+        {copy.ready(total)}
+      </p>
+    );
+  }
+  return (
+    <div className="space-y-1.5">
+      <p className="text-xs text-[var(--text-secondary)]">
+        {running ? copy.downloading(done, total) : copy.paused(done, total)}
+      </p>
+      <div
+        role="progressbar"
+        aria-label={copy.label}
+        aria-valuemin={0}
+        aria-valuemax={total}
+        aria-valuenow={done}
+        className="h-1.5 rounded-full bg-[var(--bg-surface-2)] overflow-hidden"
+      >
+        {/* scaleX, not width: the bar grows on the compositor */}
+        <div
+          className="h-full w-full origin-left rounded-full bg-[var(--subject-fill)] transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)]"
+          style={{ transform: `scaleX(${total ? done / total : 0})` }}
+        />
+      </div>
+    </div>
+  );
+};
 
 /** Cards of PhET simulations for one subject + full-screen player (opened via `?sim=<id>`). */
 export const PhetSimLibrary: React.FC<{ subject: PhetSim['subject'] }> = ({ subject }) => {
@@ -73,6 +110,7 @@ export const PhetSimLibrary: React.FC<{ subject: PhetSim['subject'] }> = ({ subj
           Mô phỏng tương tác bằng tiếng Việt, chọn theo bài trong SGK. Mở web một lần khi có mạng là dùng được cả lúc mất mạng.
         </p>
       </div>
+      <PhetOfflineStatus />
 
       <div className="flex gap-1.5 overflow-x-auto pb-0.5" role="tablist" aria-label="Lọc theo lớp">
         {(['all', ...grades] as const).map((g) => {

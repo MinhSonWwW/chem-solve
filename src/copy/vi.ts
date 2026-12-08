@@ -111,6 +111,13 @@ export const copyVi = {
         many: 'Phương trình này có nhiều cách cân bằng, có thể đang gộp hai phản ứng. Em tách ra nhé.',
       },
     },
+    /** Download of PhET sims for offline use (counted in sims). */
+    phetOffline: {
+      label: 'Tiến độ tải mô phỏng để dùng khi mất mạng',
+      downloading: (done: number, total: number) => `Đang tải mô phỏng để dùng khi mất mạng: ${done}/${total}`,
+      paused: (done: number, total: number) => `Đã tải ${done}/${total} mô phỏng. Khi có mạng, app sẽ tự tải tiếp.`,
+      ready: (total: number) => `Đã tải đủ ${total} mô phỏng, dùng được cả khi mất mạng.`,
+    },
   },
 
   review: {
