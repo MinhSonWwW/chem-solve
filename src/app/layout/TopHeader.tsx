@@ -124,7 +124,8 @@ export const TopHeader: React.FC = () => {
               }}
               aria-label={isAuthenticated ? 'Hồ sơ người dùng' : 'Đăng nhập / Đăng ký'}
               title={isAuthenticated ? `Tài khoản: ${user?.displayName}` : 'Đăng nhập để lưu tiến trình'}
-              className={`p-1.5 rounded-lg border shadow-[0_2px_0_0_var(--edge-neutral)] active:translate-y-[2px] active:shadow-none transition-all duration-100 cursor-pointer ${
+              // With a photo: p-0.5 + 24px image = same 30px box as the icon buttons
+              className={`${isAuthenticated && user?.photoURL ? 'p-0.5' : 'p-1.5'} rounded-lg border shadow-[0_2px_0_0_var(--edge-neutral)] active:translate-y-[2px] active:shadow-none transition-all duration-100 cursor-pointer ${
                 isAuthenticated
                   ? 'bg-[var(--ok-tint)] border-[var(--ok-edge)] text-[var(--ok-fg)]'
                   : 'bg-[var(--bg-surface-2)] border-[var(--border)] text-[var(--text-secondary)] hover:text-[var(--subject-fg)]'
@@ -134,7 +135,7 @@ export const TopHeader: React.FC = () => {
                 <img
                   src={user.photoURL}
                   alt={user.displayName}
-                  className="w-full h-full object-cover rounded-xl"
+                  className="block w-6 h-6 object-cover rounded-md"
                   referrerPolicy="no-referrer"
                 />
               ) : isAuthenticated ? (
