@@ -10,6 +10,7 @@ import { loadUserProgress, saveUserProgress } from '@/engine/progress';
 import { useActiveSubject, useActiveGrade, setActiveGrade, SUBJECTS } from '@/content/subjects';
 import { useOnboarding, WelcomeOnboardingTour } from '@/features/onboarding';
 import { AssignedWorkCard } from '@/features/classroom/AssignedWorkCard';
+import { ReviewNotebookCard } from '@/app/layout/ReviewNotebookCard';
 
 export const LearnPage: React.FC = () => {
   const { grade } = useParams<{ grade: string }>();
@@ -287,6 +288,9 @@ export const LearnPage: React.FC = () => {
 
       {/* Work assigned by the teacher (only when the student joined a class) */}
       <AssignedWorkCard />
+
+      {/* Desktop shows this in the right sidebar */}
+      <ReviewNotebookCard className="lg:hidden" />
 
       {/* Physics Placeholder for grades without ready lessons yet (7, 8, 9) */}
       {activeSubject === 'physics' && chaptersWithNodes.every((c) => c.pathNodes.length === 0) && (
